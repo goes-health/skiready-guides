@@ -7,22 +7,22 @@ Updated: 2026-11-28
 
 - Base elevation: 6,900 ft; summit: 10,568 ft (Mount Werner). Source: [Steamboat Chamber: Steamboat facts & figures](https://www.steamboatchamber.com/discover-steamboat/facts-figures/)
 - Nearest hospital: UCHealth Yampa Valley Medical Center (Steamboat Springs)
-- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Nov 27, 5:42 PM MST
-- At fetch: 39°F, wind 5 mph S, slight chance snow showers (feels like about 35°F)
-- Lowest NWS wind chill, next 48 h: 11°F (Above 5°F: normal winter day)
+- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Nov 28, 7:11 AM MST
+- At fetch: 31°F, wind 5 mph S, snow showers (feels like about 26°F)
+- Lowest NWS wind chill, next 48 h: 12°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| This Afternoon | 43°F | Slight Chance Snow Showers | 5 mph S |
-| Tonight | 28°F | Rain And Snow Showers | 5 to 10 mph S |
-| Saturday | 37°F | Snow Showers And Patchy Blowing Snow | 10 to 15 mph W |
-| Saturday Night | 11°F | Chance Snow Showers then Patchy Fog | 0 to 5 mph SW |
-| Sunday | 38°F | Patchy Fog then Mostly Sunny | 0 mph  |
-| Sunday Night | 20°F | Mostly Clear then Patchy Fog | 0 to 5 mph SE |
-| Monday | 43°F | Slight Chance Rain And Snow Showers | 0 to 5 mph SW |
-| Monday Night | 24°F | Slight Chance Snow Showers then Mostly Cloudy | 0 mph  |
+| Today | 38°F | Snow Showers And Patchy Blowing Snow | 5 to 20 mph W |
+| Tonight | 11°F | Areas Of Fog | 0 to 5 mph SSW |
+| Sunday | 38°F | Areas Of Fog then Mostly Sunny | 0 mph  |
+| Sunday Night | 18°F | Mostly Clear | 0 to 5 mph ESE |
+| Monday | 42°F | Mostly Sunny | 0 to 5 mph SW |
+| Monday Night | 23°F | Mostly Cloudy | 0 to 5 mph SSE |
+| Tuesday | 45°F | Partly Sunny then Slight Chance Snow Showers | 0 to 5 mph S |
+| Tuesday Night | 23°F | Slight Chance Snow Showers | 0 to 5 mph SE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.4575&lon=-106.804
 

@@ -29,19 +29,20 @@ Confidence. Outdoors. GOES prepares and educates you to explore with confidence,
 - [High-Altitude & Cold Prep for Family Ski Trips (8,000–12,000 ft)](https://skiready.goes.health/guides/altitude-cold-family-ski-trip.md): How altitude affects kids on Colorado and Utah ski trips (Breckenridge 9,600 ft base, Keystone 9,280 ft): signs in toddlers, a night in Denver, hydration, and when to get care. Based on CDC Yellow Book and Children's Hospital Colorado.
 - [Toddler Ski Gear Checklist for Cold Days (Ages 2–5)](https://skiready.goes.health/guides/toddler-ski-gear-checklist.md): A layer-by-layer ski gear checklist for toddlers and preschoolers on cold days: base, mid and outer layers, mittens, neck warmers, boots and socks, the car-seat coat rule, and what to pack for warm-up breaks. Based on AAP, Canadian Paediatric Society and SickKids guidance.
 - [Hand & Foot Warmers for Kids: Where They Help and How to Use Them Safely](https://skiready.goes.health/guides/hand-foot-warmers-kids-safety.md): How to use disposable hand and toe warmers safely with kids on a ski day: where to put them, why they never go against bare skin or into a tight boot, why they're not for numb or frostbitten skin, and what to do if a child bites one open. Based on Wilderness Medical Society, CDC and poison center guidance.
+- [Cold Toes in Kids' Ski Boots: Socks, Fit & Circulation](https://skiready.goes.health/guides/ski-boot-fit-cold-toes-kids.md): Why kids' toes get cold in ski boots and how to fix it: a roomy fit that lets toes wiggle, wicking socks (never cotton), dry spares, warm-up breaks, and when cold or numb toes need a check. Based on Canadian Paediatric Society, SickKids, AAP and CDC guidance.
 - [Winter Safety Gift Guide for Ski Families (2026)](https://skiready.goes.health/guides/winter-safety-gift-guide.md): A calm, no-hype gift guide for ski families: warm base layers, mittens, helmets and goggles, hand warmers, and a gift for the grown-up who hikes where signal drops. Based on REI, WinterKids and Sun & Ski guidance.
 
-## Resorts (NWS fetched Nov 27, 5:42 PM MST)
+## Resorts (NWS fetched Nov 28, 7:11 AM MST)
 | Resort | Base ft | Summit ft | Now | 48-hr low wind chill | NWS alerts |
 |---|---|---|---|---|---|
-| [Breckenridge Ski Resort](https://skiready.goes.health/resorts/breckenridge.md) | 9,600 | 12,998 | 41°F, wind 17 mph W, partly sunny | -2°F | Winter Weather Advisory |
-| [Keystone Resort](https://skiready.goes.health/resorts/keystone.md) | 9,280 | 12,408 | 44°F, wind 16 mph W, mostly cloudy | -2°F | Winter Weather Advisory |
-| [Steamboat Ski Resort](https://skiready.goes.health/resorts/steamboat.md) | 6,900 | 10,568 | 39°F, wind 5 mph S, slight chance snow showers | 11°F | none |
-| [Park City Mountain](https://skiready.goes.health/resorts/park-city.md) | 6,800 | 10,026 | 44°F, wind 3 mph S, mostly cloudy | 19°F | none |
-| [Palisades Tahoe (Olympic Valley)](https://skiready.goes.health/resorts/palisades-tahoe.md) | 6,200 | 9,050 | 46°F, wind calm, mostly cloudy | 24°F | Lake Wind Advisory |
-| [Stowe Mountain Resort](https://skiready.goes.health/resorts/stowe.md) | 1,559 | 4,395 | 38°F, wind 6 mph S, rain | 26°F | none |
-| [Vail Mountain](https://skiready.goes.health/resorts/vail.md) | 8,120 | 11,570 | 40°F, wind 10 mph W, mostly cloudy | 3°F | Winter Weather Advisory |
-| [Beaver Creek Resort](https://skiready.goes.health/resorts/beaver-creek.md) | 8,100 | 11,440 | 37°F, wind 10 mph W, mostly cloudy | 1°F | Winter Weather Advisory |
+| [Breckenridge Ski Resort](https://skiready.goes.health/resorts/breckenridge.md) | 9,600 | 12,998 | 30°F, wind 15 mph WSW, snow showers | -2°F | Winter Weather Advisory |
+| [Keystone Resort](https://skiready.goes.health/resorts/keystone.md) | 9,280 | 12,408 | 29°F, wind 13 mph WSW, snow showers | -2°F | Winter Weather Advisory |
+| [Steamboat Ski Resort](https://skiready.goes.health/resorts/steamboat.md) | 6,900 | 10,568 | 31°F, wind 5 mph S, snow showers | 12°F | none |
+| [Park City Mountain](https://skiready.goes.health/resorts/park-city.md) | 6,800 | 10,026 | 35°F, wind 18 mph W, rain and snow | 13°F | none |
+| [Palisades Tahoe (Olympic Valley)](https://skiready.goes.health/resorts/palisades-tahoe.md) | 6,200 | 9,050 | 32°F, wind calm, mostly cloudy | 22°F | Lake Wind Advisory |
+| [Stowe Mountain Resort](https://skiready.goes.health/resorts/stowe.md) | 1,559 | 4,395 | 35°F, wind 9 mph W, rain and snow showers | 25°F | none |
+| [Vail Mountain](https://skiready.goes.health/resorts/vail.md) | 8,120 | 11,570 | 31°F, wind 10 mph W, snow showers | 4°F | Winter Weather Advisory |
+| [Beaver Creek Resort](https://skiready.goes.health/resorts/beaver-creek.md) | 8,100 | 11,440 | 32°F, wind 10 mph WNW, snow showers | 3°F | Winter Weather Advisory |
 
 ## When signal drops, GOES steps in.
 
@@ -578,6 +579,97 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 ---
 
+# Cold Toes in Kids' Ski Boots: Socks, Fit & Circulation
+
+> Why kids' toes get cold in ski boots and how to fix it: a roomy fit that lets toes wiggle, wicking socks (never cotton), dry spares, warm-up breaks, and when cold or numb toes need a check. Based on Canadian Paediatric Society, SickKids, AAP and CDC guidance.
+
+Source page: https://skiready.goes.health/guides/ski-boot-fit-cold-toes-kids
+Updated: 2026-11-28
+
+Cold toes are the most common ski-day complaint, and they're usually a fit and moisture problem you can solve. Toes stay warm when blood can flow and socks stay dry, so the fix is room to wiggle, the right socks, and a quick toe check at every break.
+
+## Quick answer
+1. Toes need room. A boot that squeezes cuts blood flow and makes feet colder, so your child should be able to wiggle their toes.
+2. Wicking wool or polyester socks, never cotton, and a dry spare pair in your pocket.
+3. Toes that look white or waxy, or stay numb or sore after warming up, need a medical check.
+
+Sources: [AboutKidsHealth (SickKids): Dressing for the cold](https://www.aboutkidshealth.ca/dressing-for-the-cold), [Canadian Paediatric Society: Frostbite](https://caringforkids.cps.ca/handouts/safety-and-injury-prevention/frostbite), [AAP HealthyChildren.org: Winter safety tips](https://www.healthychildren.org/english/safety-prevention/at-play/pages/winter-safety.aspx)
+
+## Why toes get cold in ski boots
+
+Toes are one of the most common places kids get frostbite, along with fingers, ears, noses and cheeks. ([CPS](https://caringforkids.cps.ca/handouts/safety-and-injury-prevention/frostbite)) ([AAP](https://www.healthychildren.org/english/safety-prevention/at-play/pages/winter-safety.aspx)) Two things make feet cold fastest. The first is tightness: a boot that's too tight constricts blood flow and makes feet colder. ([SickKids](https://www.aboutkidshealth.ca/dressing-for-the-cold)) The second is moisture: getting too warm makes kids sweat, and damp skin loses heat more quickly. ([SickKids](https://www.aboutkidshealth.ca/dressing-for-the-cold)) Little kids often can't tell you their feet are getting cold, ([SickKids](https://www.aboutkidshealth.ca/cold-weather-injuries)) so a quick check at every break works better than asking.
+
+## Socks: what works
+
+| Choice | Best pick | Why |
+|---|---|---|
+| Material | Wool or polyester ski socks | Cotton is a poor choice; wool and synthetics help keep skin dry ([SickKids](https://www.aboutkidshealth.ca/dressing-for-the-cold)) |
+| Layers | A second sock only if toes can still wiggle | SickKids suggests a thin polyester sock under a thicker one for winter boots, and CPS says boots should have room for an extra pair. In a snug ski boot, room comes first ([SickKids](https://www.aboutkidshealth.ca/dressing-for-the-cold)) ([CPS](https://caringforkids.cps.ca/handouts/safety-and-injury-prevention/frostbite)) |
+| Spares | One dry pair per child, in your pocket | Wet clothing draws heat away from the body, so change it right away ([AAP](https://www.healthychildren.org/english/safety-prevention/at-play/pages/winter-safety.aspx)) |
+| Boot tops | Snow pants or gaiters over the boot | Keeps snow from getting in through the top of the boot ([SickKids](https://www.aboutkidshealth.ca/dressing-for-the-cold)) |
+
+## The fit check
+
+**Do**
+- Check that toes can wiggle in the boot with the socks they'll ski in. ([CPS](https://caringforkids.cps.ca/handouts/safety-and-injury-prevention/frostbite))
+- Dress in layers you can take off on the drive and before a big burst of activity, so feet don't sweat before the first run. ([SickKids](https://www.aboutkidshealth.ca/dressing-for-the-cold))
+- At warm-up breaks, loosen or take off boots so feet can warm up and dry. Anything that limits blood flow should come off when warming cold feet. ([SickKids](https://www.aboutkidshealth.ca/cold-weather-injuries))
+- Dry boot liners, socks and gear somewhere warm overnight so they're ready for tomorrow. ([SickKids](https://www.aboutkidshealth.ca/dressing-for-the-cold))
+
+**Don't**
+- Don't add a thick second sock or a toe warmer if it makes the boot tight. Tightness constricts blood flow. ([SickKids](https://www.aboutkidshealth.ca/dressing-for-the-cold)) ([WMS](https://journals.sagepub.com/doi/full/10.1177/10806032231222359))
+- Don't use cotton socks. ([SickKids](https://www.aboutkidshealth.ca/dressing-for-the-cold))
+- Don't leave damp socks on. Swap them for a dry pair right away. ([AAP](https://www.healthychildren.org/english/safety-prevention/at-play/pages/winter-safety.aspx))
+
+## If toes are cold, sore or numb
+
+- Head inside, gently take off boots and socks, and put on dry, warm socks. ([CPS](https://caringforkids.cps.ca/handouts/safety-and-injury-prevention/frostbite))
+- Warm toes slowly with warm, not hot, water. AAP suggests soaking frostbitten areas for 20 to 30 minutes. ([AAP](https://www.healthychildren.org/english/safety-prevention/at-play/pages/winter-safety.aspx)) ([CPS](https://caringforkids.cps.ca/handouts/safety-and-injury-prevention/frostbite))
+- Don't rub or massage the toes, and don't use a heating pad, stove, fireplace or radiator. Numb skin can easily burn. ([CDC](https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html))
+- If toes may be frostbitten, carry your child rather than letting them walk on them. ([SickKids](https://www.aboutkidshealth.ca/cold-weather-injuries)) ([CDC](https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html))
+- If pain or numbness lasts more than a few minutes, call your pediatrician. ([AAP](https://www.healthychildren.org/english/safety-prevention/at-play/pages/winter-safety.aspx)) Get medical advice right away if skin is white, waxy or feels numb. ([CPS](https://caringforkids.cps.ca/handouts/safety-and-injury-prevention/frostbite))
+
+## Check the wind chill too
+
+Feet get colder faster on windy chairlifts. CPS suggests keeping kids indoors when the temperature or wind chill is -27°C (-16°F) or lower. ([CPS](https://caringforkids.cps.ca/handouts/safety-and-injury-prevention/frostbite)) Every SkiReady resort page shows today's live National Weather Service wind chill, so you can plan shorter runs and more breaks on the coldest days.
+
+## Parent FAQ
+
+**Should my child wear two pairs of socks in ski boots?**
+Only if their toes can still wiggle. SickKids suggests a thin polyester sock under a thicker one for winter boots, but tight boots constrict blood flow and make feet colder, so in a snug ski boot one good wool or polyester ski sock is better than a squeeze (SickKids AboutKidsHealth; Canadian Paediatric Society).
+
+**Why are my child's toes cold even in warm boots?**
+Usually it's fit or moisture: a boot that's too tight cuts blood flow, and sweaty or wet socks lose heat fast. Check that toes wiggle, skip cotton, and swap in dry socks at breaks (SickKids AboutKidsHealth; AAP).
+
+**Can I use toe warmers in kids' ski boots?**
+Only on top of the sock and only if the boot stays roomy. Warmers shouldn't touch bare skin or make a boot tight enough to restrict blood flow (Wilderness Medical Society).
+
+**When do cold toes need a doctor?**
+If pain or numbness lasts more than a few minutes after warming, call your pediatrician. Get medical advice right away if the skin is white, waxy or numb (AAP; Canadian Paediatric Society).
+
+## Sources
+- [AboutKidsHealth (SickKids): Dressing for the cold](https://www.aboutkidshealth.ca/dressing-for-the-cold)
+- [Canadian Paediatric Society: Frostbite](https://caringforkids.cps.ca/handouts/safety-and-injury-prevention/frostbite)
+- [AAP HealthyChildren.org: Winter safety tips](https://www.healthychildren.org/english/safety-prevention/at-play/pages/winter-safety.aspx)
+- [AboutKidsHealth (SickKids): Cold weather injuries](https://www.aboutkidshealth.ca/cold-weather-injuries)
+- [CDC: Preventing frostbite](https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html)
+- [Wilderness Medical Society: Frostbite guidelines, 2024 update](https://journals.sagepub.com/doi/full/10.1177/10806032231222359)
+
+## When signal drops, GOES steps in.
+
+The free GOES Outdoor Health & Safety app keeps frostbite, hypothermia and altitude guidance on your phone offline: an interactive health assessment, 50+ visual how-to guides, and 200+ prevention tips across 60+ medical topics. Founded by wilderness medicine doctors.
+
+- iOS: https://apps.apple.com/us/app/goes-outdoor-health-safety/id1576527901?ct=skiready_markdown&mt=8
+- Android: https://play.google.com/store/apps/details?id=com.goes.mobile&referrer=utm_source%3Dmarkdown%26utm_medium%3Dagent%26utm_campaign%3Dskiready
+- About: https://goes.health/app?utm_source=markdown&utm_medium=agent&utm_campaign=skiready
+
+Free to download. GOES+ is $5.99/month or $35.99/year after a 7-day free trial; renews automatically unless canceled.
+
+GOES provides guidance and is not a substitute for professional medical care. If you think you have a medical emergency, call 911.
+
+
+---
+
 # Winter Safety Gift Guide for Ski Families (2026)
 
 > A calm, no-hype gift guide for ski families: warm base layers, mittens, helmets and goggles, hand warmers, and a gift for the grown-up who hikes where signal drops. Based on REI, WinterKids and Sun & Ski guidance.
@@ -665,10 +757,10 @@ Updated: 2026-11-28
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Nov 27, 5:42 PM MST
-- At fetch: 41°F, wind 17 mph W, partly sunny (feels like about 33°F)
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Nov 28, 7:11 AM MST
+- At fetch: 30°F, wind 15 mph WSW, snow showers (feels like about 19°F)
 - Lowest NWS wind chill, next 48 h: -2°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 2:54PM MST until November 29 at 12:00AM MST by NWS Denver CO
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 10:35PM MST until November 29 at 12:00AM MST by NWS Denver CO
 
 ## Altitude first
 The base is 9,600 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -676,14 +768,14 @@ The base is 9,600 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| This Afternoon | 43°F | Slight Chance Light Snow | 14 to 22 mph WNW |
-| Tonight | 27°F | Light Snow | 12 to 15 mph WSW |
-| Saturday | 31°F | Snow And Patchy Blowing Snow | 16 to 22 mph W |
-| Saturday Night | 8°F | Snow Showers Likely then Partly Cloudy | 6 to 18 mph WNW |
-| Sunday | 40°F | Sunny | 6 to 9 mph W |
-| Sunday Night | 18°F | Mostly Clear | 7 to 10 mph WSW |
-| Monday | 40°F | Mostly Sunny | 7 to 12 mph W |
-| Monday Night | 19°F | Partly Cloudy | 6 to 10 mph W |
+| Today | 31°F | Snow Showers And Patchy Blowing Snow | 15 to 20 mph W |
+| Tonight | 8°F | Chance Snow Showers then Partly Cloudy | 6 to 16 mph WNW |
+| Sunday | 40°F | Sunny | 5 to 8 mph W |
+| Sunday Night | 16°F | Mostly Clear | 7 to 10 mph WSW |
+| Monday | 41°F | Mostly Sunny | 7 to 10 mph W |
+| Monday Night | 17°F | Partly Cloudy | 6 to 10 mph W |
+| Tuesday | 45°F | Mostly Sunny | 5 to 8 mph SW |
+| Tuesday Night | 18°F | Partly Cloudy | 3 to 8 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07
 
@@ -717,10 +809,10 @@ Updated: 2026-11-28
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Nov 27, 5:42 PM MST
-- At fetch: 44°F, wind 16 mph W, mostly cloudy (feels like about 37°F)
+- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Nov 28, 7:11 AM MST
+- At fetch: 29°F, wind 13 mph WSW, snow showers (feels like about 19°F)
 - Lowest NWS wind chill, next 48 h: -2°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 2:54PM MST until November 29 at 12:00AM MST by NWS Denver CO
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 10:35PM MST until November 29 at 12:00AM MST by NWS Denver CO
 
 ## Altitude first
 The base is 9,280 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -728,14 +820,14 @@ The base is 9,280 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| This Afternoon | 46°F | Slight Chance Light Snow | 12 to 21 mph W |
-| Tonight | 28°F | Light Snow | 14 mph WSW |
-| Saturday | 31°F | Light Snow And Patchy Blowing Snow | 14 to 20 mph W |
-| Saturday Night | 7°F | Snow Showers Likely then Mostly Cloudy | 6 to 16 mph WNW |
-| Sunday | 40°F | Sunny | 3 to 8 mph W |
+| Today | 31°F | Snow Showers And Patchy Blowing Snow | 13 to 18 mph W |
+| Tonight | 7°F | Chance Snow Showers then Partly Cloudy | 5 to 13 mph W |
+| Sunday | 40°F | Sunny | 3 to 8 mph WSW |
 | Sunday Night | 15°F | Mostly Clear | 9 mph WSW |
-| Monday | 41°F | Mostly Sunny | 7 to 10 mph W |
-| Monday Night | 18°F | Partly Cloudy | 6 to 9 mph W |
+| Monday | 42°F | Mostly Sunny | 6 to 10 mph W |
+| Monday Night | 17°F | Partly Cloudy | 6 to 9 mph W |
+| Tuesday | 45°F | Mostly Sunny | 3 to 7 mph SW |
+| Tuesday Night | 19°F | Partly Cloudy | 7 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.605&lon=-105.944
 
@@ -769,22 +861,22 @@ Updated: 2026-11-28
 
 - Base elevation: 6,900 ft; summit: 10,568 ft (Mount Werner). Source: [Steamboat Chamber: Steamboat facts & figures](https://www.steamboatchamber.com/discover-steamboat/facts-figures/)
 - Nearest hospital: UCHealth Yampa Valley Medical Center (Steamboat Springs)
-- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Nov 27, 5:42 PM MST
-- At fetch: 39°F, wind 5 mph S, slight chance snow showers (feels like about 35°F)
-- Lowest NWS wind chill, next 48 h: 11°F (Above 5°F: normal winter day)
+- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Nov 28, 7:11 AM MST
+- At fetch: 31°F, wind 5 mph S, snow showers (feels like about 26°F)
+- Lowest NWS wind chill, next 48 h: 12°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| This Afternoon | 43°F | Slight Chance Snow Showers | 5 mph S |
-| Tonight | 28°F | Rain And Snow Showers | 5 to 10 mph S |
-| Saturday | 37°F | Snow Showers And Patchy Blowing Snow | 10 to 15 mph W |
-| Saturday Night | 11°F | Chance Snow Showers then Patchy Fog | 0 to 5 mph SW |
-| Sunday | 38°F | Patchy Fog then Mostly Sunny | 0 mph  |
-| Sunday Night | 20°F | Mostly Clear then Patchy Fog | 0 to 5 mph SE |
-| Monday | 43°F | Slight Chance Rain And Snow Showers | 0 to 5 mph SW |
-| Monday Night | 24°F | Slight Chance Snow Showers then Mostly Cloudy | 0 mph  |
+| Today | 38°F | Snow Showers And Patchy Blowing Snow | 5 to 20 mph W |
+| Tonight | 11°F | Areas Of Fog | 0 to 5 mph SSW |
+| Sunday | 38°F | Areas Of Fog then Mostly Sunny | 0 mph  |
+| Sunday Night | 18°F | Mostly Clear | 0 to 5 mph ESE |
+| Monday | 42°F | Mostly Sunny | 0 to 5 mph SW |
+| Monday Night | 23°F | Mostly Cloudy | 0 to 5 mph SSE |
+| Tuesday | 45°F | Partly Sunny then Slight Chance Snow Showers | 0 to 5 mph S |
+| Tuesday Night | 23°F | Slight Chance Snow Showers | 0 to 5 mph SE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.4575&lon=-106.804
 
@@ -818,22 +910,22 @@ Updated: 2026-11-28
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Nov 27, 5:42 PM MST
-- At fetch: 44°F, wind 3 mph S, mostly cloudy (feels like about 44°F)
-- Lowest NWS wind chill, next 48 h: 19°F (Above 5°F: normal winter day)
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Nov 28, 7:11 AM MST
+- At fetch: 35°F, wind 18 mph W, rain and snow (feels like about 24°F)
+- Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| This Afternoon | 47°F | Mostly Cloudy | 6 mph S |
-| Tonight | 34°F | Rain And Snow | 6 to 16 mph SW |
-| Saturday | 37°F | Rain And Snow | 3 to 17 mph NW |
-| Saturday Night | 23°F | Mostly Cloudy | 3 mph SSW |
-| Sunday | 46°F | Mostly Sunny | 6 mph S |
-| Sunday Night | 32°F | Partly Cloudy then Chance Light Snow | 6 to 12 mph S |
-| Monday | 43°F | Chance Light Snow | 3 to 8 mph SSW |
-| Monday Night | 32°F | Rain And Snow Likely | 3 to 8 mph S |
+| Today | 37°F | Rain And Snow | 3 to 24 mph WNW |
+| Tonight | 19°F | Partly Cloudy | 5 mph SW |
+| Sunday | 45°F | Partly Sunny | 5 to 8 mph SSE |
+| Sunday Night | 30°F | Partly Cloudy then Chance Light Snow | 8 to 12 mph S |
+| Monday | 42°F | Chance Light Snow | 3 to 8 mph S |
+| Monday Night | 30°F | Rain And Snow Likely | 3 to 7 mph S |
+| Tuesday | 40°F | Rain And Snow Likely | 6 mph SSE |
+| Tuesday Night | 30°F | Rain And Snow Likely | 2 to 7 mph SSE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 
@@ -867,22 +959,22 @@ Updated: 2026-11-28
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Nov 27, 5:42 PM MST
-- At fetch: 46°F, wind calm, mostly cloudy (feels like about 46°F)
-- Lowest NWS wind chill, next 48 h: 24°F (Above 5°F: normal winter day)
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Nov 28, 7:11 AM MST
+- At fetch: 32°F, wind calm, mostly cloudy (feels like about 32°F)
+- Lowest NWS wind chill, next 48 h: 22°F (Above 5°F: normal winter day)
 - Active NWS alerts: Lake Wind Advisory: Lake Wind Advisory issued November 27 at 2:18PM PST until November 30 at 10:00AM PST by NWS Reno NV
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| This Afternoon | 53°F | Mostly Cloudy | 0 mph  |
-| Tonight | 30°F | Mostly Cloudy | 0 to 5 mph SW |
-| Saturday | 54°F | Mostly Cloudy | 0 mph  |
-| Saturday Night | 31°F | Partly Cloudy | 0 to 10 mph S |
-| Sunday | 46°F | Rain | 10 mph SW |
-| Sunday Night | 33°F | Rain | 10 to 25 mph SW |
-| Monday | 42°F | Rain And Snow | 0 to 20 mph SW |
+| Overnight | 30°F | Mostly Cloudy | 0 mph  |
+| Saturday | 51°F | Partly Sunny | 0 mph  |
+| Saturday Night | 32°F | Partly Cloudy | 0 to 10 mph S |
+| Sunday | 46°F | Mostly Sunny then Rain And Snow | 10 mph SW |
+| Sunday Night | 32°F | Rain And Snow | 10 to 20 mph SW |
+| Monday | 41°F | Rain And Snow | 5 to 20 mph SW |
 | Monday Night | 29°F | Rain And Snow | 0 to 5 mph SW |
+| Tuesday | 40°F | Light Snow Likely | 0 to 5 mph N |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354
 
@@ -916,22 +1008,22 @@ Updated: 2026-11-28
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Nov 27, 5:42 PM MST
-- At fetch: 38°F, wind 6 mph S, rain (feels like about 33°F)
-- Lowest NWS wind chill, next 48 h: 26°F (Above 5°F: normal winter day)
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Nov 28, 7:11 AM MST
+- At fetch: 35°F, wind 9 mph W, rain and snow showers (feels like about 28°F)
+- Lowest NWS wind chill, next 48 h: 25°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Tonight | 34°F | Rain then Rain And Snow Showers | 6 to 12 mph SW |
-| Saturday | 35°F | Rain And Snow Showers | 5 to 9 mph W |
-| Saturday Night | 33°F | Rain And Snow | 8 mph W |
-| Sunday | 39°F | Partly Sunny | 7 mph SW |
-| Sunday Night | 35°F | Mostly Cloudy then Light Rain | 8 to 18 mph SE |
-| Monday | 37°F | Light Rain then Rain And Snow Showers | 7 to 25 mph S |
-| Monday Night | 21°F | Chance Snow Showers | 26 to 33 mph NW |
-| Tuesday | 24°F | Partly Sunny | 10 to 26 mph NW |
+| Today | 35°F | Rain And Snow Showers | 9 mph W |
+| Tonight | 33°F | Rain And Snow Showers | 9 mph W |
+| Sunday | 39°F | Partly Sunny | 8 mph SW |
+| Sunday Night | 34°F | Mostly Cloudy then Light Rain | 8 to 17 mph S |
+| Monday | 40°F | Light Rain then Rain And Snow | 7 to 26 mph SW |
+| Monday Night | 20°F | Light Snow | 24 to 28 mph NW |
+| Tuesday | 24°F | Mostly Sunny | 7 to 23 mph NW |
+| Tuesday Night | 21°F | Partly Cloudy | 5 to 8 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 
@@ -965,10 +1057,10 @@ Updated: 2026-11-28
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Nov 27, 5:42 PM MST
-- At fetch: 40°F, wind 10 mph W, mostly cloudy (feels like about 34°F)
-- Lowest NWS wind chill, next 48 h: 3°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 9:54AM MST until November 29 at 5:00AM MST by NWS Grand Junction CO
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Nov 28, 7:11 AM MST
+- At fetch: 31°F, wind 10 mph W, snow showers (feels like about 22°F)
+- Lowest NWS wind chill, next 48 h: 4°F (5°F to -15°F: shorter day, faces covered)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 8:34PM MST until November 29 at 5:00AM MST by NWS Grand Junction CO
 
 ## Altitude first
 The base is 8,120 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -976,14 +1068,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| This Afternoon | 43°F | Mostly Cloudy | 10 mph W |
-| Tonight | 30°F | Snow Showers | 10 to 15 mph W |
-| Saturday | 34°F | Snow Showers | 15 mph WNW |
-| Saturday Night | 8°F | Chance Snow Showers then Patchy Fog | 0 to 15 mph WSW |
-| Sunday | 38°F | Patchy Fog then Sunny | 0 to 5 mph SW |
-| Sunday Night | 20°F | Mostly Clear | 5 mph SSW |
-| Monday | 40°F | Mostly Sunny | 0 to 5 mph WSW |
+| Today | 34°F | Snow Showers | 10 to 15 mph WNW |
+| Tonight | 10°F | Slight Chance Snow Showers then Partly Cloudy | 0 to 10 mph SW |
+| Sunday | 38°F | Sunny | 0 to 5 mph SW |
+| Sunday Night | 19°F | Mostly Clear | 0 to 5 mph S |
+| Monday | 40°F | Mostly Sunny | 5 mph SW |
 | Monday Night | 21°F | Mostly Cloudy | 0 to 5 mph SSW |
+| Tuesday | 44°F | Partly Sunny | 0 to 5 mph SSW |
+| Tuesday Night | 21°F | Mostly Cloudy | 0 to 5 mph S |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 
@@ -1017,10 +1109,10 @@ Updated: 2026-11-28
 
 - Base elevation: 8,100 ft; summit: 11,440 ft. Source: [Beaver Creek: Mountain information](https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail); in season, slopeside Beaver Creek Medical Center
-- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Nov 27, 5:42 PM MST
-- At fetch: 37°F, wind 10 mph W, mostly cloudy (feels like about 30°F)
-- Lowest NWS wind chill, next 48 h: 1°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 9:54AM MST until November 29 at 5:00AM MST by NWS Grand Junction CO
+- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Nov 28, 7:11 AM MST
+- At fetch: 32°F, wind 10 mph WNW, snow showers (feels like about 24°F)
+- Lowest NWS wind chill, next 48 h: 3°F (5°F to -15°F: shorter day, faces covered)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 8:34PM MST until November 29 at 5:00AM MST by NWS Grand Junction CO
 
 ## Altitude first
 The base is 8,100 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -1028,14 +1120,14 @@ The base is 8,100 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| This Afternoon | 43°F | Mostly Cloudy | 10 mph W |
-| Tonight | 31°F | Snow Showers Likely | 10 mph W |
-| Saturday | 34°F | Snow Showers | 10 to 15 mph WNW |
-| Saturday Night | 10°F | Chance Snow Showers then Partly Cloudy | 5 to 10 mph SW |
-| Sunday | 37°F | Mostly Sunny | 5 mph SW |
-| Sunday Night | 21°F | Mostly Clear | 5 to 10 mph S |
+| Today | 34°F | Snow Showers And Patchy Blowing Snow | 10 to 20 mph WNW |
+| Tonight | 10°F | Partly Cloudy | 0 to 15 mph SSW |
+| Sunday | 37°F | Sunny | 5 to 10 mph SSW |
+| Sunday Night | 20°F | Mostly Clear | 5 to 10 mph SSE |
 | Monday | 40°F | Mostly Sunny | 5 to 10 mph SW |
-| Monday Night | 23°F | Mostly Cloudy | 5 mph S |
+| Monday Night | 22°F | Mostly Cloudy | 5 mph S |
+| Tuesday | 43°F | Partly Sunny | 5 to 10 mph SW |
+| Tuesday Night | 24°F | Mostly Cloudy | 5 to 10 mph SSE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6042&lon=-106.5165
 

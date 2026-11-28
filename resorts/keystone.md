@@ -7,10 +7,10 @@ Updated: 2026-11-28
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Nov 27, 5:42 PM MST
-- At fetch: 44°F, wind 16 mph W, mostly cloudy (feels like about 37°F)
+- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Nov 28, 7:11 AM MST
+- At fetch: 29°F, wind 13 mph WSW, snow showers (feels like about 19°F)
 - Lowest NWS wind chill, next 48 h: -2°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 2:54PM MST until November 29 at 12:00AM MST by NWS Denver CO
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 10:35PM MST until November 29 at 12:00AM MST by NWS Denver CO
 
 ## Altitude first
 The base is 9,280 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -18,14 +18,14 @@ The base is 9,280 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| This Afternoon | 46°F | Slight Chance Light Snow | 12 to 21 mph W |
-| Tonight | 28°F | Light Snow | 14 mph WSW |
-| Saturday | 31°F | Light Snow And Patchy Blowing Snow | 14 to 20 mph W |
-| Saturday Night | 7°F | Snow Showers Likely then Mostly Cloudy | 6 to 16 mph WNW |
-| Sunday | 40°F | Sunny | 3 to 8 mph W |
+| Today | 31°F | Snow Showers And Patchy Blowing Snow | 13 to 18 mph W |
+| Tonight | 7°F | Chance Snow Showers then Partly Cloudy | 5 to 13 mph W |
+| Sunday | 40°F | Sunny | 3 to 8 mph WSW |
 | Sunday Night | 15°F | Mostly Clear | 9 mph WSW |
-| Monday | 41°F | Mostly Sunny | 7 to 10 mph W |
-| Monday Night | 18°F | Partly Cloudy | 6 to 9 mph W |
+| Monday | 42°F | Mostly Sunny | 6 to 10 mph W |
+| Monday Night | 17°F | Partly Cloudy | 6 to 9 mph W |
+| Tuesday | 45°F | Mostly Sunny | 3 to 7 mph SW |
+| Tuesday Night | 19°F | Partly Cloudy | 7 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.605&lon=-105.944
 

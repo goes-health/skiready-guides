@@ -7,22 +7,22 @@ Updated: 2026-11-28
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Nov 27, 5:42 PM MST
-- At fetch: 38°F, wind 6 mph S, rain (feels like about 33°F)
-- Lowest NWS wind chill, next 48 h: 26°F (Above 5°F: normal winter day)
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Nov 28, 7:11 AM MST
+- At fetch: 35°F, wind 9 mph W, rain and snow showers (feels like about 28°F)
+- Lowest NWS wind chill, next 48 h: 25°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Tonight | 34°F | Rain then Rain And Snow Showers | 6 to 12 mph SW |
-| Saturday | 35°F | Rain And Snow Showers | 5 to 9 mph W |
-| Saturday Night | 33°F | Rain And Snow | 8 mph W |
-| Sunday | 39°F | Partly Sunny | 7 mph SW |
-| Sunday Night | 35°F | Mostly Cloudy then Light Rain | 8 to 18 mph SE |
-| Monday | 37°F | Light Rain then Rain And Snow Showers | 7 to 25 mph S |
-| Monday Night | 21°F | Chance Snow Showers | 26 to 33 mph NW |
-| Tuesday | 24°F | Partly Sunny | 10 to 26 mph NW |
+| Today | 35°F | Rain And Snow Showers | 9 mph W |
+| Tonight | 33°F | Rain And Snow Showers | 9 mph W |
+| Sunday | 39°F | Partly Sunny | 8 mph SW |
+| Sunday Night | 34°F | Mostly Cloudy then Light Rain | 8 to 17 mph S |
+| Monday | 40°F | Light Rain then Rain And Snow | 7 to 26 mph SW |
+| Monday Night | 20°F | Light Snow | 24 to 28 mph NW |
+| Tuesday | 24°F | Mostly Sunny | 7 to 23 mph NW |
+| Tuesday Night | 21°F | Partly Cloudy | 5 to 8 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 

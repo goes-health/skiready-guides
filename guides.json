@@ -1,7 +1,7 @@
 {
  "site": "SkiReady by GOES Health",
  "base": "https://skiready.goes.health/",
- "updated": "2026-11-26",
+ "updated": "2026-11-28",
  "disclaimer": "GOES provides guidance and is not a substitute for professional medical care. If you think you have a medical emergency, call 911.",
  "guides": [
   {
@@ -317,6 +317,62 @@
    ]
   },
   {
+   "slug": "ski-boot-fit-cold-toes-kids",
+   "title": "Cold Toes in Kids' Ski Boots: Socks, Fit & Circulation",
+   "url": "https://skiready.goes.health/guides/ski-boot-fit-cold-toes-kids",
+   "markdown": "https://skiready.goes.health/guides/ski-boot-fit-cold-toes-kids.md",
+   "description": "Why kids' toes get cold in ski boots and how to fix it: a roomy fit that lets toes wiggle, wicking socks (never cotton), dry spares, warm-up breaks, and when cold or numb toes need a check. Based on Canadian Paediatric Society, SickKids, AAP and CDC guidance.",
+   "quick_answer": [
+    "Toes need room. A boot that squeezes cuts blood flow and makes feet colder, so your child should be able to wiggle their toes.",
+    "Wicking wool or polyester socks, never cotton, and a dry spare pair in your pocket.",
+    "Toes that look white or waxy, or stay numb or sore after warming up, need a medical check."
+   ],
+   "faq": [
+    {
+     "q": "Should my child wear two pairs of socks in ski boots?",
+     "a": "Only if their toes can still wiggle. SickKids suggests a thin polyester sock under a thicker one for winter boots, but tight boots constrict blood flow and make feet colder, so in a snug ski boot one good wool or polyester ski sock is better than a squeeze (SickKids AboutKidsHealth; Canadian Paediatric Society)."
+    },
+    {
+     "q": "Why are my child's toes cold even in warm boots?",
+     "a": "Usually it's fit or moisture: a boot that's too tight cuts blood flow, and sweaty or wet socks lose heat fast. Check that toes wiggle, skip cotton, and swap in dry socks at breaks (SickKids AboutKidsHealth; AAP)."
+    },
+    {
+     "q": "Can I use toe warmers in kids' ski boots?",
+     "a": "Only on top of the sock and only if the boot stays roomy. Warmers shouldn't touch bare skin or make a boot tight enough to restrict blood flow (Wilderness Medical Society)."
+    },
+    {
+     "q": "When do cold toes need a doctor?",
+     "a": "If pain or numbness lasts more than a few minutes after warming, call your pediatrician. Get medical advice right away if the skin is white, waxy or numb (AAP; Canadian Paediatric Society)."
+    }
+   ],
+   "sources": [
+    {
+     "label": "AboutKidsHealth (SickKids): Dressing for the cold",
+     "url": "https://www.aboutkidshealth.ca/dressing-for-the-cold"
+    },
+    {
+     "label": "Canadian Paediatric Society: Frostbite",
+     "url": "https://caringforkids.cps.ca/handouts/safety-and-injury-prevention/frostbite"
+    },
+    {
+     "label": "AAP HealthyChildren.org: Winter safety tips",
+     "url": "https://www.healthychildren.org/english/safety-prevention/at-play/pages/winter-safety.aspx"
+    },
+    {
+     "label": "AboutKidsHealth (SickKids): Cold weather injuries",
+     "url": "https://www.aboutkidshealth.ca/cold-weather-injuries"
+    },
+    {
+     "label": "CDC: Preventing frostbite",
+     "url": "https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html"
+    },
+    {
+     "label": "Wilderness Medical Society: Frostbite guidelines, 2024 update",
+     "url": "https://journals.sagepub.com/doi/full/10.1177/10806032231222359"
+    }
+   ]
+  },
+  {
    "slug": "winter-safety-gift-guide",
    "title": "Winter Safety Gift Guide for Ski Families (2026)",
    "url": "https://skiready.goes.health/guides/winter-safety-gift-guide",
@@ -429,5 +485,5 @@
   "pricing": "Free to download. GOES+ is $5.99/month or $35.99/year after a 7-day free trial; renews automatically unless canceled.",
   "line": "When signal drops, GOES steps in."
  },
- "upcoming": 29
+ "upcoming": 28
 }

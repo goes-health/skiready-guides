@@ -7,10 +7,10 @@ Updated: 2026-11-28
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Nov 27, 5:42 PM MST
-- At fetch: 40°F, wind 10 mph W, mostly cloudy (feels like about 34°F)
-- Lowest NWS wind chill, next 48 h: 3°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 9:54AM MST until November 29 at 5:00AM MST by NWS Grand Junction CO
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Nov 28, 7:11 AM MST
+- At fetch: 31°F, wind 10 mph W, snow showers (feels like about 22°F)
+- Lowest NWS wind chill, next 48 h: 4°F (5°F to -15°F: shorter day, faces covered)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 8:34PM MST until November 29 at 5:00AM MST by NWS Grand Junction CO
 
 ## Altitude first
 The base is 8,120 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -18,14 +18,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| This Afternoon | 43°F | Mostly Cloudy | 10 mph W |
-| Tonight | 30°F | Snow Showers | 10 to 15 mph W |
-| Saturday | 34°F | Snow Showers | 15 mph WNW |
-| Saturday Night | 8°F | Chance Snow Showers then Patchy Fog | 0 to 15 mph WSW |
-| Sunday | 38°F | Patchy Fog then Sunny | 0 to 5 mph SW |
-| Sunday Night | 20°F | Mostly Clear | 5 mph SSW |
-| Monday | 40°F | Mostly Sunny | 0 to 5 mph WSW |
+| Today | 34°F | Snow Showers | 10 to 15 mph WNW |
+| Tonight | 10°F | Slight Chance Snow Showers then Partly Cloudy | 0 to 10 mph SW |
+| Sunday | 38°F | Sunny | 0 to 5 mph SW |
+| Sunday Night | 19°F | Mostly Clear | 0 to 5 mph S |
+| Monday | 40°F | Mostly Sunny | 5 mph SW |
 | Monday Night | 21°F | Mostly Cloudy | 0 to 5 mph SSW |
+| Tuesday | 44°F | Partly Sunny | 0 to 5 mph SSW |
+| Tuesday Night | 21°F | Mostly Cloudy | 0 to 5 mph S |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 
