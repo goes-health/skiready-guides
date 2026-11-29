@@ -3,7 +3,7 @@
 > Dry, sunny cold. Cheeks and noses can get frostnip on a bluebird day without anyone noticing.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-11-28
+Updated: 2026-11-29
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital

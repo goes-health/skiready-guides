@@ -3,7 +3,7 @@
 > Sierra storms come in wet. Damp mittens and soaked layers, not deep cold, are the usual problem for kids.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
-Updated: 2026-11-28
+Updated: 2026-11-29
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)

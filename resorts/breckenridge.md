@@ -3,7 +3,7 @@
 > Highest base on this list. Most families feel the altitude before they feel the cold.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
-Updated: 2026-11-28
+Updated: 2026-11-29
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)

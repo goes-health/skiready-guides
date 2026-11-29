@@ -3,7 +3,7 @@
 > High base plus long gondola and chairlift rides. Wind on the ride up is where cheeks and fingers get cold.
 
 Source page: https://skiready.goes.health/resorts/keystone
-Updated: 2026-11-28
+Updated: 2026-11-29
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)

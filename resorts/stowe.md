@@ -3,7 +3,7 @@
 > Low elevation, but Northeast arctic outbreaks bring the deepest wind chills on this list. Exposed skin is the main risk.
 
 Source page: https://skiready.goes.health/resorts/stowe
-Updated: 2026-11-28
+Updated: 2026-11-29
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)

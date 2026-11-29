@@ -3,7 +3,7 @@
 > Three base areas and plenty of learning-friendly terrain. The summit is about 3,340 ft above the base, so build warm-up breaks into the day before kids get cold, not after. The slopeside medical center keeps daytime hours in ski season; Vail Health Hospital is about 20 minutes away.
 
 Source page: https://skiready.goes.health/resorts/beaver-creek
-Updated: 2026-11-28
+Updated: 2026-11-29
 
 - Base elevation: 8,100 ft; summit: 11,440 ft. Source: [Beaver Creek: Mountain information](https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail); in season, slopeside Beaver Creek Medical Center

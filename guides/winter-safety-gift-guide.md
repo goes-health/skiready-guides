@@ -3,7 +3,7 @@
 > A calm, no-hype gift guide for ski families: warm base layers, mittens, helmets and goggles, hand warmers, and a gift for the grown-up who hikes where signal drops. Based on REI, WinterKids and Sun & Ski guidance.
 
 Source page: https://skiready.goes.health/guides/winter-safety-gift-guide
-Updated: 2026-11-28
+Updated: 2026-11-29
 
 The best gifts for a ski family keep a kid warm, covered and comfortable enough to want another run. Here's a short, practical list, plus one gift for the grown-up who hikes where signal drops.
 

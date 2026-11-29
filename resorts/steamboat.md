@@ -3,7 +3,7 @@
 > Lower base than Summit County, but the summit is about 3,700 ft higher than the base and noticeably colder.
 
 Source page: https://skiready.goes.health/resorts/steamboat
-Updated: 2026-11-28
+Updated: 2026-11-29
 
 - Base elevation: 6,900 ft; summit: 10,568 ft (Mount Werner). Source: [Steamboat Chamber: Steamboat facts & figures](https://www.steamboatchamber.com/discover-steamboat/facts-figures/)
 - Nearest hospital: UCHealth Yampa Valley Medical Center (Steamboat Springs)
