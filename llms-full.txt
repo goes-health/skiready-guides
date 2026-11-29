@@ -44,6 +44,10 @@ Confidence. Outdoors. GOES prepares and educates you to explore with confidence,
 | [Vail Mountain](https://skiready.goes.health/resorts/vail.md) | 8,120 | 11,570 | 9°F, wind 5 mph E, sunny | 2°F | none |
 | [Beaver Creek Resort](https://skiready.goes.health/resorts/beaver-creek.md) | 8,100 | 11,440 | 10°F, wind 5 mph E, sunny | 1°F | none |
 
+## Use GOES in an AI assistant
+- ChatGPT: [GOES Health plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)
+- Claude: [add GOES Health as a custom connector](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (read-only, no account)
+
 ## When signal drops, GOES steps in.
 
 The free GOES Outdoor Health & Safety app keeps frostbite, hypothermia and altitude guidance on your phone offline: an interactive health assessment, 50+ visual how-to guides, and 200+ prevention tips across 60+ medical topics. Founded by wilderness medicine doctors.

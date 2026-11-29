@@ -352,3 +352,10 @@ html:not(.js) .fc-more{display:none}
   .gifts td:nth-child(2){color:var(--night);font-weight:600;padding-bottom:.35rem}
   .gifts td:nth-child(3)::before{content:"Look for"}
 }
+/* AI assistant links (app band) */
+.ai-links{font-size:16px;line-height:1.5;margin:1rem 0 0;color:#D2DADE}
+.ai-links .ai-intro{display:block;margin-bottom:.15rem}
+.ai-links a{color:#fff;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.ai-links .sep{margin:0 .5rem;color:#8FA0A8}
+@media (max-width:520px){.ai-links .sep{display:none}.ai-links .ai-item{display:block}.ai-links .ai-note{display:block;margin-top:-.4rem}}
+.ai-links .ai-note{color:#BCC7CC}
