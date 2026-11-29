@@ -5,7 +5,7 @@
 Source page: https://skiready.goes.health/guides/hypothermia-young-kids-skiing
 Updated: 2026-11-29
 
-Hypothermia on a ski day usually builds slowly: wet layers, a long lesson, a windy lift. The early signs are easy to see once you know them, and dry clothes plus a warm lodge fix most of it.
+Most ski-day chills build slowly and are easy to fix. If they're shivering, head inside, get dry and add layers. Clumsy hands, stumbling or unusual quiet mean act now; shivering that stops while they're still cold means call 911 or ski patrol.
 
 ## Quick answer
 1. Shivering is the body's early warning. Head inside, get dry, add layers, and offer a warm drink.

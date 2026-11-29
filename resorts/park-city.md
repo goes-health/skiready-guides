@@ -1,6 +1,6 @@
-# Park City Mountain with kids: cold-safety & live forecast
+# Park City today: wind chill and kids' cold check
 
-> Dry, sunny cold. Cheeks and noses can get frostnip on a bluebird day without anyone noticing.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 15°F (checked Nov 29, 7:09 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
 Updated: 2026-11-29

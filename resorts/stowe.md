@@ -1,6 +1,6 @@
-# Stowe Mountain Resort with kids: cold-safety & live forecast
+# Stowe today: wind chill and kids' cold check
 
-> Low elevation, but Northeast arctic outbreaks bring the deepest wind chills on this list. Exposed skin is the main risk.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 7°F, around 7:00 AM on Tuesday (checked Nov 29, 9:09 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/stowe
 Updated: 2026-11-29

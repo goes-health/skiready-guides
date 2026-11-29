@@ -1,6 +1,6 @@
-# Vail Mountain with kids: cold-safety & live forecast
+# Vail today: wind chill and kids' cold check
 
-> Big mountain with long lift rides out to the Back Bowls. The summit is about 3,450 ft above the base, so plan warm-up breaks before kids get cold, not after.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 2°F (checked Nov 29, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/vail
 Updated: 2026-11-29

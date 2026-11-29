@@ -10,6 +10,7 @@ Disclaimer: GOES provides guidance and is not a substitute for professional medi
 
 Base URL: https://skiready.goes.health/. Every HTML page has a Markdown twin at the same path + `.md` (home: `index.md`). MCP: https://goes-mcp.goes-health.workers.dev/mcp
 ChatGPT users: the GOES Health plugin is in the ChatGPT plugin directory: https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59 . Claude users can add the same read-only server as a custom connector: https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp
+Grok users: add GOES as a custom connector at https://grok.com/connectors (New Connector → Custom) with the MCP URL https://goes-mcp.goes-health.workers.dev/mcp . Perplexity Pro/Max users: add the same URL as a custom remote connector.
 
 ## Feeds
 - [conditions.json](https://skiready.goes.health/conditions.json): live NWS snapshot per resort (now, 48-hour low wind chill, kids' cold band, alerts, 8 forecast periods, official elevations)

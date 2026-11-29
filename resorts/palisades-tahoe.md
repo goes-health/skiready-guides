@@ -1,6 +1,6 @@
-# Palisades Tahoe (Olympic Valley) with kids: cold-safety & live forecast
+# Palisades Tahoe today: wind chill and kids' cold check
 
-> Sierra storms come in wet. Damp mittens and soaked layers, not deep cold, are the usual problem for kids.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 21°F, around 8:00 AM tomorrow (checked Nov 29, 6:09 AM PST). NWS Wind Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
 Updated: 2026-11-29

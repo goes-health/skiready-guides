@@ -1,6 +1,6 @@
-# Keystone Resort with kids: cold-safety & live forecast
+# Keystone today: wind chill and kids' cold check
 
-> High base plus long gondola and chairlift rides. Wind on the ride up is where cheeks and fingers get cold.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -2°F (checked Nov 29, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/keystone
 Updated: 2026-11-29

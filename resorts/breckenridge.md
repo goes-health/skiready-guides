@@ -1,6 +1,6 @@
-# Breckenridge Ski Resort with kids: cold-safety & live forecast
+# Breckenridge today: wind chill and kids' cold check
 
-> Highest base on this list. Most families feel the altitude before they feel the cold.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F (checked Nov 29, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
 Updated: 2026-11-29

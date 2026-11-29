@@ -1,6 +1,6 @@
-# Steamboat Ski Resort with kids: cold-safety & live forecast
+# Steamboat today: wind chill and kids' cold check
 
-> Lower base than Summit County, but the summit is about 3,700 ft higher than the base and noticeably colder.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 3°F, around 8:00 AM today (checked Nov 29, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/steamboat
 Updated: 2026-11-29

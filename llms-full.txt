@@ -163,7 +163,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 Source page: https://skiready.goes.health/guides/hypothermia-young-kids-skiing
 Updated: 2026-11-29
 
-Hypothermia on a ski day usually builds slowly: wet layers, a long lesson, a windy lift. The early signs are easy to see once you know them, and dry clothes plus a warm lodge fix most of it.
+Most ski-day chills build slowly and are easy to fix. If they're shivering, head inside, get dry and add layers. Clumsy hands, stumbling or unusual quiet mean act now; shivering that stops while they're still cold means call 911 or ski patrol.
 
 ## Quick answer
 1. Shivering is the body's early warning. Head inside, get dry, add layers, and offer a warm drink.
@@ -254,7 +254,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 Source page: https://skiready.goes.health/guides/wind-chill-cutoffs-kids-skiing
 Updated: 2026-11-29
 
-There's no single number every resort uses, but pediatric guidance gives you a clear line. Check the wind chill, not just the temperature, and plan the day around it.
+Go by the wind chill, not the thermometer. At 5°F or colder, shorten time outside and add warm-up breaks; below -15°F, pediatric groups advise against outdoor play for kids. Here's how to plan the day around it.
 
 ## Quick answer
 1. Check the wind chill, not the air temperature. Wind is what freezes cheeks on the lift.
@@ -331,7 +331,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 Source page: https://skiready.goes.health/guides/altitude-cold-family-ski-trip
 Updated: 2026-11-29
 
-Most kids do great at altitude. A slower first day, a night lower down if you can, and knowing the few signs to watch for are all it takes.
+Most kids do fine at altitude. Watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours; rest and don't go higher. A night around Denver (about 5,000 ft) and a short first day help most families.
 
 ## Quick answer
 1. Kids get altitude sickness about as often as adults, possibly a little less. Most do fine.
@@ -752,9 +752,9 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 ---
 
-# Breckenridge Ski Resort with kids: cold-safety & live forecast
+# Breckenridge today: wind chill and kids' cold check
 
-> Highest base on this list. Most families feel the altitude before they feel the cold.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F (checked Nov 29, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
 Updated: 2026-11-29
@@ -804,9 +804,9 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 ---
 
-# Keystone Resort with kids: cold-safety & live forecast
+# Keystone today: wind chill and kids' cold check
 
-> High base plus long gondola and chairlift rides. Wind on the ride up is where cheeks and fingers get cold.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -2°F (checked Nov 29, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/keystone
 Updated: 2026-11-29
@@ -856,9 +856,9 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 ---
 
-# Steamboat Ski Resort with kids: cold-safety & live forecast
+# Steamboat today: wind chill and kids' cold check
 
-> Lower base than Summit County, but the summit is about 3,700 ft higher than the base and noticeably colder.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 3°F, around 8:00 AM today (checked Nov 29, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/steamboat
 Updated: 2026-11-29
@@ -905,9 +905,9 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 ---
 
-# Park City Mountain with kids: cold-safety & live forecast
+# Park City today: wind chill and kids' cold check
 
-> Dry, sunny cold. Cheeks and noses can get frostnip on a bluebird day without anyone noticing.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 15°F (checked Nov 29, 7:09 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
 Updated: 2026-11-29
@@ -954,9 +954,9 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 ---
 
-# Palisades Tahoe (Olympic Valley) with kids: cold-safety & live forecast
+# Palisades Tahoe today: wind chill and kids' cold check
 
-> Sierra storms come in wet. Damp mittens and soaked layers, not deep cold, are the usual problem for kids.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 21°F, around 8:00 AM tomorrow (checked Nov 29, 6:09 AM PST). NWS Wind Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
 Updated: 2026-11-29
@@ -1003,9 +1003,9 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 ---
 
-# Stowe Mountain Resort with kids: cold-safety & live forecast
+# Stowe today: wind chill and kids' cold check
 
-> Low elevation, but Northeast arctic outbreaks bring the deepest wind chills on this list. Exposed skin is the main risk.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 7°F, around 7:00 AM on Tuesday (checked Nov 29, 9:09 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/stowe
 Updated: 2026-11-29
@@ -1052,9 +1052,9 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 ---
 
-# Vail Mountain with kids: cold-safety & live forecast
+# Vail today: wind chill and kids' cold check
 
-> Big mountain with long lift rides out to the Back Bowls. The summit is about 3,450 ft above the base, so plan warm-up breaks before kids get cold, not after.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 2°F (checked Nov 29, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/vail
 Updated: 2026-11-29
@@ -1104,9 +1104,9 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 ---
 
-# Beaver Creek Resort with kids: cold-safety & live forecast
+# Beaver Creek today: wind chill and kids' cold check
 
-> Three base areas and plenty of learning-friendly terrain. The summit is about 3,340 ft above the base, so build warm-up breaks into the day before kids get cold, not after. The slopeside medical center keeps daytime hours in ski season; Vail Health Hospital is about 20 minutes away.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 1°F (checked Nov 29, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/beaver-creek
 Updated: 2026-11-29

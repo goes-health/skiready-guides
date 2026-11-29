@@ -5,7 +5,7 @@
 Source page: https://skiready.goes.health/guides/wind-chill-cutoffs-kids-skiing
 Updated: 2026-11-29
 
-There's no single number every resort uses, but pediatric guidance gives you a clear line. Check the wind chill, not just the temperature, and plan the day around it.
+Go by the wind chill, not the thermometer. At 5°F or colder, shorten time outside and add warm-up breaks; below -15°F, pediatric groups advise against outdoor play for kids. Here's how to plan the day around it.
 
 ## Quick answer
 1. Check the wind chill, not the air temperature. Wind is what freezes cheeks on the lift.

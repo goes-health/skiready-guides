@@ -1,6 +1,6 @@
-# Beaver Creek Resort with kids: cold-safety & live forecast
+# Beaver Creek today: wind chill and kids' cold check
 
-> Three base areas and plenty of learning-friendly terrain. The summit is about 3,340 ft above the base, so build warm-up breaks into the day before kids get cold, not after. The slopeside medical center keeps daytime hours in ski season; Vail Health Hospital is about 20 minutes away.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 1°F (checked Nov 29, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/beaver-creek
 Updated: 2026-11-29

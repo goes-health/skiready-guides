@@ -5,7 +5,7 @@
 Source page: https://skiready.goes.health/guides/altitude-cold-family-ski-trip
 Updated: 2026-11-29
 
-Most kids do great at altitude. A slower first day, a night lower down if you can, and knowing the few signs to watch for are all it takes.
+Most kids do fine at altitude. Watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours; rest and don't go higher. A night around Denver (about 5,000 ft) and a short first day help most families.
 
 ## Quick answer
 1. Kids get altitude sickness about as often as adults, possibly a little less. Most do fine.
