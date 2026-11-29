@@ -7,22 +7,22 @@ Updated: 2026-11-29
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Nov 28, 7:11 AM MST
-- At fetch: 32°F, wind calm, mostly cloudy (feels like about 32°F)
-- Lowest NWS wind chill, next 48 h: 22°F (Above 5°F: normal winter day)
-- Active NWS alerts: Lake Wind Advisory: Lake Wind Advisory issued November 27 at 2:18PM PST until November 30 at 10:00AM PST by NWS Reno NV
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Nov 29, 7:09 AM MST
+- At fetch: 35°F, wind 10 mph SW, clear (feels like about 27°F)
+- Lowest NWS wind chill, next 48 h: 21°F (Above 5°F: normal winter day)
+- Active NWS alerts: Wind Advisory: Wind Advisory issued November 28 at 10:18AM PST until November 30 at 10:00AM PST by NWS Reno NV
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Overnight | 30°F | Mostly Cloudy | 0 mph  |
-| Saturday | 51°F | Partly Sunny | 0 mph  |
-| Saturday Night | 32°F | Partly Cloudy | 0 to 10 mph S |
-| Sunday | 46°F | Mostly Sunny then Rain And Snow | 10 mph SW |
-| Sunday Night | 32°F | Rain And Snow | 10 to 20 mph SW |
-| Monday | 41°F | Rain And Snow | 5 to 20 mph SW |
+| Today | 47°F | Mostly Sunny then Rain And Snow | 10 to 15 mph SW |
+| Tonight | 32°F | Rain And Snow | 15 to 20 mph SW |
+| Monday | 40°F | Rain And Snow | 5 to 20 mph SW |
 | Monday Night | 29°F | Rain And Snow | 0 to 5 mph SW |
-| Tuesday | 40°F | Light Snow Likely | 0 to 5 mph N |
+| Tuesday | 40°F | Light Snow then Mostly Cloudy | 0 to 5 mph E |
+| Tuesday Night | 27°F | Mostly Cloudy | 5 to 15 mph NE |
+| Wednesday | 42°F | Mostly Sunny | 0 to 10 mph E |
+| Wednesday Night | 24°F | Partly Cloudy | 0 to 5 mph SE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354
 

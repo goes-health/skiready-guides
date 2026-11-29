@@ -7,22 +7,22 @@ Updated: 2026-11-29
 
 - Base elevation: 6,900 ft; summit: 10,568 ft (Mount Werner). Source: [Steamboat Chamber: Steamboat facts & figures](https://www.steamboatchamber.com/discover-steamboat/facts-figures/)
 - Nearest hospital: UCHealth Yampa Valley Medical Center (Steamboat Springs)
-- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Nov 28, 7:11 AM MST
-- At fetch: 31°F, wind 5 mph S, snow showers (feels like about 26°F)
-- Lowest NWS wind chill, next 48 h: 12°F (Above 5°F: normal winter day)
+- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Nov 29, 7:09 AM MST
+- At fetch: 10°F, wind calm, areas of fog (feels like about 10°F)
+- Lowest NWS wind chill, next 48 h: 3°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 38°F | Snow Showers And Patchy Blowing Snow | 5 to 20 mph W |
-| Tonight | 11°F | Areas Of Fog | 0 to 5 mph SSW |
-| Sunday | 38°F | Areas Of Fog then Mostly Sunny | 0 mph  |
-| Sunday Night | 18°F | Mostly Clear | 0 to 5 mph ESE |
-| Monday | 42°F | Mostly Sunny | 0 to 5 mph SW |
-| Monday Night | 23°F | Mostly Cloudy | 0 to 5 mph SSE |
-| Tuesday | 45°F | Partly Sunny then Slight Chance Snow Showers | 0 to 5 mph S |
-| Tuesday Night | 23°F | Slight Chance Snow Showers | 0 to 5 mph SE |
+| Today | 38°F | Areas Of Fog then Mostly Sunny | 0 to 5 mph SE |
+| Tonight | 17°F | Mostly Clear | 0 to 5 mph SE |
+| Monday | 43°F | Mostly Sunny | 0 to 5 mph SW |
+| Monday Night | 21°F | Mostly Cloudy | 0 to 5 mph S |
+| Tuesday | 45°F | Partly Sunny | 0 to 5 mph S |
+| Tuesday Night | 22°F | Mostly Cloudy | 0 to 5 mph SE |
+| Wednesday | 46°F | Partly Sunny then Chance Snow Showers | 0 mph  |
+| Wednesday Night | 20°F | Chance Snow Showers | 0 to 5 mph ENE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.4575&lon=-106.804
 

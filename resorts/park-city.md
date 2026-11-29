@@ -7,22 +7,22 @@ Updated: 2026-11-29
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Nov 28, 7:11 AM MST
-- At fetch: 35°F, wind 18 mph W, rain and snow (feels like about 24°F)
-- Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Nov 29, 7:09 AM MST
+- At fetch: 21°F, wind 5 mph SSE, partly sunny (feels like about 14°F)
+- Lowest NWS wind chill, next 48 h: 15°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 37°F | Rain And Snow | 3 to 24 mph WNW |
-| Tonight | 19°F | Partly Cloudy | 5 mph SW |
-| Sunday | 45°F | Partly Sunny | 5 to 8 mph SSE |
-| Sunday Night | 30°F | Partly Cloudy then Chance Light Snow | 8 to 12 mph S |
-| Monday | 42°F | Chance Light Snow | 3 to 8 mph S |
-| Monday Night | 30°F | Rain And Snow Likely | 3 to 7 mph S |
-| Tuesday | 40°F | Rain And Snow Likely | 6 mph SSE |
-| Tuesday Night | 30°F | Rain And Snow Likely | 2 to 7 mph SSE |
+| Today | 45°F | Mostly Sunny | 5 to 12 mph S |
+| Tonight | 30°F | Partly Cloudy | 12 mph SSW |
+| Monday | 43°F | Chance Rain And Snow | 3 to 10 mph S |
+| Monday Night | 30°F | Rain And Snow | 6 mph S |
+| Tuesday | 41°F | Light Snow | 5 mph SSE |
+| Tuesday Night | 30°F | Rain And Snow | 1 to 6 mph SSE |
+| Wednesday | 41°F | Chance Rain And Snow then Partly Sunny | 0 to 3 mph N |
+| Wednesday Night | 26°F | Mostly Cloudy | 0 to 3 mph NNW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 

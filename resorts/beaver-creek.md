@@ -7,10 +7,10 @@ Updated: 2026-11-29
 
 - Base elevation: 8,100 ft; summit: 11,440 ft. Source: [Beaver Creek: Mountain information](https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail); in season, slopeside Beaver Creek Medical Center
-- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Nov 28, 7:11 AM MST
-- At fetch: 32°F, wind 10 mph WNW, snow showers (feels like about 24°F)
-- Lowest NWS wind chill, next 48 h: 3°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 8:34PM MST until November 29 at 5:00AM MST by NWS Grand Junction CO
+- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Nov 29, 7:09 AM MST
+- At fetch: 10°F, wind 5 mph E, sunny (feels like about 1°F)
+- Lowest NWS wind chill, next 48 h: 1°F (5°F to -15°F: shorter day, faces covered)
+- Active NWS alerts: none
 
 ## Altitude first
 The base is 8,100 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -18,14 +18,14 @@ The base is 8,100 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 34°F | Snow Showers And Patchy Blowing Snow | 10 to 20 mph WNW |
-| Tonight | 10°F | Partly Cloudy | 0 to 15 mph SSW |
-| Sunday | 37°F | Sunny | 5 to 10 mph SSW |
-| Sunday Night | 20°F | Mostly Clear | 5 to 10 mph SSE |
+| Today | 37°F | Mostly Sunny | 5 mph NNW |
+| Tonight | 19°F | Partly Cloudy | 5 to 10 mph SE |
 | Monday | 40°F | Mostly Sunny | 5 to 10 mph SW |
 | Monday Night | 22°F | Mostly Cloudy | 5 mph S |
-| Tuesday | 43°F | Partly Sunny | 5 to 10 mph SW |
-| Tuesday Night | 24°F | Mostly Cloudy | 5 to 10 mph SSE |
+| Tuesday | 42°F | Partly Sunny | 5 to 10 mph SW |
+| Tuesday Night | 22°F | Mostly Cloudy | 5 to 10 mph SSE |
+| Wednesday | 43°F | Chance Snow Showers | 0 to 10 mph NNE |
+| Wednesday Night | 24°F | Chance Snow Showers | 0 to 5 mph E |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6042&lon=-106.5165
 

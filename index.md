@@ -39,17 +39,17 @@ Holiday gift idea for people who ski, hike or travel where cell service drops. [
 - [Cold Toes in Kids' Ski Boots: Socks, Fit & Circulation](https://skiready.goes.health/guides/ski-boot-fit-cold-toes-kids.md): Why kids' toes get cold in ski boots and how to fix it: a roomy fit that lets toes wiggle, wicking socks (never cotton), dry spares, warm-up breaks, and when cold or numb toes need a check. Based on Canadian Paediatric Society, SickKids, AAP and CDC guidance.
 - [Winter Safety Gift Guide for Ski Families (2026)](https://skiready.goes.health/guides/winter-safety-gift-guide.md): A calm, no-hype gift guide for ski families: warm base layers, mittens, helmets and goggles, hand warmers, and a gift for the grown-up who hikes where signal drops. Based on REI, WinterKids and Sun & Ski guidance.
 
-## Resorts (NWS fetched Nov 28, 7:11 AM MST)
+## Resorts (NWS fetched Nov 29, 7:09 AM MST)
 | Resort | Base ft | Summit ft | Now | 48-hr low wind chill | NWS alerts |
 |---|---|---|---|---|---|
-| [Breckenridge Ski Resort](https://skiready.goes.health/resorts/breckenridge.md) | 9,600 | 12,998 | 30°F, wind 15 mph WSW, snow showers | -2°F | Winter Weather Advisory |
-| [Keystone Resort](https://skiready.goes.health/resorts/keystone.md) | 9,280 | 12,408 | 29°F, wind 13 mph WSW, snow showers | -2°F | Winter Weather Advisory |
-| [Steamboat Ski Resort](https://skiready.goes.health/resorts/steamboat.md) | 6,900 | 10,568 | 31°F, wind 5 mph S, snow showers | 12°F | none |
-| [Park City Mountain](https://skiready.goes.health/resorts/park-city.md) | 6,800 | 10,026 | 35°F, wind 18 mph W, rain and snow | 13°F | none |
-| [Palisades Tahoe (Olympic Valley)](https://skiready.goes.health/resorts/palisades-tahoe.md) | 6,200 | 9,050 | 32°F, wind calm, mostly cloudy | 22°F | Lake Wind Advisory |
-| [Stowe Mountain Resort](https://skiready.goes.health/resorts/stowe.md) | 1,559 | 4,395 | 35°F, wind 9 mph W, rain and snow showers | 25°F | none |
-| [Vail Mountain](https://skiready.goes.health/resorts/vail.md) | 8,120 | 11,570 | 31°F, wind 10 mph W, snow showers | 4°F | Winter Weather Advisory |
-| [Beaver Creek Resort](https://skiready.goes.health/resorts/beaver-creek.md) | 8,100 | 11,440 | 32°F, wind 10 mph WNW, snow showers | 3°F | Winter Weather Advisory |
+| [Breckenridge Ski Resort](https://skiready.goes.health/resorts/breckenridge.md) | 9,600 | 12,998 | 7°F, wind 5 mph SW, sunny | -3°F | none |
+| [Keystone Resort](https://skiready.goes.health/resorts/keystone.md) | 9,280 | 12,408 | 7°F, wind 5 mph SW, sunny | -2°F | none |
+| [Steamboat Ski Resort](https://skiready.goes.health/resorts/steamboat.md) | 6,900 | 10,568 | 10°F, wind calm, areas of fog | 3°F | none |
+| [Park City Mountain](https://skiready.goes.health/resorts/park-city.md) | 6,800 | 10,026 | 21°F, wind 5 mph SSE, partly sunny | 15°F | none |
+| [Palisades Tahoe (Olympic Valley)](https://skiready.goes.health/resorts/palisades-tahoe.md) | 6,200 | 9,050 | 35°F, wind 10 mph SW, clear | 21°F | Wind Advisory |
+| [Stowe Mountain Resort](https://skiready.goes.health/resorts/stowe.md) | 1,559 | 4,395 | 35°F, wind 7 mph W, partly sunny | 7°F | none |
+| [Vail Mountain](https://skiready.goes.health/resorts/vail.md) | 8,120 | 11,570 | 9°F, wind 5 mph E, sunny | 2°F | none |
+| [Beaver Creek Resort](https://skiready.goes.health/resorts/beaver-creek.md) | 8,100 | 11,440 | 10°F, wind 5 mph E, sunny | 1°F | none |
 
 ## When signal drops, GOES steps in.
 

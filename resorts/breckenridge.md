@@ -7,10 +7,10 @@ Updated: 2026-11-29
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Nov 28, 7:11 AM MST
-- At fetch: 30°F, wind 15 mph WSW, snow showers (feels like about 19°F)
-- Lowest NWS wind chill, next 48 h: -2°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued November 27 at 10:35PM MST until November 29 at 12:00AM MST by NWS Denver CO
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Nov 29, 7:09 AM MST
+- At fetch: 7°F, wind 5 mph SW, sunny (feels like about -2°F)
+- Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
+- Active NWS alerts: none
 
 ## Altitude first
 The base is 9,600 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -18,14 +18,14 @@ The base is 9,600 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 31°F | Snow Showers And Patchy Blowing Snow | 15 to 20 mph W |
-| Tonight | 8°F | Chance Snow Showers then Partly Cloudy | 6 to 16 mph WNW |
-| Sunday | 40°F | Sunny | 5 to 8 mph W |
-| Sunday Night | 16°F | Mostly Clear | 7 to 10 mph WSW |
-| Monday | 41°F | Mostly Sunny | 7 to 10 mph W |
-| Monday Night | 17°F | Partly Cloudy | 6 to 10 mph W |
-| Tuesday | 45°F | Mostly Sunny | 5 to 8 mph SW |
-| Tuesday Night | 18°F | Partly Cloudy | 3 to 8 mph SW |
+| Today | 39°F | Sunny | 3 to 8 mph WSW |
+| Tonight | 17°F | Mostly Clear | 8 mph WSW |
+| Monday | 40°F | Sunny | 6 to 10 mph WSW |
+| Monday Night | 17°F | Partly Cloudy | 5 to 8 mph WSW |
+| Tuesday | 44°F | Mostly Sunny | 5 to 8 mph WSW |
+| Tuesday Night | 16°F | Partly Cloudy | 5 to 8 mph SW |
+| Wednesday | 43°F | Partly Sunny then Snow Showers Likely | 5 mph SSE |
+| Wednesday Night | 19°F | Snow Showers Likely | 3 to 7 mph N |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07
 
