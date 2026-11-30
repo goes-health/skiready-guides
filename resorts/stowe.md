@@ -1,13 +1,13 @@
 # Stowe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 8°F, around 3:00 AM tomorrow (checked Nov 30, 9:29 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 8°F, around 3:00 AM tomorrow (checked Nov 30, 9:45 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/stowe
 Updated: 2026-11-30
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Nov 30, 7:29 AM MST
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Nov 30, 7:45 AM MST
 - At fetch: 40°F, wind 14 mph S, light rain (feels like about 32°F)
 - Lowest NWS wind chill, next 48 h: 8°F (Above 5°F: normal winter day)
 - Active NWS alerts: none

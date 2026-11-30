@@ -1,15 +1,15 @@
 # Palisades Tahoe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 20°F, around 8:00 AM today (checked Nov 30, 6:29 AM PST). NWS Wind Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 19°F, around 6:00 AM on Wednesday (checked Nov 30, 6:45 AM PST). NWS Wind Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
 Updated: 2026-11-30
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Nov 30, 7:29 AM MST
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Nov 30, 7:45 AM MST
 - At fetch: 33°F, wind 20 mph SW, rain and snow (feels like about 21°F)
-- Lowest NWS wind chill, next 48 h: 20°F (Above 5°F: normal winter day)
+- Lowest NWS wind chill, next 48 h: 19°F (Above 5°F: normal winter day)
 - Active NWS alerts: Wind Advisory: Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV
 
 ## NWS forecast

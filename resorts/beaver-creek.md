@@ -1,15 +1,15 @@
 # Beaver Creek today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 15°F, around 7:00 AM tomorrow (checked Nov 30, 7:29 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 10°F (checked Nov 30, 7:45 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/beaver-creek
 Updated: 2026-11-30
 
 - Base elevation: 8,100 ft; summit: 11,440 ft. Source: [Beaver Creek: Mountain information](https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail); in season, slopeside Beaver Creek Medical Center
-- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Nov 30, 7:29 AM MST
+- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Nov 30, 7:45 AM MST
 - At fetch: 24°F, wind 5 mph SE, sunny (feels like about 18°F)
-- Lowest NWS wind chill, next 48 h: 15°F (Above 5°F: normal winter day)
+- Lowest NWS wind chill, next 48 h: 10°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## Altitude first
