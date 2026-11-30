@@ -1,28 +1,28 @@
 # Steamboat today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 3°F, around 8:00 AM today (checked Nov 29, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 13°F, around 6:00 AM tomorrow (checked Nov 30, 7:29 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/steamboat
-Updated: 2026-11-29
+Updated: 2026-11-30
 
 - Base elevation: 6,900 ft; summit: 10,568 ft (Mount Werner). Source: [Steamboat Chamber: Steamboat facts & figures](https://www.steamboatchamber.com/discover-steamboat/facts-figures/)
 - Nearest hospital: UCHealth Yampa Valley Medical Center (Steamboat Springs)
-- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Nov 29, 7:09 AM MST
-- At fetch: 10°F, wind calm, areas of fog (feels like about 10°F)
-- Lowest NWS wind chill, next 48 h: 3°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Nov 30, 7:29 AM MST
+- At fetch: 24°F, wind 5 mph SSE, mostly sunny (feels like about 18°F)
+- Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 38°F | Areas Of Fog then Mostly Sunny | 0 to 5 mph SE |
-| Tonight | 17°F | Mostly Clear | 0 to 5 mph SE |
-| Monday | 43°F | Mostly Sunny | 0 to 5 mph SW |
-| Monday Night | 21°F | Mostly Cloudy | 0 to 5 mph S |
-| Tuesday | 45°F | Partly Sunny | 0 to 5 mph S |
-| Tuesday Night | 22°F | Mostly Cloudy | 0 to 5 mph SE |
-| Wednesday | 46°F | Partly Sunny then Chance Snow Showers | 0 mph  |
-| Wednesday Night | 20°F | Chance Snow Showers | 0 to 5 mph ENE |
+| Today | 42°F | Partly Sunny | 5 mph SW |
+| Tonight | 20°F | Mostly Cloudy then Patchy Fog | 0 to 5 mph SSE |
+| Tuesday | 46°F | Mostly Cloudy | 0 to 5 mph S |
+| Tuesday Night | 22°F | Mostly Cloudy | 5 mph SE |
+| Wednesday | 46°F | Partly Sunny then Slight Chance Rain Showers | 0 mph  |
+| Wednesday Night | 21°F | Slight Chance Rain And Snow Showers | 0 to 5 mph ENE |
+| Thursday | 42°F | Mostly Sunny | 0 mph  |
+| Thursday Night | 20°F | Partly Cloudy | 0 mph  |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.4575&lon=-106.804
 

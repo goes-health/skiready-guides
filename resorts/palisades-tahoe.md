@@ -1,28 +1,28 @@
 # Palisades Tahoe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 21°F, around 8:00 AM tomorrow (checked Nov 29, 6:09 AM PST). NWS Wind Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 20°F, around 8:00 AM today (checked Nov 30, 6:29 AM PST). NWS Wind Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
-Updated: 2026-11-29
+Updated: 2026-11-30
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Nov 29, 7:09 AM MST
-- At fetch: 35°F, wind 10 mph SW, clear (feels like about 27°F)
-- Lowest NWS wind chill, next 48 h: 21°F (Above 5°F: normal winter day)
-- Active NWS alerts: Wind Advisory: Wind Advisory issued November 28 at 10:18AM PST until November 30 at 10:00AM PST by NWS Reno NV
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Nov 30, 7:29 AM MST
+- At fetch: 33°F, wind 20 mph SW, rain and snow (feels like about 21°F)
+- Lowest NWS wind chill, next 48 h: 20°F (Above 5°F: normal winter day)
+- Active NWS alerts: Wind Advisory: Wind Advisory issued November 29 at 5:13PM PST until November 30 at 10:00AM PST by NWS Reno NV
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 47°F | Mostly Sunny then Rain And Snow | 10 to 15 mph SW |
-| Tonight | 32°F | Rain And Snow | 15 to 20 mph SW |
-| Monday | 40°F | Rain And Snow | 5 to 20 mph SW |
-| Monday Night | 29°F | Rain And Snow | 0 to 5 mph SW |
-| Tuesday | 40°F | Light Snow then Mostly Cloudy | 0 to 5 mph E |
-| Tuesday Night | 27°F | Mostly Cloudy | 5 to 15 mph NE |
+| Today | 40°F | Rain And Snow | 5 to 20 mph SW |
+| Tonight | 30°F | Rain And Snow | 0 to 5 mph S |
+| Tuesday | 40°F | Rain And Snow then Mostly Cloudy | 0 to 5 mph NE |
+| Tuesday Night | 28°F | Mostly Cloudy | 5 to 10 mph NE |
 | Wednesday | 42°F | Mostly Sunny | 0 to 10 mph E |
-| Wednesday Night | 24°F | Partly Cloudy | 0 to 5 mph SE |
+| Wednesday Night | 25°F | Partly Cloudy | 0 to 5 mph SE |
+| Thursday | 43°F | Slight Chance Light Rain then Rain And Snow Likely | 0 to 5 mph SW |
+| Thursday Night | 29°F | Light Snow | 0 mph  |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354
 

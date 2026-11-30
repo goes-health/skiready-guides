@@ -1,28 +1,28 @@
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 15°F (checked Nov 29, 7:09 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 25°F (checked Nov 30, 7:29 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-11-29
+Updated: 2026-11-30
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Nov 29, 7:09 AM MST
-- At fetch: 21°F, wind 5 mph SSE, partly sunny (feels like about 14°F)
-- Lowest NWS wind chill, next 48 h: 15°F (Above 5°F: normal winter day)
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Nov 30, 7:29 AM MST
+- At fetch: 33°F, wind 10 mph S, chance light snow (feels like about 25°F)
+- Lowest NWS wind chill, next 48 h: 25°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 45°F | Mostly Sunny | 5 to 12 mph S |
-| Tonight | 30°F | Partly Cloudy | 12 mph SSW |
-| Monday | 43°F | Chance Rain And Snow | 3 to 10 mph S |
-| Monday Night | 30°F | Rain And Snow | 6 mph S |
-| Tuesday | 41°F | Light Snow | 5 mph SSE |
-| Tuesday Night | 30°F | Rain And Snow | 1 to 6 mph SSE |
-| Wednesday | 41°F | Chance Rain And Snow then Partly Sunny | 0 to 3 mph N |
-| Wednesday Night | 26°F | Mostly Cloudy | 0 to 3 mph NNW |
+| Today | 42°F | Chance Light Snow | 5 to 10 mph SSW |
+| Tonight | 29°F | Rain And Snow | 6 mph S |
+| Tuesday | 42°F | Rain And Snow | 6 mph SSE |
+| Tuesday Night | 31°F | Rain And Snow Likely | 1 to 9 mph SSE |
+| Wednesday | 44°F | Slight Chance Light Snow | 0 to 3 mph S |
+| Wednesday Night | 27°F | Mostly Cloudy | 0 to 3 mph NNW |
+| Thursday | 42°F | Mostly Sunny | 1 mph WNW |
+| Thursday Night | 29°F | Mostly Cloudy then Chance Light Snow | 3 mph S |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 
