@@ -3,7 +3,7 @@
 > A calm, no-hype gift guide for ski families: warm base layers, mittens, helmets and goggles, hand warmers, and a gift for the grown-up who hikes where signal drops. Based on REI, WinterKids and Sun & Ski guidance.
 
 Source page: https://skiready.goes.health/guides/winter-safety-gift-guide
-Updated: 2026-12-01
+Updated: 2026-11-30
 
 The best gifts for a ski family keep a kid warm, covered and comfortable enough to want another run. Here's a short, practical list, plus one gift for the grown-up who hikes where signal drops.
 
@@ -36,6 +36,10 @@ Not every gift goes on the mountain. If someone you love hikes, camps or travels
 
 GOES+ is bought in the App Store or Google Play by the person who will use it, so there's no gift-subscription button. The simple route is an Apple or Google Play gift card, then help them download GOES and start the 7-day free trial.
 
+## Sale note, through Nov 30
+
+Smartwool lists 25% off full-price items at smartwool.com with code MERINO25 until Nov 30, 2026 at 11:59 PM MST. It excludes Winterloft and Smartloft and isn't valid at other retailers. ([Smartwool](https://www.smartwool.com/en-us/pages/bfcm-25-off-terms)) Terms can change, so check the page first. SkiReady has no affiliate link or payment from Smartwool.
+
 ## Parent FAQ
 
 **Can I give GOES+ as a gift?**
@@ -55,6 +59,7 @@ Skip it. Cotton holds sweat and gets cold, so choose merino or a synthetic base 
 - [WinterKids: Ski & snowboarding gear checklist for kids](https://www.winterkids.com/blog/1241/kids-ski-snowboard-gear-checklist)
 - [Sun & Ski: Kids' ski and snowboard gear guide, 2026/2027](https://www.sunandski.com/blog/gear-guides/outdoor-expert-top-picks-for-2026-2027-kids-ski-and-snowboard-gear-guide)
 - [Wilderness Medical Society: Frostbite guidelines, 2024 update](https://journals.sagepub.com/doi/full/10.1177/10806032231222359)
+- [Smartwool: Black Friday & Cyber Monday 25% off terms](https://www.smartwool.com/en-us/pages/bfcm-25-off-terms)
 
 ## When signal drops, GOES steps in.
 

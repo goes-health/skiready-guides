@@ -1,14 +1,14 @@
 # Vail today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 12°F, around 6:00 AM tomorrow (checked Dec 1, 7:11 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 12°F (checked Nov 30, 7:45 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/vail
-Updated: 2026-12-01
+Updated: 2026-11-30
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 1, 7:11 AM MST
-- At fetch: 26°F, wind 5 mph ESE, partly sunny (feels like about 20°F)
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Nov 30, 7:45 AM MST
+- At fetch: 24°F, wind 5 mph E, sunny (feels like about 18°F)
 - Lowest NWS wind chill, next 48 h: 12°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
@@ -18,14 +18,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 45°F | Mostly Sunny | 5 mph SSW |
-| Tonight | 22°F | Partly Cloudy | 5 to 10 mph SE |
-| Wednesday | 47°F | Chance Snow Showers | 0 to 10 mph ESE |
-| Wednesday Night | 27°F | Snow Showers | 0 to 5 mph NE |
-| Thursday | 39°F | Chance Snow Showers then Partly Sunny | 0 to 5 mph WNW |
+| Today | 40°F | Mostly Sunny | 5 to 10 mph SSW |
+| Tonight | 20°F | Mostly Cloudy | 5 to 10 mph SSW |
+| Tuesday | 44°F | Partly Sunny | 5 mph SSW |
+| Tuesday Night | 21°F | Partly Cloudy | 5 to 10 mph S |
+| Wednesday | 45°F | Partly Sunny then Chance Snow Showers | 0 to 5 mph SSE |
+| Wednesday Night | 26°F | Snow Showers Likely | 0 mph  |
+| Thursday | 39°F | Chance Snow Showers then Partly Sunny | 0 to 5 mph NNW |
 | Thursday Night | 21°F | Mostly Cloudy | 0 mph  |
-| Friday | 43°F | Mostly Cloudy then Slight Chance Snow Showers | 0 to 5 mph SW |
-| Friday Night | 22°F | Chance Snow Showers | 0 to 5 mph SSE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 

@@ -1,7 +1,7 @@
 {
  "site": "SkiReady by GOES Health",
  "base": "https://skiready.goes.health/",
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "disclaimer": "GOES provides guidance and is not a substitute for professional medical care. If you think you have a medical emergency, call 911.",
  "guides": [
   {
@@ -373,6 +373,66 @@
    ]
   },
   {
+   "slug": "kids-ski-school-cold-day-dropoff",
+   "title": "Ski School Drop-Off on a Cold Day: What to Pack and Tell the Instructor",
+   "url": "https://skiready.goes.health/guides/kids-ski-school-cold-day-dropoff",
+   "markdown": "https://skiready.goes.health/guides/kids-ski-school-cold-day-dropoff.md",
+   "description": "A calm checklist for dropping kids at ski school on a cold day: the layers to put on, the dry spares to pack, what to tell the instructor about how your child shows cold, the wind chill numbers to check, and what to look for at pickup. Based on AAP, SickKids, Canadian Paediatric Society, CDC and NWS guidance.",
+   "quick_answer": [
+    "Check the wind chill first. Below -15°F, pediatric guidance says to avoid outdoor play, so ask about an indoor or half-day option.",
+    "Several thin layers, no cotton, plus a dry spare pair of mittens and socks with your child's name on them.",
+    "Tell the instructor how your child shows they're cold (clumsy hands, tired, unusually quiet) and how to reach you."
+   ],
+   "faq": [
+    {
+     "q": "How cold is too cold for ski school?",
+     "a": "Check the wind chill. AAP advises avoiding outdoor play below -15°F (temperature or wind chill), and the Canadian Paediatric Society suggests keeping kids indoors at -27°C (-16°F) or colder. Ski school policies vary, so call the program and ask about an indoor or half-day option (AAP; CPS)."
+    },
+    {
+     "q": "What spare gear should I pack for ski school?",
+     "a": "A dry spare pair of mittens and socks in a labeled bag, plus a neck tube or balaclava. Wet clothing should be changed right away, and several thin, non-cotton layers keep kids warm and dry (AAP; SickKids AboutKidsHealth)."
+    },
+    {
+     "q": "What should I tell the instructor on a cold day?",
+     "a": "How your child shows they're cold (many little kids can't say it), how to reach you, where to meet if phones lose signal, and any medical needs their doctor has told you about (SickKids AboutKidsHealth)."
+    },
+    {
+     "q": "What should I check at pickup?",
+     "a": "Cheeks, nose, ears, fingers and toes. Red, stinging skin is frostnip; white, gray or waxy, firm or numb skin can be frostbite and should be checked by a health care provider. Confusion, slurred speech or unusual drowsiness can be hypothermia: call 911 (CPS; CDC; SickKids AboutKidsHealth)."
+    }
+   ],
+   "sources": [
+    {
+     "label": "AAP HealthyChildren.org: Winter safety tips",
+     "url": "https://www.healthychildren.org/english/safety-prevention/at-play/pages/winter-safety.aspx"
+    },
+    {
+     "label": "AboutKidsHealth (SickKids): Dressing for the cold",
+     "url": "https://www.aboutkidshealth.ca/dressing-for-the-cold"
+    },
+    {
+     "label": "AboutKidsHealth (SickKids): Cold weather injuries",
+     "url": "https://www.aboutkidshealth.ca/cold-weather-injuries"
+    },
+    {
+     "label": "Canadian Paediatric Society: Frostbite",
+     "url": "https://caringforkids.cps.ca/handouts/safety-and-injury-prevention/frostbite"
+    },
+    {
+     "label": "CDC: Preventing frostbite",
+     "url": "https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html"
+    },
+    {
+     "label": "MedlinePlus (NIH): Hypothermia",
+     "url": "https://medlineplus.gov/ency/article/000038.htm"
+    },
+    {
+     "label": "National Weather Service: Wind chill chart",
+     "url": "https://www.weather.gov/safety/cold-wind-chill-chart"
+    }
+   ]
+  },
+  {
    "slug": "winter-safety-gift-guide",
    "title": "Winter Safety Gift Guide for Ski Families (2026)",
    "url": "https://skiready.goes.health/guides/winter-safety-gift-guide",
@@ -417,6 +477,10 @@
     {
      "label": "Wilderness Medical Society: Frostbite guidelines, 2024 update",
      "url": "https://journals.sagepub.com/doi/full/10.1177/10806032231222359"
+    },
+    {
+     "label": "Smartwool: Black Friday & Cyber Monday 25% off terms",
+     "url": "https://www.smartwool.com/en-us/pages/bfcm-25-off-terms"
     }
    ]
   }
@@ -481,5 +545,5 @@
   "pricing": "Free to download. GOES+ is $5.99/month or $35.99/year after a 7-day free trial; renews automatically unless canceled.",
   "line": "When signal drops, GOES steps in."
  },
- "upcoming": 28
+ "upcoming": 27
 }
