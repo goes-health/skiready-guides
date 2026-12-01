@@ -1,28 +1,28 @@
 # Stowe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 8°F, around 3:00 AM tomorrow (checked Nov 30, 9:45 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 8°F, around 10:00 AM today (checked Dec 1, 9:18 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/stowe
-Updated: 2026-11-30
+Updated: 2026-12-01
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Nov 30, 7:45 AM MST
-- At fetch: 40°F, wind 14 mph S, light rain (feels like about 32°F)
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 1, 7:18 AM MST
+- At fetch: 23°F, wind 18 mph NW, mostly cloudy (feels like about 9°F)
 - Lowest NWS wind chill, next 48 h: 8°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 41°F | Light Rain then Slight Chance Rain And Snow Showers | 12 to 21 mph W |
-| Tonight | 23°F | Chance Snow Showers then Mostly Cloudy | 21 to 26 mph NW |
-| Tuesday | 26°F | Mostly Sunny | 5 to 20 mph NW |
-| Tuesday Night | 20°F | Mostly Cloudy | 5 mph SW |
-| Wednesday | 33°F | Partly Sunny | 6 mph S |
-| Wednesday Night | 26°F | Mostly Cloudy | 9 mph S |
-| Thursday | 40°F | Partly Sunny | 8 to 14 mph S |
-| Thursday Night | 30°F | Chance Light Rain | 15 to 26 mph W |
+| Today | 25°F | Partly Sunny | 8 to 21 mph NW |
+| Tonight | 22°F | Mostly Cloudy | 1 to 7 mph NW |
+| Wednesday | 33°F | Partly Sunny | 5 mph SW |
+| Wednesday Night | 25°F | Partly Cloudy | 5 to 8 mph S |
+| Thursday | 41°F | Partly Sunny | 7 to 12 mph S |
+| Thursday Night | 31°F | Chance Rain Showers | 10 to 15 mph W |
+| Friday | 36°F | Partly Sunny | 2 to 9 mph NE |
+| Friday Night | 33°F | Light Rain | 5 to 16 mph SE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 
