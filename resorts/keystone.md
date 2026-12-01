@@ -1,15 +1,15 @@
 # Keystone today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 9°F, around 6:00 AM tomorrow (checked Nov 30, 7:45 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 13°F, around 5:00 AM tomorrow (checked Dec 1, 7:11 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/keystone
-Updated: 2026-11-30
+Updated: 2026-12-01
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Nov 30, 7:45 AM MST
-- At fetch: 18°F, wind 2 mph S, sunny (feels like about 18°F)
-- Lowest NWS wind chill, next 48 h: 9°F (Above 5°F: normal winter day)
+- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 1, 7:11 AM MST
+- At fetch: 21°F, wind 2 mph SE, partly sunny (feels like about 21°F)
+- Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,280 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 42°F | Mostly Sunny | 2 to 12 mph SW |
-| Tonight | 18°F | Partly Cloudy | 5 to 9 mph SW |
-| Tuesday | 46°F | Mostly Sunny | 3 to 8 mph SW |
-| Tuesday Night | 17°F | Partly Cloudy | 7 mph SW |
-| Wednesday | 46°F | Partly Sunny then Snow Showers Likely | 5 mph S |
-| Wednesday Night | 21°F | Snow Showers | 7 mph ENE |
-| Thursday | 42°F | Chance Snow Showers then Partly Sunny | 6 mph NNW |
-| Thursday Night | 16°F | Partly Cloudy | 7 mph WNW |
+| Today | 47°F | Mostly Sunny | 1 to 7 mph S |
+| Tonight | 19°F | Mostly Clear | 2 to 7 mph SSW |
+| Wednesday | 48°F | Partly Sunny then Snow Showers Likely | 5 mph SE |
+| Wednesday Night | 23°F | Snow Showers | 3 to 7 mph NNE |
+| Thursday | 40°F | Chance Snow Showers then Partly Sunny | 7 mph NW |
+| Thursday Night | 17°F | Partly Cloudy | 6 mph W |
+| Friday | 44°F | Mostly Cloudy then Chance Snow Showers | 1 to 5 mph SSW |
+| Friday Night | 19°F | Chance Snow Showers | 9 mph SSE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.605&lon=-105.944
 
