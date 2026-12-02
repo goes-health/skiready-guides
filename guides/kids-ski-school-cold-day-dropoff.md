@@ -3,7 +3,7 @@
 > A calm checklist for dropping kids at ski school on a cold day: the layers to put on, the dry spares to pack, what to tell the instructor about how your child shows cold, the wind chill numbers to check, and what to look for at pickup. Based on AAP, SickKids, Canadian Paediatric Society, CDC and NWS guidance.
 
 Source page: https://skiready.goes.health/guides/kids-ski-school-cold-day-dropoff
-Updated: 2026-12-01
+Updated: 2026-12-02
 
 A cold morning is still a great ski-school day when kids arrive dry, layered and labeled, and the instructor knows how your child acts when they're cold. Check the wind chill before you go, pack a dry spare of everything small, and take two minutes at drop-off to share the signs only you know.
 

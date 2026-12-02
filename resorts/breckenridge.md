@@ -1,14 +1,14 @@
 # Breckenridge today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 11°F (checked Dec 1, 7:18 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 11°F, around 7:00 AM tomorrow (checked Dec 2, 7:07 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
-Updated: 2026-12-01
+Updated: 2026-12-02
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 1, 7:18 AM MST
-- At fetch: 21°F, wind 5 mph SSW, partly sunny (feels like about 14°F)
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 2, 7:07 AM MST
+- At fetch: 23°F, wind 5 mph ESE, mostly sunny (feels like about 17°F)
 - Lowest NWS wind chill, next 48 h: 11°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
@@ -18,14 +18,14 @@ The base is 9,600 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 45°F | Mostly Sunny | 3 to 8 mph SSW |
-| Tonight | 18°F | Mostly Clear | 7 mph SW |
-| Wednesday | 45°F | Partly Sunny then Snow Showers Likely | 6 mph SE |
-| Wednesday Night | 22°F | Snow Showers | 3 to 9 mph NNE |
-| Thursday | 39°F | Chance Snow Showers then Partly Sunny | 6 to 9 mph NW |
-| Thursday Night | 16°F | Partly Cloudy | 6 mph W |
-| Friday | 42°F | Partly Sunny then Chance Snow Showers | 5 mph SW |
-| Friday Night | 19°F | Chance Snow Showers | 9 mph S |
+| Today | 42°F | Partly Sunny then Chance Snow Showers | 1 to 6 mph SSE |
+| Tonight | 21°F | Snow Showers | 1 to 12 mph NW |
+| Thursday | 36°F | Chance Snow Showers then Partly Sunny | 7 to 12 mph NW |
+| Thursday Night | 15°F | Mostly Cloudy | 2 to 6 mph W |
+| Friday | 40°F | Partly Sunny then Chance Snow Showers | 2 to 6 mph SSW |
+| Friday Night | 16°F | Chance Snow Showers | 7 to 10 mph SSE |
+| Saturday | 32°F | Snow Showers | 8 mph S |
+| Saturday Night | 10°F | Snow Showers | 7 to 10 mph NW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07
 
