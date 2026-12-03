@@ -1,28 +1,28 @@
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 30°F (checked Dec 2, 7:07 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 22°F, around 10:00 PM tomorrow (checked Dec 3, 7:08 AM MST). NWS Winter Weather Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 2, 7:07 AM MST
-- At fetch: 34°F, wind 3 mph SSE, slight chance light snow (feels like about 34°F)
-- Lowest NWS wind chill, next 48 h: 30°F (Above 5°F: normal winter day)
-- Active NWS alerts: none
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 3, 7:08 AM MST
+- At fetch: 34°F, wind 1 mph S, partly sunny (feels like about 34°F)
+- Lowest NWS wind chill, next 48 h: 22°F (Above 5°F: normal winter day)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 2 at 10:59PM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 44°F | Slight Chance Light Snow then Chance Light Rain | 3 mph S |
-| Tonight | 32°F | Chance Rain And Snow then Mostly Cloudy | 2 mph NW |
-| Thursday | 42°F | Partly Sunny | 0 to 3 mph S |
-| Thursday Night | 33°F | Rain And Snow | 6 mph S |
-| Friday | 39°F | Light Snow | 5 mph SSW |
-| Friday Night | 26°F | Rain And Snow | 1 to 6 mph SSW |
-| Saturday | 31°F | Light Snow | 1 to 5 mph WSW |
-| Saturday Night | 21°F | Light Snow Likely | 0 to 5 mph NW |
+| Today | 42°F | Partly Sunny | 1 to 6 mph SSE |
+| Tonight | 32°F | Rain And Snow | 7 mph S |
+| Friday | 37°F | Light Snow | 6 mph SSW |
+| Friday Night | 22°F | Light Snow | 1 to 6 mph WSW |
+| Saturday | 29°F | Light Snow | 1 to 5 mph W |
+| Saturday Night | 18°F | Light Snow Likely | 0 to 5 mph NW |
+| Sunday | 30°F | Partly Sunny | 0 mph  |
+| Sunday Night | 12°F | Mostly Cloudy | 1 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 
