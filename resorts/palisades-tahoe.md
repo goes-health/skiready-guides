@@ -1,28 +1,28 @@
 # Palisades Tahoe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 10°F, around 6:00 AM tomorrow (checked Dec 4, 6:14 AM PST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 9°F, around 6:00 AM on Monday (checked Dec 5, 6:09 AM PST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
-Updated: 2026-12-04
+Updated: 2026-12-05
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 4, 7:14 AM MST
-- At fetch: 22°F, wind calm, slight chance light snow (feels like about 22°F)
-- Lowest NWS wind chill, next 48 h: 10°F (Above 5°F: normal winter day)
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 5, 7:09 AM MST
+- At fetch: 17°F, wind 5 mph N, partly sunny (feels like about 9°F)
+- Lowest NWS wind chill, next 48 h: 9°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Overnight | 20°F | Slight Chance Light Snow | 0 mph  |
-| Friday | 33°F | Slight Chance Light Snow then Mostly Sunny | 0 to 5 mph NW |
-| Friday Night | 17°F | Mostly Clear | 5 mph NE |
-| Saturday | 39°F | Sunny | 0 to 5 mph NE |
-| Saturday Night | 19°F | Partly Cloudy | 0 to 5 mph E |
-| Sunday | 37°F | Partly Sunny | 0 mph  |
-| Sunday Night | 15°F | Partly Cloudy | 0 to 5 mph E |
-| Monday | 37°F | Sunny | 0 to 5 mph NE |
+| Overnight | 16°F | Mostly Cloudy | 5 mph N |
+| Saturday | 39°F | Mostly Sunny | 0 to 5 mph NE |
+| Saturday Night | 20°F | Mostly Cloudy | 0 to 5 mph E |
+| Sunday | 36°F | Partly Sunny | 0 to 5 mph E |
+| Sunday Night | 16°F | Partly Cloudy | 0 to 5 mph E |
+| Monday | 37°F | Sunny | 5 mph E |
+| Monday Night | 19°F | Mostly Clear | 5 to 10 mph E |
+| Tuesday | 41°F | Sunny | 0 to 5 mph E |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354
 

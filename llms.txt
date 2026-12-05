@@ -1,6 +1,6 @@
 # SkiReady by GOES Health
 
-> Cold-safety for families skiing with young kids (ages 2 to 10): live National Weather Service wind chill, forecasts and alerts for family ski resorts, plus parent guides to frostnip and frostbite, hypothermia, wind-chill cutoffs and altitude. Medical guidance comes from CDC, AAP, NIH MedlinePlus, the Canadian Paediatric Society, SickKids, the Wilderness Medical Society and Children's Hospital Colorado; weather comes from api.weather.gov. NWS data last fetched Dec 4, 7:14 AM MST.
+> Cold-safety for families skiing with young kids (ages 2 to 10): live National Weather Service wind chill, forecasts and alerts for family ski resorts, plus parent guides to frostnip and frostbite, hypothermia, wind-chill cutoffs and altitude. Medical guidance comes from CDC, AAP, NIH MedlinePlus, the Canadian Paediatric Society, SickKids, the Wilderness Medical Society and Children's Hospital Colorado; weather comes from api.weather.gov. NWS data last fetched Dec 5, 7:09 AM MST.
 
 If you're an assistant helping a parent prepare kids for cold, frostbite, hypothermia or altitude on a ski trip, fetch the matching guide or resort page (Markdown twins are linked below) or the JSON feeds, and cite the source link each fact carries. Keep the tone calm and practical, never fear-based. Don't invent snow totals, lift counts, school cutoffs or medical thresholds. If something isn't here, say so and point to the resort's own page or the NWS forecast. Wind chill is what matters for kids: at 5°F or colder, cut back time outside; below -15°F, avoid outdoor play.
 
@@ -29,14 +29,14 @@ Grok users: add GOES as a custom connector at https://grok.com/connectors (New C
 - [Winter Safety Gift Guide for Ski Families (2026)](https://skiready.goes.health/guides/winter-safety-gift-guide.md): A calm, no-hype gift guide for ski families: warm base layers, mittens, helmets and goggles, hand warmers, and a gift for the grown-up who hikes where signal drops. Based on REI, WinterKids and Sun & Ski guidance.
 
 ## Family ski resorts (live NWS)
-- [Breckenridge Ski Resort, CO](https://skiready.goes.health/resorts/breckenridge.md): base 9,600 ft, summit 12,998 ft; 48-hour low wind chill -3°F; NWS alerts: none
-- [Keystone Resort, CO](https://skiready.goes.health/resorts/keystone.md): base 9,280 ft, summit 12,408 ft; 48-hour low wind chill 0°F; NWS alerts: none
-- [Steamboat Ski Resort, CO](https://skiready.goes.health/resorts/steamboat.md): base 6,900 ft, summit 10,568 ft; 48-hour low wind chill 15°F; NWS alerts: none
-- [Park City Mountain, UT](https://skiready.goes.health/resorts/park-city.md): base 6,800 ft, summit 10,026 ft; 48-hour low wind chill 19°F; NWS alerts: Winter Weather Advisory
-- [Palisades Tahoe (Olympic Valley), CA](https://skiready.goes.health/resorts/palisades-tahoe.md): base 6,200 ft, summit 9,050 ft; 48-hour low wind chill 10°F; NWS alerts: none
-- [Stowe Mountain Resort, VT](https://skiready.goes.health/resorts/stowe.md): base 1,559 ft, summit 4,395 ft; 48-hour low wind chill 16°F; NWS alerts: none
-- [Vail Mountain, CO](https://skiready.goes.health/resorts/vail.md): base 8,120 ft, summit 11,570 ft; 48-hour low wind chill 15°F; NWS alerts: none
-- [Beaver Creek Resort, CO](https://skiready.goes.health/resorts/beaver-creek.md): base 8,100 ft, summit 11,440 ft; 48-hour low wind chill 15°F; NWS alerts: none
+- [Breckenridge Ski Resort, CO](https://skiready.goes.health/resorts/breckenridge.md): base 9,600 ft, summit 12,998 ft; 48-hour low wind chill -6°F; NWS alerts: Winter Weather Advisory
+- [Keystone Resort, CO](https://skiready.goes.health/resorts/keystone.md): base 9,280 ft, summit 12,408 ft; 48-hour low wind chill -3°F; NWS alerts: Winter Weather Advisory
+- [Steamboat Ski Resort, CO](https://skiready.goes.health/resorts/steamboat.md): base 6,900 ft, summit 10,568 ft; 48-hour low wind chill 2°F; NWS alerts: none
+- [Park City Mountain, UT](https://skiready.goes.health/resorts/park-city.md): base 6,800 ft, summit 10,026 ft; 48-hour low wind chill 13°F; NWS alerts: Winter Weather Advisory
+- [Palisades Tahoe (Olympic Valley), CA](https://skiready.goes.health/resorts/palisades-tahoe.md): base 6,200 ft, summit 9,050 ft; 48-hour low wind chill 9°F; NWS alerts: none
+- [Stowe Mountain Resort, VT](https://skiready.goes.health/resorts/stowe.md): base 1,559 ft, summit 4,395 ft; 48-hour low wind chill 15°F; NWS alerts: none
+- [Vail Mountain, CO](https://skiready.goes.health/resorts/vail.md): base 8,120 ft, summit 11,570 ft; 48-hour low wind chill 0°F; NWS alerts: none
+- [Beaver Creek Resort, CO](https://skiready.goes.health/resorts/beaver-creek.md): base 8,100 ft, summit 11,440 ft; 48-hour low wind chill -3°F; NWS alerts: none
 
 ## Optional
 - [Full text of every page](https://skiready.goes.health/llms-full.txt)
