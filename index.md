@@ -3,7 +3,7 @@
 > Live National Weather Service wind chill checks for family ski resorts, plus parent guides to frostnip, frostbite, hypothermia and altitude for kids aged 2 to 10.
 
 Source page: https://skiready.goes.health/
-Updated: 2026-12-05
+Updated: 2026-12-06
 
 Confidence. Outdoors. GOES prepares and educates you to explore with confidence, wherever you are and when it matters most.
 
@@ -29,17 +29,17 @@ Confidence. Outdoors. GOES prepares and educates you to explore with confidence,
 - [Ski School Drop-Off on a Cold Day: What to Pack and Tell the Instructor](https://skiready.goes.health/guides/kids-ski-school-cold-day-dropoff.md): A calm checklist for dropping kids at ski school on a cold day: the layers to put on, the dry spares to pack, what to tell the instructor about how your child shows cold, the wind chill numbers to check, and what to look for at pickup. Based on AAP, SickKids, Canadian Paediatric Society, CDC and NWS guidance.
 - [Winter Safety Gift Guide for Ski Families (2026)](https://skiready.goes.health/guides/winter-safety-gift-guide.md): A calm, no-hype gift guide for ski families: warm base layers, mittens, helmets and goggles, hand warmers, and a gift for the grown-up who hikes where signal drops. Based on REI, WinterKids and Sun & Ski guidance.
 
-## Resorts (NWS fetched Dec 5, 7:09 AM MST)
+## Resorts (NWS fetched Dec 6, 7:10 AM MST)
 | Resort | Base ft | Summit ft | Now | 48-hr low wind chill | NWS alerts |
 |---|---|---|---|---|---|
-| [Breckenridge Ski Resort](https://skiready.goes.health/resorts/breckenridge.md) | 9,600 | 12,998 | 19°F, wind 5 mph E, chance snow showers | -6°F | Winter Weather Advisory |
-| [Keystone Resort](https://skiready.goes.health/resorts/keystone.md) | 9,280 | 12,408 | 21°F, wind 5 mph S, chance snow showers | -3°F | Winter Weather Advisory |
-| [Steamboat Ski Resort](https://skiready.goes.health/resorts/steamboat.md) | 6,900 | 10,568 | 23°F, wind calm, patchy fog | 2°F | none |
-| [Park City Mountain](https://skiready.goes.health/resorts/park-city.md) | 6,800 | 10,026 | 26°F, wind 3 mph S, chance light snow | 13°F | Winter Weather Advisory |
-| [Palisades Tahoe (Olympic Valley)](https://skiready.goes.health/resorts/palisades-tahoe.md) | 6,200 | 9,050 | 17°F, wind 5 mph N, partly sunny | 9°F | none |
-| [Stowe Mountain Resort](https://skiready.goes.health/resorts/stowe.md) | 1,559 | 4,395 | 41°F, wind 16 mph S, chance light rain | 15°F | none |
-| [Vail Mountain](https://skiready.goes.health/resorts/vail.md) | 8,120 | 11,570 | 22°F, wind 5 mph NE, chance snow showers | 0°F | none |
-| [Beaver Creek Resort](https://skiready.goes.health/resorts/beaver-creek.md) | 8,100 | 11,440 | 22°F, wind 5 mph WSW, chance snow showers | -3°F | none |
+| [Breckenridge Ski Resort](https://skiready.goes.health/resorts/breckenridge.md) | 9,600 | 12,998 | 11°F, wind 6 mph NW, chance light snow | -11°F | Winter Weather Advisory |
+| [Keystone Resort](https://skiready.goes.health/resorts/keystone.md) | 9,280 | 12,408 | 12°F, wind 5 mph W, chance light snow | -10°F | Winter Weather Advisory |
+| [Steamboat Ski Resort](https://skiready.goes.health/resorts/steamboat.md) | 6,900 | 10,568 | 19°F, wind calm, areas of fog | 2°F | none |
+| [Park City Mountain](https://skiready.goes.health/resorts/park-city.md) | 6,800 | 10,026 | 17°F, wind 1 mph W, sunny | 12°F | none |
+| [Palisades Tahoe (Olympic Valley)](https://skiready.goes.health/resorts/palisades-tahoe.md) | 6,200 | 9,050 | 22°F, wind 5 mph NW, mostly cloudy | 9°F | none |
+| [Stowe Mountain Resort](https://skiready.goes.health/resorts/stowe.md) | 1,559 | 4,395 | 28°F, wind 6 mph SE, partly sunny | 4°F | Wind Advisory |
+| [Vail Mountain](https://skiready.goes.health/resorts/vail.md) | 8,120 | 11,570 | 16°F, wind calm, chance snow showers | -3°F | none |
+| [Beaver Creek Resort](https://skiready.goes.health/resorts/beaver-creek.md) | 8,100 | 11,440 | 16°F, wind calm, chance snow showers | -6°F | none |
 
 ## Use GOES in an AI assistant
 - ChatGPT: [GOES Health plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)

@@ -1,28 +1,28 @@
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 13°F, around 7:00 AM on Monday (checked Dec 5, 7:09 AM MST). NWS Winter Weather Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 12°F, around 10:00 PM today (checked Dec 6, 7:10 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-12-05
+Updated: 2026-12-06
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 5, 7:09 AM MST
-- At fetch: 26°F, wind 3 mph S, chance light snow (feels like about 26°F)
-- Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 5 at 4:52AM MST until December 6 at 5:00AM MST by NWS Salt Lake City UT
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 6, 7:10 AM MST
+- At fetch: 17°F, wind 1 mph W, sunny (feels like about 17°F)
+- Lowest NWS wind chill, next 48 h: 12°F (Above 5°F: normal winter day)
+- Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 29°F | Light Snow | 5 mph SW |
-| Tonight | 18°F | Chance Light Snow then Partly Cloudy | 0 to 5 mph NW |
-| Sunday | 31°F | Sunny | 1 mph N |
-| Sunday Night | 13°F | Partly Cloudy | 2 mph SSW |
-| Monday | 31°F | Sunny | 1 mph SSW |
-| Monday Night | 13°F | Partly Cloudy | 2 mph WNW |
-| Tuesday | 29°F | Mostly Sunny | 1 mph NW |
-| Tuesday Night | 15°F | Partly Cloudy | 2 mph SW |
+| Today | 30°F | Sunny | 2 mph WNW |
+| Tonight | 13°F | Mostly Clear | 0 to 3 mph W |
+| Monday | 32°F | Sunny | 1 mph NW |
+| Monday Night | 12°F | Mostly Clear | 0 to 3 mph WNW |
+| Tuesday | 30°F | Sunny | 1 mph NW |
+| Tuesday Night | 16°F | Partly Cloudy | 2 mph W |
+| Wednesday | 36°F | Mostly Sunny | 1 mph W |
+| Wednesday Night | 19°F | Mostly Clear | 1 to 5 mph SSW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 

@@ -1,15 +1,15 @@
 # Vail today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 0°F, around 7:00 AM on Monday (checked Dec 5, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Tuesday (checked Dec 6, 7:10 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/vail
-Updated: 2026-12-05
+Updated: 2026-12-06
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 5, 7:09 AM MST
-- At fetch: 22°F, wind 5 mph NE, chance snow showers (feels like about 15°F)
-- Lowest NWS wind chill, next 48 h: 0°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 6, 7:10 AM MST
+- At fetch: 16°F, wind calm, chance snow showers (feels like about 16°F)
+- Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 29°F | Chance Snow Showers | 5 mph WNW |
-| Tonight | 15°F | Chance Snow Showers | 0 to 5 mph WNW |
-| Sunday | 28°F | Chance Snow Showers | 0 to 5 mph WNW |
-| Sunday Night | 7°F | Partly Cloudy | 0 to 5 mph SSE |
-| Monday | 30°F | Sunny | 0 to 5 mph WSW |
-| Monday Night | 7°F | Partly Cloudy | 0 mph  |
-| Tuesday | 29°F | Mostly Sunny | 0 to 5 mph WSW |
-| Tuesday Night | 5°F | Mostly Clear then Slight Chance Snow Showers | 0 mph  |
+| Today | 27°F | Chance Snow Showers | 0 mph  |
+| Tonight | 6°F | Partly Cloudy | 0 to 5 mph SE |
+| Monday | 30°F | Sunny | 0 to 5 mph SW |
+| Monday Night | 4°F | Mostly Clear | 0 mph  |
+| Tuesday | 28°F | Sunny | 0 to 5 mph SSW |
+| Tuesday Night | 4°F | Mostly Clear | 0 mph  |
+| Wednesday | 32°F | Mostly Sunny | 0 to 5 mph SW |
+| Wednesday Night | 9°F | Partly Cloudy | 0 to 5 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 
