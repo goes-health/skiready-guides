@@ -1,28 +1,28 @@
 # Palisades Tahoe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 9°F, around 7:00 AM tomorrow (checked Dec 6, 6:10 AM PST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 11°F (checked Dec 7, 6:22 AM PST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
-Updated: 2026-12-06
+Updated: 2026-12-07
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 6, 7:10 AM MST
-- At fetch: 22°F, wind 5 mph NW, mostly cloudy (feels like about 15°F)
-- Lowest NWS wind chill, next 48 h: 9°F (Above 5°F: normal winter day)
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 7, 7:22 AM MST
+- At fetch: 19°F, wind 5 mph SE, sunny (feels like about 12°F)
+- Lowest NWS wind chill, next 48 h: 11°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Overnight | 20°F | Mostly Cloudy | 5 mph W |
-| Sunday | 35°F | Partly Sunny | 5 mph NE |
-| Sunday Night | 18°F | Partly Cloudy | 5 to 10 mph N |
-| Monday | 38°F | Sunny | 5 to 10 mph E |
-| Monday Night | 21°F | Mostly Clear | 5 mph E |
-| Tuesday | 44°F | Sunny | 0 to 5 mph E |
-| Tuesday Night | 24°F | Mostly Clear | 0 mph  |
-| Wednesday | 47°F | Sunny | 0 mph  |
+| Overnight | 19°F | Partly Cloudy | 5 mph NE |
+| Monday | 39°F | Sunny | 5 mph NE |
+| Monday Night | 22°F | Clear | 5 mph E |
+| Tuesday | 43°F | Sunny | 0 to 5 mph NE |
+| Tuesday Night | 22°F | Mostly Clear | 0 mph  |
+| Wednesday | 48°F | Sunny | 0 mph  |
+| Wednesday Night | 26°F | Mostly Clear | 0 mph  |
+| Thursday | 48°F | Sunny | 0 to 10 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354
 

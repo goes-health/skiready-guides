@@ -3,7 +3,7 @@
 > How altitude affects kids on Colorado and Utah ski trips (Breckenridge 9,600 ft base, Keystone 9,280 ft): signs in toddlers, a night in Denver, hydration, and when to get care. Based on CDC Yellow Book and Children's Hospital Colorado.
 
 Source page: https://skiready.goes.health/guides/altitude-cold-family-ski-trip
-Updated: 2026-12-06
+Updated: 2026-12-07
 
 Most kids do fine at altitude. Watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours; rest and don't go higher. A night around Denver (about 5,000 ft) and a short first day help most families.
 

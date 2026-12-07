@@ -1,28 +1,28 @@
 # Steamboat today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 2°F, around 2:00 AM tomorrow (checked Dec 6, 7:10 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 4°F (checked Dec 7, 7:22 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/steamboat
-Updated: 2026-12-06
+Updated: 2026-12-07
 
 - Base elevation: 6,900 ft; summit: 10,568 ft (Mount Werner). Source: [Steamboat Chamber: Steamboat facts & figures](https://www.steamboatchamber.com/discover-steamboat/facts-figures/)
 - Nearest hospital: UCHealth Yampa Valley Medical Center (Steamboat Springs)
-- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 6, 7:10 AM MST
-- At fetch: 19°F, wind calm, areas of fog (feels like about 19°F)
-- Lowest NWS wind chill, next 48 h: 2°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 7, 7:22 AM MST
+- At fetch: 9°F, wind calm, sunny (feels like about 9°F)
+- Lowest NWS wind chill, next 48 h: 4°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 30°F | Areas Of Fog | 0 mph  |
-| Tonight | 6°F | Patchy Fog | 0 to 5 mph ESE |
-| Monday | 31°F | Patchy Fog then Sunny | 0 mph  |
-| Monday Night | 6°F | Partly Cloudy | 0 to 5 mph SSE |
-| Tuesday | 28°F | Mostly Sunny | 0 mph  |
-| Tuesday Night | 7°F | Mostly Clear | 0 to 5 mph SE |
-| Wednesday | 33°F | Mostly Sunny | 0 to 5 mph SSW |
-| Wednesday Night | 12°F | Partly Cloudy | 0 to 5 mph SSW |
+| Today | 29°F | Sunny | 0 mph  |
+| Tonight | 5°F | Mostly Clear then Patchy Fog | 0 mph  |
+| Tuesday | 29°F | Areas Of Fog then Mostly Sunny | 0 to 5 mph SSW |
+| Tuesday Night | 9°F | Partly Cloudy then Chance Snow Showers | 0 mph  |
+| Wednesday | 30°F | Chance Snow Showers | 0 to 10 mph WSW |
+| Wednesday Night | 16°F | Chance Snow Showers then Mostly Cloudy | 0 to 5 mph WSW |
+| Thursday | 38°F | Mostly Sunny | 0 mph  |
+| Thursday Night | 14°F | Mostly Clear | 0 to 5 mph SSE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.4575&lon=-106.804
 

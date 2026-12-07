@@ -529,6 +529,12 @@
    "name": "Beaver Creek Resort",
    "url": "https://skiready.goes.health/resorts/beaver-creek",
    "markdown": "https://skiready.goes.health/resorts/beaver-creek.md"
+  },
+  {
+   "slug": "copper-mountain",
+   "name": "Copper Mountain Resort",
+   "url": "https://skiready.goes.health/resorts/copper-mountain",
+   "markdown": "https://skiready.goes.health/resorts/copper-mountain.md"
   }
  ],
  "goes_app": {
@@ -541,5 +547,5 @@
   "pricing": "Free to download. GOES+ is $5.99/month or $35.99/year after a 7-day free trial; renews automatically unless canceled.",
   "line": "When signal drops, GOES steps in."
  },
- "upcoming": 27
+ "upcoming": 26
 }
