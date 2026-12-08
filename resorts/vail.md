@@ -1,15 +1,15 @@
 # Vail today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F (checked Dec 7, 7:22 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -8°F (checked Dec 8, 7:15 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/vail
-Updated: 2026-12-07
+Updated: 2026-12-08
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 7, 7:22 AM MST
-- At fetch: 7°F, wind calm, mostly sunny (feels like about 7°F)
-- Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 8, 7:15 AM MST
+- At fetch: 5°F, wind 5 mph SE, sunny (feels like about -5°F)
+- Lowest NWS wind chill, next 48 h: -8°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 29°F | Sunny | 0 to 5 mph NW |
-| Tonight | 2°F | Mostly Clear | 0 mph  |
-| Tuesday | 27°F | Sunny | 0 to 5 mph WNW |
-| Tuesday Night | 6°F | Mostly Clear then Chance Snow Showers | 0 mph  |
-| Wednesday | 27°F | Chance Snow Showers | 5 to 10 mph WSW |
-| Wednesday Night | 13°F | Slight Chance Snow Showers then Mostly Cloudy | 5 mph WSW |
-| Thursday | 35°F | Sunny | 0 to 5 mph WSW |
-| Thursday Night | 13°F | Mostly Clear | 0 to 5 mph SSW |
+| Today | 27°F | Sunny | 0 to 5 mph W |
+| Tonight | 7°F | Mostly Clear then Slight Chance Snow Showers | 0 to 5 mph SW |
+| Wednesday | 28°F | Chance Snow Showers | 5 to 10 mph W |
+| Wednesday Night | 12°F | Partly Cloudy | 0 to 5 mph SW |
+| Thursday | 36°F | Sunny | 0 to 5 mph WSW |
+| Thursday Night | 15°F | Mostly Clear | 0 to 5 mph S |
+| Friday | 39°F | Sunny then Snow Showers | 5 to 10 mph SW |
+| Friday Night | 4°F | Snow Showers | 0 to 10 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 

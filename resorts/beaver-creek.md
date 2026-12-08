@@ -1,15 +1,15 @@
 # Beaver Creek today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -7°F, around 8:00 AM tomorrow (checked Dec 7, 7:22 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -8°F, around 8:00 AM today (checked Dec 8, 7:15 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/beaver-creek
-Updated: 2026-12-07
+Updated: 2026-12-08
 
 - Base elevation: 8,100 ft; summit: 11,440 ft. Source: [Beaver Creek: Mountain information](https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail); in season, slopeside Beaver Creek Medical Center
-- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 7, 7:22 AM MST
-- At fetch: 10°F, wind 5 mph E, mostly sunny (feels like about 1°F)
-- Lowest NWS wind chill, next 48 h: -7°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 8, 7:15 AM MST
+- At fetch: 6°F, wind 5 mph ENE, sunny (feels like about -3°F)
+- Lowest NWS wind chill, next 48 h: -8°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,100 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 27°F | Sunny | 0 to 5 mph NNW |
-| Tonight | 3°F | Mostly Clear | 0 to 5 mph SSE |
-| Tuesday | 26°F | Sunny | 0 to 5 mph NW |
-| Tuesday Night | 6°F | Mostly Clear then Slight Chance Snow Showers | 0 to 5 mph SSE |
+| Today | 26°F | Sunny | 0 to 5 mph N |
+| Tonight | 7°F | Mostly Clear then Slight Chance Snow Showers | 0 to 5 mph SSW |
 | Wednesday | 28°F | Slight Chance Snow Showers | 5 to 15 mph WSW |
-| Wednesday Night | 14°F | Partly Cloudy | 5 mph SSW |
-| Thursday | 34°F | Sunny | 5 mph SW |
-| Thursday Night | 13°F | Mostly Clear | 5 mph S |
+| Wednesday Night | 12°F | Partly Cloudy | 5 mph SSW |
+| Thursday | 36°F | Sunny | 5 mph SW |
+| Thursday Night | 15°F | Mostly Clear | 5 mph S |
+| Friday | 39°F | Sunny then Snow Showers | 5 to 15 mph SSW |
+| Friday Night | 5°F | Snow Showers | 5 to 15 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6042&lon=-106.5165
 
