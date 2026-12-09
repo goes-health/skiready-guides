@@ -1,28 +1,28 @@
 # Steamboat today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 6°F (checked Dec 8, 7:15 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 12°F, around 7:00 AM on Friday (checked Dec 9, 7:08 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/steamboat
-Updated: 2026-12-08
+Updated: 2026-12-09
 
 - Base elevation: 6,900 ft; summit: 10,568 ft (Mount Werner). Source: [Steamboat Chamber: Steamboat facts & figures](https://www.steamboatchamber.com/discover-steamboat/facts-figures/)
 - Nearest hospital: UCHealth Yampa Valley Medical Center (Steamboat Springs)
-- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 8, 7:15 AM MST
-- At fetch: 8°F, wind calm, areas of fog (feels like about 8°F)
-- Lowest NWS wind chill, next 48 h: 6°F (Above 5°F: normal winter day)
+- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 9, 7:08 AM MST
+- At fetch: 22°F, wind 5 mph E, chance snow showers (feels like about 15°F)
+- Lowest NWS wind chill, next 48 h: 12°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 27°F | Areas Of Fog then Sunny | 0 to 5 mph SW |
-| Tonight | 11°F | Patchy Fog then Chance Snow Showers | 0 mph  |
-| Wednesday | 32°F | Chance Snow Showers | 5 to 15 mph W |
-| Wednesday Night | 17°F | Mostly Cloudy | 0 to 10 mph SW |
+| Today | 32°F | Snow Showers Likely | 5 to 10 mph SW |
+| Tonight | 21°F | Slight Chance Snow Showers then Mostly Cloudy | 0 to 5 mph SSW |
 | Thursday | 40°F | Mostly Sunny | 0 mph  |
-| Thursday Night | 16°F | Mostly Clear | 0 to 5 mph SE |
-| Friday | 41°F | Snow Showers | 5 to 15 mph SW |
-| Friday Night | 6°F | Snow Showers | 5 to 15 mph W |
+| Thursday Night | 18°F | Mostly Clear | 0 to 5 mph SE |
+| Friday | 42°F | Sunny then Snow Showers | 0 to 10 mph SSW |
+| Friday Night | 10°F | Snow Showers | 5 to 15 mph W |
+| Saturday | 22°F | Chance Snow Showers | 0 to 10 mph W |
+| Saturday Night | 1°F | Chance Snow Showers | 0 to 5 mph WSW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.4575&lon=-106.804
 

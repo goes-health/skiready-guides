@@ -3,7 +3,7 @@
 > Why kids' toes get cold in ski boots and how to fix it: a roomy fit that lets toes wiggle, wicking socks (never cotton), dry spares, warm-up breaks, and when cold or numb toes need a check. Based on Canadian Paediatric Society, SickKids, AAP and CDC guidance.
 
 Source page: https://skiready.goes.health/guides/ski-boot-fit-cold-toes-kids
-Updated: 2026-12-08
+Updated: 2026-12-09
 
 Cold toes are the most common ski-day complaint, and they're usually a fit and moisture problem you can solve. Toes stay warm when blood can flow and socks stay dry, so the fix is room to wiggle, the right socks, and a quick toe check at every break.
 

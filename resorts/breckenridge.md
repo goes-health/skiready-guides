@@ -1,15 +1,15 @@
 # Breckenridge today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -12°F, around 2:00 AM tomorrow (checked Dec 8, 7:15 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F (checked Dec 9, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
-Updated: 2026-12-08
+Updated: 2026-12-09
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 8, 7:15 AM MST
-- At fetch: 3°F, wind 2 mph W, sunny (feels like about 3°F)
-- Lowest NWS wind chill, next 48 h: -12°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 9, 7:08 AM MST
+- At fetch: 15°F, wind 12 mph W, chance light snow (feels like about 1°F)
+- Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,600 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 26°F | Sunny | 2 to 8 mph WNW |
-| Tonight | 2°F | Mostly Clear then Chance Light Snow | 6 to 14 mph WNW |
-| Wednesday | 25°F | Chance Light Snow then Patchy Blowing Snow | 14 to 20 mph WNW |
-| Wednesday Night | 8°F | Partly Cloudy | 14 to 17 mph WNW |
-| Thursday | 37°F | Sunny | 6 to 13 mph WNW |
-| Thursday Night | 11°F | Mostly Clear | 8 mph WSW |
-| Friday | 41°F | Sunny then Light Snow | 8 to 16 mph WSW |
-| Friday Night | 2°F | Light Snow | 14 to 20 mph WNW |
+| Today | 27°F | Chance Light Snow | 9 to 20 mph WNW |
+| Tonight | 11°F | Partly Cloudy | 9 to 16 mph NW |
+| Thursday | 37°F | Sunny | 7 to 10 mph NW |
+| Thursday Night | 13°F | Mostly Clear | 2 to 7 mph WSW |
+| Friday | 40°F | Sunny then Light Snow Likely | 6 to 13 mph WSW |
+| Friday Night | 3°F | Light Snow | 12 to 15 mph W |
+| Saturday | 17°F | Chance Light Snow | 8 to 12 mph WNW |
+| Saturday Night | -8°F | Chance Light Snow | 9 mph WNW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07
 

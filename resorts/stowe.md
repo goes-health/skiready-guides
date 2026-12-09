@@ -1,28 +1,28 @@
 # Stowe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 10°F (checked Dec 8, 9:15 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 13°F, around 4:00 AM tomorrow (checked Dec 9, 9:08 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/stowe
-Updated: 2026-12-08
+Updated: 2026-12-09
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 8, 7:15 AM MST
-- At fetch: 24°F, wind 17 mph W, sunny (feels like about 11°F)
-- Lowest NWS wind chill, next 48 h: 10°F (Above 5°F: normal winter day)
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 9, 7:08 AM MST
+- At fetch: 28°F, wind 9 mph W, slight chance snow showers (feels like about 19°F)
+- Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 29°F | Mostly Sunny | 10 to 18 mph W |
-| Tonight | 26°F | Snow Showers Likely | 9 mph W |
-| Wednesday | 30°F | Snow Showers Likely then Partly Sunny | 6 to 9 mph W |
-| Wednesday Night | 21°F | Partly Cloudy | 6 mph SW |
-| Thursday | 34°F | Mostly Sunny | 6 mph S |
-| Thursday Night | 23°F | Mostly Cloudy | 3 to 7 mph SE |
-| Friday | 30°F | Mostly Cloudy then Slight Chance Light Snow | 3 to 12 mph N |
-| Friday Night | 24°F | Chance Light Snow | 12 to 21 mph NW |
+| Today | 30°F | Chance Snow Showers then Mostly Cloudy | 3 to 9 mph W |
+| Tonight | 21°F | Partly Cloudy | 6 mph SW |
+| Thursday | 33°F | Partly Sunny | 6 mph S |
+| Thursday Night | 24°F | Mostly Cloudy then Chance Snow Showers | 2 to 6 mph SE |
+| Friday | 32°F | Chance Snow Showers | 1 to 7 mph N |
+| Friday Night | 23°F | Chance Snow Showers | 8 to 14 mph NW |
+| Saturday | 27°F | Chance Snow Showers then Partly Sunny | 3 to 14 mph NW |
+| Saturday Night | 19°F | Partly Cloudy | 3 to 9 mph S |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 

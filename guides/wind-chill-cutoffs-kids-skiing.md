@@ -3,7 +3,7 @@
 > Wind chill numbers pediatric groups use (AAP: avoid below -15°F), what the NWS frostbite chart means on a chairlift, how ski schools handle cold days, and how to layer kids. With a quick wind-chill calculator.
 
 Source page: https://skiready.goes.health/guides/wind-chill-cutoffs-kids-skiing
-Updated: 2026-12-08
+Updated: 2026-12-09
 
 Go by the wind chill, not the thermometer. At 5°F or colder, shorten time outside and add warm-up breaks; below -15°F, pediatric groups advise against outdoor play for kids. Here's how to plan the day around it.
 
