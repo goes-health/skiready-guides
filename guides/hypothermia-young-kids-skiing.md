@@ -3,7 +3,7 @@
 > The early signs of hypothermia in toddlers and young kids on a ski day (shivering, clumsiness, going quiet), how to rewarm safely, and when to call 911. Based on CDC, NIH MedlinePlus and AAP guidance.
 
 Source page: https://skiready.goes.health/guides/hypothermia-young-kids-skiing
-Updated: 2026-12-09
+Updated: 2026-12-10
 
 Most ski-day chills build slowly and are easy to fix. If they're shivering, head inside, get dry and add layers. Clumsy hands, stumbling or unusual quiet mean act now; shivering that stops while they're still cold means call 911 or ski patrol.
 

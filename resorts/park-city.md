@@ -1,28 +1,28 @@
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 16°F, around 6:00 AM on Friday (checked Dec 9, 7:08 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 5°F, around 9:00 PM tomorrow (checked Dec 10, 7:13 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-12-09
+Updated: 2026-12-10
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 9, 7:08 AM MST
-- At fetch: 24°F, wind 2 mph SSE, partly sunny (feels like about 24°F)
-- Lowest NWS wind chill, next 48 h: 16°F (Above 5°F: normal winter day)
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 10, 7:13 AM MST
+- At fetch: 23°F, wind 2 mph SSE, sunny (feels like about 23°F)
+- Lowest NWS wind chill, next 48 h: 5°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 34°F | Mostly Sunny | 3 mph WNW |
-| Tonight | 23°F | Mostly Clear | 3 mph SW |
-| Thursday | 41°F | Sunny | 2 to 8 mph SSE |
-| Thursday Night | 27°F | Mostly Clear | 8 to 14 mph SSE |
-| Friday | 34°F | Light Snow | 7 to 13 mph SW |
-| Friday Night | 16°F | Light Snow Likely | 3 to 13 mph WNW |
-| Saturday | 22°F | Light Snow Likely | 1 to 6 mph WNW |
-| Saturday Night | 8°F | Chance Light Snow | 6 mph WSW |
+| Today | 42°F | Sunny | 2 to 12 mph SSE |
+| Tonight | 26°F | Mostly Clear | 10 to 15 mph SSW |
+| Friday | 33°F | Light Snow | 7 to 12 mph W |
+| Friday Night | 13°F | Light Snow | 3 to 12 mph W |
+| Saturday | 21°F | Light Snow Likely | 2 to 6 mph WNW |
+| Saturday Night | 7°F | Chance Light Snow then Mostly Cloudy | 5 mph W |
+| Sunday | 23°F | Light Snow Likely | 5 mph SW |
+| Sunday Night | 17°F | Light Snow | 5 to 8 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 

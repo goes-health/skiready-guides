@@ -1,28 +1,28 @@
 # Palisades Tahoe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 18°F, around 5:00 AM on Friday (checked Dec 9, 6:08 AM PST). NWS Lake Wind Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 7°F, around 6:00 AM on Saturday (checked Dec 10, 6:13 AM PST). NWS Wind Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
-Updated: 2026-12-09
+Updated: 2026-12-10
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 9, 7:08 AM MST
-- At fetch: 26°F, wind calm, sunny (feels like about 26°F)
-- Lowest NWS wind chill, next 48 h: 18°F (Above 5°F: normal winter day)
-- Active NWS alerts: Lake Wind Advisory: Lake Wind Advisory issued December 8 at 12:28PM PST until December 11 at 4:00AM PST by NWS Reno NV
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 10, 7:13 AM MST
+- At fetch: 29°F, wind 5 mph SW, sunny (feels like about 24°F)
+- Lowest NWS wind chill, next 48 h: 7°F (Above 5°F: normal winter day)
+- Active NWS alerts: Wind Advisory: Wind Advisory issued December 9 at 2:48PM PST until December 11 at 4:00AM PST by NWS Reno NV
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Overnight | 26°F | Clear | 0 mph  |
-| Wednesday | 50°F | Sunny | 0 mph  |
-| Wednesday Night | 28°F | Mostly Clear | 0 mph  |
-| Thursday | 48°F | Sunny | 0 to 15 mph SW |
-| Thursday Night | 28°F | Chance Snow Showers | 15 to 20 mph SW |
-| Friday | 36°F | Chance Snow Showers then Mostly Sunny | 0 to 20 mph W |
-| Friday Night | 18°F | Partly Cloudy | 0 to 5 mph NE |
-| Saturday | 31°F | Sunny | 5 mph E |
+| Today | 47°F | Sunny | 5 to 15 mph SW |
+| Tonight | 27°F | Partly Cloudy then Slight Chance Snow Showers | 15 to 20 mph SW |
+| Friday | 37°F | Slight Chance Snow Showers then Sunny | 0 to 15 mph W |
+| Friday Night | 16°F | Partly Cloudy | 0 to 5 mph NE |
+| Saturday | 31°F | Sunny | 5 to 10 mph E |
+| Saturday Night | 18°F | Mostly Clear | 0 to 5 mph E |
+| Sunday | 44°F | Sunny | 0 mph  |
+| Sunday Night | 25°F | Partly Cloudy | 0 to 5 mph NE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354
 
