@@ -1,28 +1,28 @@
 # Steamboat today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 0°F, around 4:00 AM on Saturday (checked Dec 10, 7:13 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 0°F, around 6:00 AM on Sunday (checked Dec 11, 7:17 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/steamboat
-Updated: 2026-12-10
+Updated: 2026-12-11
 
 - Base elevation: 6,900 ft; summit: 10,568 ft (Mount Werner). Source: [Steamboat Chamber: Steamboat facts & figures](https://www.steamboatchamber.com/discover-steamboat/facts-figures/)
 - Nearest hospital: UCHealth Yampa Valley Medical Center (Steamboat Springs)
-- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 10, 7:13 AM MST
-- At fetch: 25°F, wind calm, patchy fog (feels like about 25°F)
+- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 11, 7:17 AM MST
+- At fetch: 18°F, wind 5 mph SE, sunny (feels like about 11°F)
 - Lowest NWS wind chill, next 48 h: 0°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 39°F | Patchy Fog then Partly Sunny | 0 mph  |
-| Tonight | 18°F | Mostly Clear | 0 to 5 mph SE |
-| Friday | 42°F | Sunny then Snow Showers | 0 to 10 mph SW |
-| Friday Night | 8°F | Snow Showers And Patchy Blowing Snow | 5 to 15 mph W |
-| Saturday | 21°F | Snow Showers Likely | 5 to 10 mph W |
-| Saturday Night | -2°F | Chance Snow Showers | 0 to 5 mph WSW |
-| Sunday | 22°F | Partly Sunny then Snow Showers Likely | 0 to 5 mph WSW |
-| Sunday Night | 9°F | Snow Showers | 0 to 5 mph WSW |
+| Today | 40°F | Mostly Sunny then Snow Showers | 0 to 15 mph S |
+| Tonight | 8°F | Snow Showers | 5 to 15 mph WSW |
+| Saturday | 20°F | Chance Snow Showers | 0 to 10 mph WSW |
+| Saturday Night | 0°F | Slight Chance Snow Showers then Patchy Fog | 0 mph  |
+| Sunday | 19°F | Patchy Fog then Chance Snow Showers | 0 to 5 mph WSW |
+| Sunday Night | 5°F | Snow Showers | 0 mph  |
+| Monday | 27°F | Snow Showers Likely | 0 to 5 mph W |
+| Monday Night | 15°F | Snow Showers Likely | 0 to 5 mph WSW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.4575&lon=-106.804
 
