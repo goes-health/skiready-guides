@@ -1,15 +1,15 @@
 # Vail today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -5°F, around 7:00 AM on Sunday (checked Dec 11, 7:17 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -4°F, around 7:00 AM tomorrow (checked Dec 12, 7:12 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/vail
-Updated: 2026-12-11
+Updated: 2026-12-12
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 11, 7:17 AM MST
-- At fetch: 18°F, wind 5 mph ESE, sunny (feels like about 11°F)
-- Lowest NWS wind chill, next 48 h: -5°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 12, 7:12 AM MST
+- At fetch: 10°F, wind 5 mph W, slight chance snow showers (feels like about 1°F)
+- Lowest NWS wind chill, next 48 h: -4°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 40°F | Sunny then Snow Showers Likely | 5 to 10 mph S |
-| Tonight | 4°F | Snow Showers | 5 to 10 mph WNW |
-| Saturday | 17°F | Slight Chance Snow Showers | 0 to 5 mph WNW |
-| Saturday Night | -5°F | Slight Chance Snow Showers | 0 mph  |
-| Sunday | 16°F | Mostly Sunny then Chance Snow Showers | 0 to 5 mph SW |
-| Sunday Night | 6°F | Snow Showers Likely | 0 to 5 mph WSW |
-| Monday | 23°F | Chance Snow Showers | 5 mph W |
-| Monday Night | 13°F | Chance Snow Showers | 0 to 5 mph WSW |
+| Today | 16°F | Chance Snow Showers | 0 to 5 mph W |
+| Tonight | -6°F | Chance Snow Showers | 0 mph  |
+| Sunday | 15°F | Sunny | 0 to 5 mph WSW |
+| Sunday Night | 4°F | Snow Showers Likely | 0 to 5 mph SW |
+| Monday | 19°F | Snow Showers Likely | 0 to 5 mph W |
+| Monday Night | 10°F | Chance Snow Showers | 0 to 5 mph W |
+| Tuesday | 30°F | Snow Showers Likely | 5 mph WSW |
+| Tuesday Night | 11°F | Snow Showers Likely | 5 mph WSW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 

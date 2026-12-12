@@ -1,28 +1,28 @@
 # Stowe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 8°F, around 2:00 AM on Sunday (checked Dec 11, 9:17 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 8°F, around 5:00 AM tomorrow (checked Dec 12, 9:12 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/stowe
-Updated: 2026-12-11
+Updated: 2026-12-12
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 11, 7:17 AM MST
-- At fetch: 25°F, wind calm, mostly cloudy (feels like about 25°F)
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 12, 7:12 AM MST
+- At fetch: 29°F, wind 13 mph NW, chance snow showers (feels like about 19°F)
 - Lowest NWS wind chill, next 48 h: 8°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 33°F | Mostly Cloudy | 0 to 6 mph NW |
-| Tonight | 23°F | Mostly Cloudy then Slight Chance Snow Showers | 5 to 10 mph NW |
-| Saturday | 27°F | Slight Chance Snow Showers then Partly Sunny | 5 to 13 mph NW |
-| Saturday Night | 17°F | Mostly Clear | 2 to 9 mph N |
-| Sunday | 38°F | Mostly Sunny | 10 to 15 mph SE |
-| Sunday Night | 32°F | Mostly Cloudy then Slight Chance Rain And Snow | 15 to 18 mph S |
-| Monday | 47°F | Light Rain | 16 to 21 mph SE |
-| Monday Night | 40°F | Light Rain | 17 to 25 mph S |
+| Today | 30°F | Chance Snow Showers | 9 to 14 mph NW |
+| Tonight | 17°F | Partly Cloudy | 5 to 9 mph SW |
+| Sunday | 36°F | Partly Sunny | 9 to 14 mph S |
+| Sunday Night | 34°F | Chance Rain Showers | 14 to 17 mph S |
+| Monday | 48°F | Rain Showers then Light Rain Likely | 14 to 22 mph SE |
+| Monday Night | 46°F | Light Rain | 24 to 29 mph S |
+| Tuesday | 51°F | Light Rain Likely | 15 to 23 mph SW |
+| Tuesday Night | 23°F | Chance Light Snow | 14 mph NW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 

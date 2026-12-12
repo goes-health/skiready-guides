@@ -1,14 +1,14 @@
 # Copper Mountain today: wind chill and kids' cold check
 
-> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -20°F, around 7:00 AM on Sunday (checked Dec 11, 7:17 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -20°F, around 8:00 AM tomorrow (checked Dec 12, 7:12 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/copper-mountain
-Updated: 2026-12-11
+Updated: 2026-12-12
 
 - Base elevation: 9,712 ft; summit: 12,441 ft (top of in-bounds terrain; highest lift about 12,313 ft). Source: [Copper Mountain Resort: Winter mountain stats](https://www.coppercolorado.com/the-mountain/mountain-safety-stats/winter-mountain-stats/)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco, 24/7 Level III trauma); in season, CommonSpirit Emergency & Urgent Care Copper in Center Village
-- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 11, 7:17 AM MST
-- At fetch: 14°F, wind 8 mph E, sunny (feels like about 3°F)
+- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 12, 7:12 AM MST
+- At fetch: 2°F, wind 13 mph W, chance light snow (feels like about -16°F)
 - Lowest NWS wind chill, next 48 h: -20°F (Below -15°F: indoor day for young kids)
 - Active NWS alerts: none
 
@@ -18,14 +18,14 @@ The base is 9,712 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 36°F | Sunny then Light Snow Likely | 8 to 16 mph SW |
-| Tonight | 1°F | Light Snow And Areas Of Blowing Snow | 12 to 22 mph W |
-| Saturday | 12°F | Chance Light Snow | 6 to 12 mph WNW |
-| Saturday Night | -11°F | Chance Light Snow then Mostly Cloudy | 5 mph WNW |
-| Sunday | 12°F | Sunny then Slight Chance Light Snow | 3 to 12 mph W |
-| Sunday Night | 0°F | Light Snow Likely | 9 to 14 mph W |
-| Monday | 20°F | Chance Light Snow | 13 to 16 mph WNW |
-| Monday Night | 8°F | Chance Light Snow | 16 to 20 mph W |
+| Today | 12°F | Chance Light Snow | 7 to 15 mph WNW |
+| Tonight | -9°F | Chance Light Snow | 2 to 6 mph WNW |
+| Sunday | 11°F | Mostly Sunny | 2 to 13 mph W |
+| Sunday Night | -1°F | Light Snow Likely | 13 to 16 mph WSW |
+| Monday | 15°F | Chance Light Snow | 15 mph WNW |
+| Monday Night | 4°F | Chance Light Snow | 14 mph W |
+| Tuesday | 26°F | Light Snow Likely | 13 mph W |
+| Tuesday Night | 7°F | Light Snow Likely | 15 to 22 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.5022&lon=-106.1511
 
