@@ -1,28 +1,28 @@
 # Stowe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 8°F, around 5:00 AM tomorrow (checked Dec 12, 9:12 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 11°F (checked Dec 13, 9:10 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/stowe
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 12, 7:12 AM MST
-- At fetch: 29°F, wind 13 mph NW, chance snow showers (feels like about 19°F)
-- Lowest NWS wind chill, next 48 h: 8°F (Above 5°F: normal winter day)
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 13, 7:10 AM MST
+- At fetch: 24°F, wind 10 mph S, mostly cloudy (feels like about 14°F)
+- Lowest NWS wind chill, next 48 h: 11°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 30°F | Chance Snow Showers | 9 to 14 mph NW |
-| Tonight | 17°F | Partly Cloudy | 5 to 9 mph SW |
-| Sunday | 36°F | Partly Sunny | 9 to 14 mph S |
-| Sunday Night | 34°F | Chance Rain Showers | 14 to 17 mph S |
-| Monday | 48°F | Rain Showers then Light Rain Likely | 14 to 22 mph SE |
-| Monday Night | 46°F | Light Rain | 24 to 29 mph S |
-| Tuesday | 51°F | Light Rain Likely | 15 to 23 mph SW |
-| Tuesday Night | 23°F | Chance Light Snow | 14 mph NW |
+| Today | 37°F | Partly Sunny | 10 to 15 mph S |
+| Tonight | 35°F | Slight Chance Light Rain | 13 mph S |
+| Monday | 49°F | Light Rain Likely | 13 to 21 mph SE |
+| Monday Night | 48°F | Light Rain | 21 to 30 mph SE |
+| Tuesday | 54°F | Light Rain Likely | 10 to 21 mph SW |
+| Tuesday Night | 24°F | Light Rain Likely then Rain And Snow Likely | 10 mph NW |
+| Wednesday | 26°F | Light Snow Likely | 12 to 16 mph NW |
+| Wednesday Night | 16°F | Light Snow Likely | 10 to 24 mph NW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 
