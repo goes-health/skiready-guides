@@ -1,15 +1,15 @@
 # Vail today: wind chill and kids' cold check
 
-> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -19°F (checked Dec 13, 7:10 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -2°F (checked Dec 14, 7:12 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/vail
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 13, 7:10 AM MST
-- At fetch: -4°F, wind 10 mph S, mostly sunny (feels like about -21°F)
-- Lowest NWS wind chill, next 48 h: -19°F (Below -15°F: indoor day for young kids)
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 14, 7:12 AM MST
+- At fetch: 9°F, wind 5 mph SSW, chance snow showers (feels like about 0°F)
+- Lowest NWS wind chill, next 48 h: -2°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 15°F | Mostly Sunny | 0 to 5 mph NW |
-| Tonight | 4°F | Chance Snow Showers | 0 mph  |
-| Monday | 18°F | Slight Chance Snow Showers | 0 to 5 mph W |
-| Monday Night | 8°F | Slight Chance Snow Showers then Mostly Cloudy | 0 mph  |
-| Tuesday | 30°F | Partly Sunny then Snow Showers | 0 to 5 mph WSW |
-| Tuesday Night | 9°F | Snow Showers | 5 to 15 mph W |
-| Wednesday | 24°F | Slight Chance Snow Showers then Sunny | 0 to 5 mph W |
+| Today | 21°F | Chance Snow Showers then Mostly Cloudy | 0 to 5 mph W |
+| Tonight | 11°F | Mostly Cloudy | 0 mph  |
+| Tuesday | 34°F | Mostly Cloudy then Snow Showers Likely | 0 to 5 mph WSW |
+| Tuesday Night | 12°F | Snow Showers | 5 to 15 mph W |
+| Wednesday | 26°F | Mostly Sunny | 0 to 10 mph W |
 | Wednesday Night | 6°F | Mostly Clear | 0 mph  |
+| Thursday | 36°F | Sunny | 0 to 5 mph SW |
+| Thursday Night | 10°F | Slight Chance Snow Showers | 0 mph  |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 

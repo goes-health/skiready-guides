@@ -1,28 +1,28 @@
 # Stowe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 11°F (checked Dec 13, 9:10 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 16°F, around 7:00 AM on Wednesday (checked Dec 14, 9:12 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/stowe
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 13, 7:10 AM MST
-- At fetch: 24°F, wind 10 mph S, mostly cloudy (feels like about 14°F)
-- Lowest NWS wind chill, next 48 h: 11°F (Above 5°F: normal winter day)
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 14, 7:12 AM MST
+- At fetch: 36°F, wind 16 mph S, light rain likely (feels like about 26°F)
+- Lowest NWS wind chill, next 48 h: 16°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 37°F | Partly Sunny | 10 to 15 mph S |
-| Tonight | 35°F | Slight Chance Light Rain | 13 mph S |
-| Monday | 49°F | Light Rain Likely | 13 to 21 mph SE |
-| Monday Night | 48°F | Light Rain | 21 to 30 mph SE |
-| Tuesday | 54°F | Light Rain Likely | 10 to 21 mph SW |
-| Tuesday Night | 24°F | Light Rain Likely then Rain And Snow Likely | 10 mph NW |
-| Wednesday | 26°F | Light Snow Likely | 12 to 16 mph NW |
-| Wednesday Night | 16°F | Light Snow Likely | 10 to 24 mph NW |
+| Today | 49°F | Light Rain Likely | 16 to 22 mph S |
+| Tonight | 46°F | Light Rain | 22 to 30 mph S |
+| Tuesday | 54°F | Chance Rain Showers | 13 to 22 mph SW |
+| Tuesday Night | 26°F | Rain Showers Likely then Snow Showers | 13 mph NW |
+| Wednesday | 27°F | Snow Showers | 13 to 20 mph NW |
+| Wednesday Night | 15°F | Chance Snow Showers | 9 to 23 mph NW |
+| Thursday | 25°F | Sunny | 2 to 7 mph SW |
+| Thursday Night | 18°F | Partly Cloudy | 5 to 8 mph SE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 

@@ -1,15 +1,15 @@
 # Breckenridge today: wind chill and kids' cold check
 
-> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -20°F, around 8:00 AM today (checked Dec 13, 7:10 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -17°F (checked Dec 14, 7:12 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 13, 7:10 AM MST
-- At fetch: -7°F, wind 5 mph W, mostly sunny (feels like about -19°F)
-- Lowest NWS wind chill, next 48 h: -20°F (Below -15°F: indoor day for young kids)
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 14, 7:12 AM MST
+- At fetch: 4°F, wind 10 mph W, slight chance light snow (feels like about -11°F)
+- Lowest NWS wind chill, next 48 h: -17°F (Below -15°F: indoor day for young kids)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,600 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 14°F | Mostly Sunny | 5 to 12 mph WNW |
-| Tonight | -2°F | Chance Light Snow | 12 mph WNW |
-| Monday | 18°F | Slight Chance Light Snow | 9 to 14 mph NW |
-| Monday Night | 2°F | Slight Chance Light Snow | 14 to 17 mph WNW |
-| Tuesday | 30°F | Mostly Sunny then Light Snow Likely | 12 to 16 mph W |
-| Tuesday Night | 5°F | Light Snow | 14 to 18 mph W |
-| Wednesday | 23°F | Slight Chance Light Snow then Sunny | 12 to 17 mph WNW |
-| Wednesday Night | 2°F | Mostly Clear | 5 to 13 mph W |
+| Today | 19°F | Slight Chance Light Snow then Mostly Cloudy | 10 to 16 mph NW |
+| Tonight | 2°F | Mostly Cloudy | 16 mph WNW |
+| Tuesday | 33°F | Partly Sunny then Light Snow Likely | 10 to 15 mph WNW |
+| Tuesday Night | 7°F | Light Snow And Areas Of Blowing Snow | 14 to 23 mph W |
+| Wednesday | 25°F | Patchy Blowing Snow then Sunny | 10 to 21 mph WNW |
+| Wednesday Night | 3°F | Mostly Clear | 5 to 12 mph W |
+| Thursday | 39°F | Sunny | 3 to 7 mph WSW |
+| Thursday Night | 6°F | Slight Chance Light Snow | 7 to 10 mph WNW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07
 

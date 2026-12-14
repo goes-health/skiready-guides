@@ -3,7 +3,7 @@
 > Live National Weather Service wind chill checks for family ski resorts, plus parent guides to frostnip, frostbite, hypothermia and altitude for kids aged 2 to 10.
 
 Source page: https://skiready.goes.health/
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 Confidence. Outdoors. GOES prepares and educates you to explore with confidence, wherever you are and when it matters most.
 
@@ -29,18 +29,19 @@ Confidence. Outdoors. GOES prepares and educates you to explore with confidence,
 - [Ski School Drop-Off on a Cold Day: What to Pack and Tell the Instructor](https://skiready.goes.health/guides/kids-ski-school-cold-day-dropoff.md): A calm checklist for dropping kids at ski school on a cold day: the layers to put on, the dry spares to pack, what to tell the instructor about how your child shows cold, the wind chill numbers to check, and what to look for at pickup. Based on AAP, SickKids, Canadian Paediatric Society, CDC and NWS guidance.
 - [Winter Safety Gift Guide for Ski Families (2026)](https://skiready.goes.health/guides/winter-safety-gift-guide.md): A calm, no-hype gift guide for ski families: warm base layers, mittens, helmets and goggles, hand warmers, and a gift for the grown-up who hikes where signal drops. Based on REI, WinterKids and Sun & Ski guidance.
 
-## Resorts (NWS fetched Dec 13, 7:10 AM MST)
+## Resorts (NWS fetched Dec 14, 7:12 AM MST)
 | Resort | Base ft | Summit ft | Now | 48-hr low wind chill | NWS alerts |
 |---|---|---|---|---|---|
-| [Breckenridge Ski Resort](https://skiready.goes.health/resorts/breckenridge.md) | 9,600 | 12,998 | -7°F, wind 5 mph W, mostly sunny | -20°F | none |
-| [Keystone Resort](https://skiready.goes.health/resorts/keystone.md) | 9,280 | 12,408 | -9°F, wind 5 mph WSW, partly sunny | -22°F | none |
-| [Steamboat Ski Resort](https://skiready.goes.health/resorts/steamboat.md) | 6,900 | 10,568 | 4°F, wind calm, patchy fog | 4°F | none |
-| [Park City Mountain](https://skiready.goes.health/resorts/park-city.md) | 6,800 | 10,026 | 9°F, wind 2 mph WNW, mostly sunny | 7°F | none |
-| [Palisades Tahoe (Olympic Valley)](https://skiready.goes.health/resorts/palisades-tahoe.md) | 6,200 | 9,050 | 17°F, wind 5 mph NE, sunny | 6°F | none |
-| [Stowe Mountain Resort](https://skiready.goes.health/resorts/stowe.md) | 1,559 | 4,395 | 24°F, wind 10 mph S, mostly cloudy | 11°F | none |
-| [Vail Mountain](https://skiready.goes.health/resorts/vail.md) | 8,120 | 11,570 | -4°F, wind 10 mph S, mostly sunny | -19°F | none |
-| [Beaver Creek Resort](https://skiready.goes.health/resorts/beaver-creek.md) | 8,100 | 11,440 | -1°F, wind 5 mph SE, mostly sunny | -9°F | none |
-| [Copper Mountain Resort](https://skiready.goes.health/resorts/copper-mountain.md) | 9,712 | 12,441 | -9°F, wind 5 mph W, partly sunny | -22°F | none |
+| [Breckenridge Ski Resort](https://skiready.goes.health/resorts/breckenridge.md) | 9,600 | 12,998 | 4°F, wind 10 mph W, slight chance light snow | -17°F | none |
+| [Keystone Resort](https://skiready.goes.health/resorts/keystone.md) | 9,280 | 12,408 | 6°F, wind 8 mph W, slight chance light snow | -12°F | none |
+| [Steamboat Ski Resort](https://skiready.goes.health/resorts/steamboat.md) | 6,900 | 10,568 | 13°F, wind calm, areas of fog | 3°F | none |
+| [Park City Mountain](https://skiready.goes.health/resorts/park-city.md) | 6,800 | 10,026 | 21°F, wind 1 mph WNW, slight chance light snow | 7°F | none |
+| [Palisades Tahoe (Olympic Valley)](https://skiready.goes.health/resorts/palisades-tahoe.md) | 6,200 | 9,050 | 29°F, wind 5 mph N, sunny | 22°F | none |
+| [Stowe Mountain Resort](https://skiready.goes.health/resorts/stowe.md) | 1,559 | 4,395 | 36°F, wind 16 mph S, light rain likely | 16°F | none |
+| [Vail Mountain](https://skiready.goes.health/resorts/vail.md) | 8,120 | 11,570 | 9°F, wind 5 mph SSW, chance snow showers | -2°F | none |
+| [Beaver Creek Resort](https://skiready.goes.health/resorts/beaver-creek.md) | 8,100 | 11,440 | 10°F, wind 5 mph W, chance snow showers | -2°F | none |
+| [Copper Mountain Resort](https://skiready.goes.health/resorts/copper-mountain.md) | 9,712 | 12,441 | 4°F, wind 9 mph W, slight chance light snow | -14°F | none |
+| [Winter Park Resort](https://skiready.goes.health/resorts/winter-park.md) | 9,000 | 12,060 | 4°F, wind 8 mph WNW, slight chance light snow | -14°F | none |
 
 ## Use GOES in an AI assistant
 - ChatGPT: [GOES Health plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)

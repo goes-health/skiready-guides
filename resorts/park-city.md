@@ -1,28 +1,28 @@
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 7°F, around 8:00 AM today (checked Dec 13, 7:10 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 7°F, around 10:00 PM tomorrow (checked Dec 14, 7:12 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 13, 7:10 AM MST
-- At fetch: 9°F, wind 2 mph WNW, mostly sunny (feels like about 9°F)
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 14, 7:12 AM MST
+- At fetch: 21°F, wind 1 mph WNW, slight chance light snow (feels like about 21°F)
 - Lowest NWS wind chill, next 48 h: 7°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 21°F | Partly Sunny then Slight Chance Light Snow | 5 mph WSW |
-| Tonight | 13°F | Light Snow Likely | 1 to 6 mph SW |
-| Monday | 28°F | Chance Light Snow then Mostly Cloudy | 3 mph W |
-| Monday Night | 20°F | Mostly Cloudy | 3 mph SW |
-| Tuesday | 34°F | Chance Light Snow | 2 to 14 mph SW |
-| Tuesday Night | 13°F | Chance Light Snow then Partly Cloudy | 2 to 14 mph W |
-| Wednesday | 32°F | Sunny | 2 mph WSW |
-| Wednesday Night | 16°F | Mostly Clear | 1 to 7 mph S |
+| Today | 30°F | Slight Chance Light Snow then Mostly Cloudy | 1 to 5 mph WNW |
+| Tonight | 22°F | Mostly Cloudy | 3 mph WSW |
+| Tuesday | 35°F | Chance Light Snow | 3 to 18 mph SW |
+| Tuesday Night | 12°F | Chance Light Snow then Partly Cloudy | 1 to 18 mph WNW |
+| Wednesday | 31°F | Sunny | 1 mph WSW |
+| Wednesday Night | 16°F | Partly Cloudy | 0 to 7 mph S |
+| Thursday | 36°F | Mostly Sunny then Slight Chance Light Snow | 2 to 7 mph WSW |
+| Thursday Night | 16°F | Slight Chance Light Snow then Partly Cloudy | 2 to 6 mph WNW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 
