@@ -1,15 +1,15 @@
 # Keystone today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -12°F (checked Dec 14, 7:12 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -10°F, around 5:00 AM tomorrow (checked Dec 15, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/keystone
-Updated: 2026-12-14
+Updated: 2026-12-15
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 14, 7:12 AM MST
-- At fetch: 6°F, wind 8 mph W, slight chance light snow (feels like about -7°F)
-- Lowest NWS wind chill, next 48 h: -12°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 15, 7:09 AM MST
+- At fetch: 16°F, wind 8 mph WSW, slight chance light snow (feels like about 5°F)
+- Lowest NWS wind chill, next 48 h: -10°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,280 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 19°F | Slight Chance Light Snow | 8 to 15 mph W |
-| Tonight | 4°F | Slight Chance Light Snow | 9 to 14 mph W |
-| Tuesday | 33°F | Partly Sunny then Light Snow | 9 to 13 mph W |
-| Tuesday Night | 7°F | Light Snow And Patchy Blowing Snow | 12 to 20 mph W |
-| Wednesday | 25°F | Slight Chance Light Snow then Mostly Sunny | 9 to 17 mph WNW |
-| Wednesday Night | 1°F | Mostly Clear | 6 to 10 mph W |
-| Thursday | 37°F | Mostly Sunny then Slight Chance Light Snow | 2 to 6 mph WSW |
-| Thursday Night | 7°F | Slight Chance Light Snow | 7 mph WNW |
+| Today | 35°F | Slight Chance Light Snow then Partly Sunny | 8 to 15 mph W |
+| Tonight | 9°F | Light Snow And Patchy Blowing Snow | 12 to 21 mph W |
+| Wednesday | 25°F | Slight Chance Light Snow then Mostly Sunny | 12 to 18 mph WNW |
+| Wednesday Night | 5°F | Mostly Clear | 5 to 10 mph W |
+| Thursday | 39°F | Sunny then Slight Chance Light Snow | 5 to 13 mph WSW |
+| Thursday Night | 7°F | Chance Light Snow | 9 mph WNW |
+| Friday | 34°F | Sunny | 6 to 9 mph WNW |
+| Friday Night | 15°F | Partly Cloudy | 10 mph WNW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.605&lon=-105.944
 
