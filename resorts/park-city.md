@@ -1,28 +1,28 @@
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 6°F, around 10:00 PM today (checked Dec 15, 7:09 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -1°F (checked Dec 16, 7:12 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-12-15
+Updated: 2026-12-16
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 15, 7:09 AM MST
-- At fetch: 24°F, wind 3 mph SSE, mostly sunny (feels like about 24°F)
-- Lowest NWS wind chill, next 48 h: 6°F (Above 5°F: normal winter day)
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 16, 7:12 AM MST
+- At fetch: 10°F, wind 2 mph WNW, sunny (feels like about 10°F)
+- Lowest NWS wind chill, next 48 h: -1°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 37°F | Mostly Sunny then Light Snow Likely | 3 to 18 mph SW |
-| Tonight | 13°F | Light Snow Likely then Partly Cloudy | 2 to 18 mph WNW |
-| Wednesday | 31°F | Sunny | 2 mph WSW |
-| Wednesday Night | 17°F | Partly Cloudy | 0 to 6 mph S |
-| Thursday | 36°F | Sunny | 1 to 6 mph WSW |
-| Thursday Night | 16°F | Partly Cloudy | 1 to 5 mph W |
-| Friday | 37°F | Mostly Sunny then Slight Chance Light Snow | 2 mph SW |
-| Friday Night | 27°F | Slight Chance Light Snow | 2 to 6 mph SSW |
+| Today | 29°F | Sunny | 3 mph S |
+| Tonight | 15°F | Partly Cloudy | 5 mph SSE |
+| Thursday | 35°F | Mostly Sunny | 5 mph WSW |
+| Thursday Night | 16°F | Partly Cloudy | 5 mph WSW |
+| Friday | 38°F | Mostly Sunny | 2 mph SW |
+| Friday Night | 26°F | Mostly Cloudy | 5 mph SSW |
+| Saturday | 44°F | Partly Sunny | 6 mph S |
+| Saturday Night | 29°F | Mostly Cloudy | 6 to 13 mph S |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 

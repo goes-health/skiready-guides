@@ -1,15 +1,15 @@
 # Winter Park today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -14°F, around 8:00 AM tomorrow (checked Dec 15, 7:09 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -13°F (checked Dec 16, 7:12 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/winter-park
-Updated: 2026-12-15
+Updated: 2026-12-16
 
 - Base elevation: 9,000 ft; summit: 12,060 ft (summit of the Mary Jane and Parsenn Bowl terrain; 3,060 ft vertical rise). Source: [Winter Park Resort: Mountain Stats](https://www.winterparkresort.com/the-mountain/mountain-information/statistics)
 - Nearest hospital: Middle Park Health Fraser Campus (31 Telemark Dr., Fraser; 24/7 emergency department, Level IV trauma); Middle Park Health Granby has a COPPER pediatric emergency designation
-- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 15, 7:09 AM MST
-- At fetch: 14°F, wind 13 mph WNW, chance light snow (feels like about 0°F)
-- Lowest NWS wind chill, next 48 h: -14°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 16, 7:12 AM MST
+- At fetch: 7°F, wind 16 mph WNW, chance light snow (feels like about -11°F)
+- Lowest NWS wind chill, next 48 h: -13°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,000 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 28°F | Chance Light Snow then Partly Sunny | 13 to 18 mph W |
-| Tonight | 6°F | Light Snow And Areas Of Blowing Snow | 20 to 23 mph W |
-| Wednesday | 19°F | Patchy Blowing Snow then Partly Sunny | 15 to 21 mph WNW |
-| Wednesday Night | 7°F | Mostly Clear | 6 to 16 mph W |
-| Thursday | 33°F | Mostly Sunny then Slight Chance Light Snow | 6 to 12 mph W |
-| Thursday Night | 8°F | Chance Light Snow | 7 to 10 mph WNW |
-| Friday | 27°F | Mostly Sunny | 7 to 13 mph W |
-| Friday Night | 16°F | Slight Chance Light Snow | 12 to 16 mph W |
+| Today | 16°F | Chance Light Snow then Partly Sunny | 14 to 17 mph WNW |
+| Tonight | 7°F | Mostly Clear | 6 to 16 mph WSW |
+| Thursday | 29°F | Sunny | 5 to 16 mph W |
+| Thursday Night | 5°F | Mostly Clear | 9 to 20 mph W |
+| Friday | 28°F | Mostly Sunny | 9 to 15 mph W |
+| Friday Night | 18°F | Partly Cloudy | 13 to 18 mph W |
+| Saturday | 34°F | Mostly Sunny | 13 to 20 mph W |
+| Saturday Night | 20°F | Partly Cloudy | 10 to 20 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.8868&lon=-105.7625
 
