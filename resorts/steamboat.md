@@ -1,28 +1,28 @@
 # Steamboat today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 2°F, around 5:00 AM tomorrow (checked Dec 16, 7:12 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 0°F (checked Dec 17, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/steamboat
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 - Base elevation: 6,900 ft; summit: 10,568 ft (Mount Werner). Source: [Steamboat Chamber: Steamboat facts & figures](https://www.steamboatchamber.com/discover-steamboat/facts-figures/)
 - Nearest hospital: UCHealth Yampa Valley Medical Center (Steamboat Springs)
-- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 16, 7:12 AM MST
-- At fetch: 14°F, wind 5 mph S, slight chance snow showers (feels like about 6°F)
-- Lowest NWS wind chill, next 48 h: 2°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 17, 7:08 AM MST
+- At fetch: 5°F, wind 5 mph ESE, sunny (feels like about -5°F)
+- Lowest NWS wind chill, next 48 h: 0°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 24°F | Slight Chance Snow Showers then Partly Sunny | 0 to 5 mph SSW |
-| Tonight | 8°F | Mostly Clear | 0 to 5 mph SE |
-| Thursday | 34°F | Mostly Sunny | 0 to 5 mph SW |
-| Thursday Night | 9°F | Mostly Clear | 0 to 5 mph S |
-| Friday | 36°F | Mostly Sunny | 0 mph  |
-| Friday Night | 20°F | Slight Chance Snow Showers | 0 mph  |
-| Saturday | 42°F | Patchy Fog then Partly Sunny | 0 to 5 mph SW |
-| Saturday Night | 21°F | Partly Cloudy | 0 to 5 mph S |
+| Today | 31°F | Mostly Sunny | 0 to 10 mph WNW |
+| Tonight | 7°F | Partly Cloudy then Patchy Fog | 0 to 5 mph E |
+| Friday | 33°F | Sunny | 0 mph  |
+| Friday Night | 20°F | Mostly Cloudy | 0 mph  |
+| Saturday | 42°F | Mostly Sunny | 0 to 5 mph SW |
+| Saturday Night | 20°F | Partly Cloudy | 0 to 5 mph S |
+| Sunday | 46°F | Mostly Sunny | 0 to 5 mph S |
+| Sunday Night | 24°F | Mostly Cloudy then Chance Snow Showers | 5 to 10 mph SSE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.4575&lon=-106.804
 

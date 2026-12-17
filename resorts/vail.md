@@ -1,15 +1,15 @@
 # Vail today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -5°F (checked Dec 16, 7:12 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -2°F (checked Dec 17, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/vail
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 16, 7:12 AM MST
-- At fetch: 9°F, wind 10 mph WNW, chance snow showers (feels like about -5°F)
-- Lowest NWS wind chill, next 48 h: -5°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 17, 7:08 AM MST
+- At fetch: 7°F, wind 5 mph ENE, sunny (feels like about -2°F)
+- Lowest NWS wind chill, next 48 h: -2°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 22°F | Chance Snow Showers then Mostly Sunny | 0 to 10 mph W |
-| Tonight | 6°F | Mostly Clear | 0 to 5 mph SE |
-| Thursday | 35°F | Sunny | 0 to 10 mph SW |
-| Thursday Night | 6°F | Mostly Clear | 0 to 5 mph SW |
+| Today | 35°F | Mostly Sunny | 0 to 10 mph WNW |
+| Tonight | 3°F | Mostly Clear | 0 to 5 mph SW |
 | Friday | 34°F | Sunny | 0 to 5 mph WSW |
 | Friday Night | 19°F | Partly Cloudy | 0 to 5 mph SW |
-| Saturday | 39°F | Mostly Sunny | 5 mph WSW |
-| Saturday Night | 20°F | Partly Cloudy | 5 mph SW |
+| Saturday | 39°F | Mostly Sunny | 0 to 5 mph WSW |
+| Saturday Night | 18°F | Mostly Clear | 0 to 5 mph SSW |
+| Sunday | 45°F | Sunny | 0 to 5 mph SSW |
+| Sunday Night | 22°F | Partly Cloudy then Slight Chance Snow Showers | 5 to 10 mph S |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 

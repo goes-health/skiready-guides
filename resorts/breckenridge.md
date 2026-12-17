@@ -1,15 +1,15 @@
 # Breckenridge today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -15°F (checked Dec 16, 7:12 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -14°F, around 7:00 AM tomorrow (checked Dec 17, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 16, 7:12 AM MST
-- At fetch: 5°F, wind 18 mph NW, slight chance light snow (feels like about -15°F)
-- Lowest NWS wind chill, next 48 h: -15°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 17, 7:08 AM MST
+- At fetch: 3°F, wind 6 mph WSW, mostly sunny (feels like about -8°F)
+- Lowest NWS wind chill, next 48 h: -14°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,600 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 18°F | Slight Chance Light Snow then Mostly Sunny | 10 to 18 mph WNW |
-| Tonight | 4°F | Mostly Clear | 5 to 10 mph W |
-| Thursday | 35°F | Sunny | 5 to 16 mph W |
-| Thursday Night | 3°F | Mostly Clear | 10 to 15 mph WNW |
-| Friday | 34°F | Sunny | 12 mph WNW |
-| Friday Night | 16°F | Partly Cloudy | 13 mph WNW |
-| Saturday | 39°F | Mostly Sunny | 12 to 15 mph WNW |
-| Saturday Night | 16°F | Mostly Clear | 10 to 17 mph W |
+| Today | 36°F | Sunny | 6 to 17 mph W |
+| Tonight | -1°F | Partly Cloudy | 7 to 16 mph NW |
+| Friday | 34°F | Sunny | 8 to 12 mph WNW |
+| Friday Night | 16°F | Partly Cloudy | 14 mph WNW |
+| Saturday | 39°F | Sunny | 10 to 14 mph WNW |
+| Saturday Night | 14°F | Mostly Clear | 7 to 12 mph W |
+| Sunday | 44°F | Sunny | 8 mph WSW |
+| Sunday Night | 19°F | Partly Cloudy | 9 to 16 mph WSW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07
 

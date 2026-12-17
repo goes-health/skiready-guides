@@ -1,28 +1,28 @@
 # Park City today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -1°F (checked Dec 16, 7:12 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 9°F (checked Dec 17, 7:08 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 16, 7:12 AM MST
-- At fetch: 10°F, wind 2 mph WNW, sunny (feels like about 10°F)
-- Lowest NWS wind chill, next 48 h: -1°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 17, 7:08 AM MST
+- At fetch: 18°F, wind 6 mph SSE, mostly sunny (feels like about 10°F)
+- Lowest NWS wind chill, next 48 h: 9°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 29°F | Sunny | 3 mph S |
-| Tonight | 15°F | Partly Cloudy | 5 mph SSE |
-| Thursday | 35°F | Mostly Sunny | 5 mph WSW |
-| Thursday Night | 16°F | Partly Cloudy | 5 mph WSW |
-| Friday | 38°F | Mostly Sunny | 2 mph SW |
-| Friday Night | 26°F | Mostly Cloudy | 5 mph SSW |
-| Saturday | 44°F | Partly Sunny | 6 mph S |
-| Saturday Night | 29°F | Mostly Cloudy | 6 to 13 mph S |
+| Today | 35°F | Mostly Sunny | 2 to 6 mph W |
+| Tonight | 12°F | Partly Cloudy | 5 mph WNW |
+| Friday | 37°F | Mostly Sunny | 3 mph SSW |
+| Friday Night | 25°F | Mostly Cloudy | 6 mph S |
+| Saturday | 43°F | Mostly Sunny | 6 mph SSW |
+| Saturday Night | 28°F | Partly Cloudy | 5 to 12 mph S |
+| Sunday | 46°F | Partly Sunny | 9 to 18 mph S |
+| Sunday Night | 21°F | Light Snow | 18 to 24 mph SSW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 
