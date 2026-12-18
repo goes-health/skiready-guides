@@ -1,15 +1,15 @@
 # Beaver Creek today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -5°F, around 6:00 AM tomorrow (checked Dec 17, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -4°F (checked Dec 18, 7:10 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/beaver-creek
-Updated: 2026-12-17
+Updated: 2026-12-18
 
 - Base elevation: 8,100 ft; summit: 11,440 ft. Source: [Beaver Creek: Mountain information](https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail); in season, slopeside Beaver Creek Medical Center
-- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 17, 7:08 AM MST
-- At fetch: 7°F, wind 5 mph SSE, sunny (feels like about -2°F)
-- Lowest NWS wind chill, next 48 h: -5°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 18, 7:10 AM MST
+- At fetch: 7°F, wind 5 mph SE, sunny (feels like about -2°F)
+- Lowest NWS wind chill, next 48 h: -4°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,100 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 34°F | Mostly Sunny | 5 to 15 mph WSW |
-| Tonight | 3°F | Mostly Clear | 0 to 10 mph SW |
-| Friday | 33°F | Sunny | 5 mph WSW |
-| Friday Night | 18°F | Partly Cloudy | 5 mph S |
-| Saturday | 39°F | Mostly Sunny | 5 to 10 mph SW |
-| Saturday Night | 17°F | Mostly Clear | 5 mph S |
-| Sunday | 43°F | Sunny | 5 to 10 mph SSW |
-| Sunday Night | 23°F | Partly Cloudy then Slight Chance Snow Showers | 10 to 15 mph S |
+| Today | 33°F | Sunny | 5 mph N |
+| Tonight | 18°F | Partly Cloudy | 5 mph W |
+| Saturday | 40°F | Sunny | 5 to 10 mph SW |
+| Saturday Night | 20°F | Mostly Clear | 5 to 10 mph S |
+| Sunday | 43°F | Mostly Sunny | 5 to 10 mph SSW |
+| Sunday Night | 22°F | Partly Cloudy | 10 to 15 mph S |
+| Monday | 37°F | Snow Showers | 10 to 20 mph SSW |
+| Monday Night | 10°F | Snow Showers | 0 to 10 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6042&lon=-106.5165
 
