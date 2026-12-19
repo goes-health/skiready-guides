@@ -1,28 +1,28 @@
 # Palisades Tahoe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 27°F, around 4:00 AM on Sunday (checked Dec 18, 6:10 AM PST). NWS High Wind Warning in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 5°F, around 5:00 AM on Monday (checked Dec 19, 6:16 AM PST). NWS Winter Storm Warning in effect. At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
-Updated: 2026-12-18
+Updated: 2026-12-19
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 18, 7:10 AM MST
-- At fetch: 30°F, wind calm, sunny (feels like about 30°F)
-- Lowest NWS wind chill, next 48 h: 27°F (Above 5°F: normal winter day)
-- Active NWS alerts: High Wind Warning: High Wind Warning issued December 18 at 1:35AM PST until December 21 at 4:00AM PST by NWS Reno NV; Winter Storm Watch: Winter Storm Watch issued December 17 at 8:50AM PST until December 21 at 4:00AM PST by NWS Reno NV
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 19, 7:16 AM MST
+- At fetch: 34°F, wind calm, mostly cloudy (feels like about 34°F)
+- Lowest NWS wind chill, next 48 h: 5°F (5°F to -15°F: shorter day, faces covered)
+- Active NWS alerts: Winter Storm Warning: Winter Storm Warning issued December 19 at 2:10AM PST until December 21 at 10:00AM PST by NWS Reno NV; High Wind Warning: High Wind Warning issued December 18 at 1:35AM PST until December 21 at 4:00AM PST by NWS Reno NV
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 56°F | Mostly Sunny | 0 mph  |
-| Tonight | 30°F | Partly Cloudy | 0 mph  |
-| Saturday | 53°F | Mostly Sunny | 0 to 5 mph SW |
-| Saturday Night | 33°F | Partly Cloudy | 0 to 15 mph SW |
-| Sunday | 45°F | Rain And Snow | 15 to 20 mph SW |
-| Sunday Night | 17°F | Snow | 20 to 30 mph SW |
-| Monday | 25°F | Light Snow | 5 to 20 mph W |
-| Monday Night | 6°F | Slight Chance Light Snow then Partly Cloudy | 0 to 5 mph W |
+| Today | 51°F | Partly Sunny | 0 to 5 mph SW |
+| Tonight | 33°F | Partly Cloudy | 0 to 15 mph SW |
+| Sunday | 44°F | Partly Sunny then Rain And Snow | 15 to 20 mph SW |
+| Sunday Night | 18°F | Heavy Snow | 15 to 25 mph SW |
+| Monday | 25°F | Light Snow | 5 to 15 mph W |
+| Monday Night | 7°F | Slight Chance Light Snow then Partly Cloudy | 0 to 5 mph W |
+| Tuesday | 26°F | Mostly Sunny | 0 to 5 mph NW |
+| Tuesday Night | 6°F | Mostly Clear | 0 to 5 mph NE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354
 

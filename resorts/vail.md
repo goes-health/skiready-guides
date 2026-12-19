@@ -1,16 +1,16 @@
 # Vail today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 3°F, around 8:00 AM today (checked Dec 18, 7:10 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 16°F, around 7:00 AM tomorrow (checked Dec 19, 7:16 AM MST). NWS Flash Flood Watch in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/vail
-Updated: 2026-12-18
+Updated: 2026-12-19
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 18, 7:10 AM MST
-- At fetch: 8°F, wind calm, sunny (feels like about 8°F)
-- Lowest NWS wind chill, next 48 h: 3°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: none
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 19, 7:16 AM MST
+- At fetch: 25°F, wind 5 mph W, mostly sunny (feels like about 19°F)
+- Lowest NWS wind chill, next 48 h: 16°F (Above 5°F: normal winter day)
+- Active NWS alerts: Flash Flood Watch: Flash Flood Watch issued December 18 at 4:44PM MST until December 21 at 6:00PM MST by NWS Grand Junction CO
 
 ## Altitude first
 The base is 8,120 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -18,14 +18,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 34°F | Sunny | 0 to 5 mph SSW |
-| Tonight | 19°F | Partly Cloudy | 0 to 5 mph W |
-| Saturday | 40°F | Sunny | 5 mph W |
-| Saturday Night | 20°F | Mostly Clear | 5 mph SSW |
-| Sunday | 45°F | Sunny | 0 to 5 mph SW |
-| Sunday Night | 22°F | Partly Cloudy | 5 to 10 mph S |
-| Monday | 37°F | Snow Showers | 5 to 15 mph SSW |
-| Monday Night | 8°F | Snow Showers | 0 to 5 mph WSW |
+| Today | 40°F | Mostly Sunny | 5 to 10 mph W |
+| Tonight | 22°F | Mostly Clear | 5 mph W |
+| Sunday | 45°F | Sunny | 5 mph SW |
+| Sunday Night | 25°F | Partly Cloudy | 5 to 10 mph S |
+| Monday | 39°F | Snow Showers | 10 to 15 mph SW |
+| Monday Night | 8°F | Snow Showers | 0 to 10 mph WNW |
+| Tuesday | 15°F | Snow Showers | 0 to 5 mph NW |
+| Tuesday Night | -2°F | Chance Snow Showers | 0 to 5 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 

@@ -1,28 +1,28 @@
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 17°F (checked Dec 18, 7:10 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 15°F, around 7:00 AM on Monday (checked Dec 19, 7:16 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-12-18
+Updated: 2026-12-19
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 18, 7:10 AM MST
-- At fetch: 19°F, wind 2 mph SSE, sunny (feels like about 19°F)
-- Lowest NWS wind chill, next 48 h: 17°F (Above 5°F: normal winter day)
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 19, 7:16 AM MST
+- At fetch: 26°F, wind 6 mph S, mostly sunny (feels like about 19°F)
+- Lowest NWS wind chill, next 48 h: 15°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 38°F | Mostly Sunny | 1 to 5 mph SSE |
-| Tonight | 24°F | Mostly Cloudy | 6 mph SSE |
-| Saturday | 44°F | Sunny | 6 mph S |
-| Saturday Night | 28°F | Partly Cloudy | 6 to 9 mph S |
-| Sunday | 46°F | Partly Sunny | 8 to 13 mph S |
-| Sunday Night | 27°F | Light Snow | 13 to 21 mph S |
-| Monday | 33°F | Light Snow | 9 to 20 mph W |
-| Monday Night | 7°F | Light Snow Likely | 6 to 10 mph WNW |
+| Today | 45°F | Mostly Sunny | 7 mph S |
+| Tonight | 30°F | Mostly Cloudy | 7 to 12 mph SSW |
+| Sunday | 46°F | Mostly Cloudy | 10 to 17 mph S |
+| Sunday Night | 26°F | Mostly Cloudy then Light Snow | 17 to 22 mph S |
+| Monday | 35°F | Light Snow | 6 to 21 mph W |
+| Monday Night | 10°F | Light Snow | 7 mph WNW |
+| Tuesday | 19°F | Light Snow | 5 to 9 mph WNW |
+| Tuesday Night | 1°F | Chance Light Snow | 2 to 6 mph WNW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 

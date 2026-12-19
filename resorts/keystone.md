@@ -1,15 +1,15 @@
 # Keystone today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -11°F (checked Dec 18, 7:10 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 9°F (checked Dec 19, 7:16 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/keystone
-Updated: 2026-12-18
+Updated: 2026-12-19
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 18, 7:10 AM MST
-- At fetch: 3°F, wind 6 mph W, sunny (feels like about -8°F)
-- Lowest NWS wind chill, next 48 h: -11°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 19, 7:16 AM MST
+- At fetch: 22°F, wind 12 mph W, partly sunny (feels like about 10°F)
+- Lowest NWS wind chill, next 48 h: 9°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,280 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 35°F | Sunny | 6 to 13 mph WNW |
-| Tonight | 18°F | Partly Cloudy | 9 to 13 mph W |
-| Saturday | 40°F | Mostly Sunny | 8 to 18 mph WNW |
-| Saturday Night | 16°F | Mostly Clear | 10 mph W |
-| Sunday | 45°F | Sunny | 8 mph W |
-| Sunday Night | 20°F | Partly Cloudy | 6 to 13 mph SW |
-| Monday | 37°F | Light Snow | 12 to 18 mph SW |
-| Monday Night | 5°F | Light Snow | 7 to 10 mph WSW |
+| Today | 41°F | Mostly Sunny | 12 to 18 mph W |
+| Tonight | 19°F | Mostly Clear | 8 to 15 mph W |
+| Sunday | 46°F | Sunny | 8 to 16 mph WSW |
+| Sunday Night | 23°F | Partly Cloudy | 10 to 16 mph SW |
+| Monday | 40°F | Light Snow | 16 to 25 mph WSW |
+| Monday Night | 6°F | Light Snow | 6 to 21 mph W |
+| Tuesday | 15°F | Light Snow | 9 mph NW |
+| Tuesday Night | -6°F | Light Snow Likely | 5 to 8 mph NW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.605&lon=-105.944
 

@@ -1,15 +1,15 @@
 # Breckenridge today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -15°F (checked Dec 18, 7:10 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 7°F, around 7:00 AM tomorrow (checked Dec 19, 7:16 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
-Updated: 2026-12-18
+Updated: 2026-12-19
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 18, 7:10 AM MST
-- At fetch: 1°F, wind 9 mph WNW, sunny (feels like about -14°F)
-- Lowest NWS wind chill, next 48 h: -15°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 19, 7:16 AM MST
+- At fetch: 21°F, wind 14 mph W, partly sunny (feels like about 8°F)
+- Lowest NWS wind chill, next 48 h: 7°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,600 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 35°F | Sunny | 9 to 16 mph WNW |
-| Tonight | 16°F | Partly Cloudy | 17 mph WNW |
-| Saturday | 41°F | Mostly Sunny | 12 to 21 mph WNW |
-| Saturday Night | 16°F | Mostly Clear | 7 to 12 mph W |
-| Sunday | 44°F | Sunny | 8 mph WSW |
-| Sunday Night | 18°F | Partly Cloudy | 9 to 14 mph SW |
-| Monday | 36°F | Light Snow | 15 to 20 mph SW |
-| Monday Night | 4°F | Light Snow | 6 to 14 mph WSW |
+| Today | 40°F | Mostly Sunny | 12 to 22 mph WNW |
+| Tonight | 18°F | Clear | 12 to 20 mph W |
+| Sunday | 45°F | Sunny | 12 to 18 mph WSW |
+| Sunday Night | 21°F | Partly Cloudy | 13 to 22 mph SW |
+| Monday | 37°F | Light Snow | 24 to 29 mph WSW |
+| Monday Night | 5°F | Light Snow | 5 to 24 mph W |
+| Tuesday | 14°F | Light Snow | 6 to 10 mph NW |
+| Tuesday Night | -8°F | Light Snow Likely | 5 to 10 mph NW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07
 

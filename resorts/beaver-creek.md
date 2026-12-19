@@ -1,16 +1,16 @@
 # Beaver Creek today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -4°F (checked Dec 18, 7:10 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 13°F, around 8:00 AM tomorrow (checked Dec 19, 7:16 AM MST). NWS Flash Flood Watch in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/beaver-creek
-Updated: 2026-12-18
+Updated: 2026-12-19
 
 - Base elevation: 8,100 ft; summit: 11,440 ft. Source: [Beaver Creek: Mountain information](https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail); in season, slopeside Beaver Creek Medical Center
-- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 18, 7:10 AM MST
-- At fetch: 7°F, wind 5 mph SE, sunny (feels like about -2°F)
-- Lowest NWS wind chill, next 48 h: -4°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: none
+- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 19, 7:16 AM MST
+- At fetch: 25°F, wind 5 mph NNW, mostly sunny (feels like about 19°F)
+- Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
+- Active NWS alerts: Flash Flood Watch: Flash Flood Watch issued December 18 at 4:44PM MST until December 21 at 6:00PM MST by NWS Grand Junction CO
 
 ## Altitude first
 The base is 8,100 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -18,14 +18,14 @@ The base is 8,100 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 33°F | Sunny | 5 mph N |
-| Tonight | 18°F | Partly Cloudy | 5 mph W |
-| Saturday | 40°F | Sunny | 5 to 10 mph SW |
-| Saturday Night | 20°F | Mostly Clear | 5 to 10 mph S |
-| Sunday | 43°F | Mostly Sunny | 5 to 10 mph SSW |
-| Sunday Night | 22°F | Partly Cloudy | 10 to 15 mph S |
-| Monday | 37°F | Snow Showers | 10 to 20 mph SSW |
-| Monday Night | 10°F | Snow Showers | 0 to 10 mph W |
+| Today | 40°F | Mostly Sunny | 5 to 10 mph NW |
+| Tonight | 22°F | Mostly Clear | 5 to 10 mph SW |
+| Sunday | 44°F | Sunny | 5 to 10 mph SSW |
+| Sunday Night | 26°F | Partly Cloudy | 10 to 15 mph SSE |
+| Monday | 39°F | Snow Showers | 15 to 20 mph SSW |
+| Monday Night | 10°F | Snow Showers | 0 to 15 mph WNW |
+| Tuesday | 15°F | Snow Showers | 0 to 10 mph NW |
+| Tuesday Night | -2°F | Chance Snow Showers | 0 to 5 mph WNW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6042&lon=-106.5165
 

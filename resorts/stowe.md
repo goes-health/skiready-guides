@@ -1,28 +1,28 @@
 # Stowe today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 5°F, around 5:00 AM on Sunday (checked Dec 18, 9:10 AM EST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 8°F (checked Dec 19, 9:16 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/stowe
-Updated: 2026-12-18
+Updated: 2026-12-19
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 18, 7:10 AM MST
-- At fetch: 20°F, wind 5 mph SW, partly sunny (feels like about 13°F)
-- Lowest NWS wind chill, next 48 h: 5°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 19, 7:16 AM MST
+- At fetch: 19°F, wind 9 mph NW, mostly cloudy (feels like about 8°F)
+- Lowest NWS wind chill, next 48 h: 8°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 28°F | Mostly Cloudy then Chance Snow Showers | 5 to 12 mph SW |
-| Tonight | 18°F | Chance Snow Showers | 9 to 14 mph W |
-| Saturday | 21°F | Mostly Cloudy | 2 to 13 mph NW |
-| Saturday Night | 13°F | Mostly Cloudy | 2 to 6 mph E |
-| Sunday | 25°F | Partly Sunny then Chance Light Snow | 5 to 8 mph S |
-| Sunday Night | 21°F | Light Snow | 10 mph S |
-| Monday | 26°F | Light Snow | 8 to 13 mph W |
-| Monday Night | 17°F | Slight Chance Light Snow | 6 to 10 mph W |
+| Today | 20°F | Mostly Cloudy | 3 to 9 mph NW |
+| Tonight | 13°F | Mostly Cloudy | 3 mph W |
+| Sunday | 25°F | Partly Sunny then Chance Light Snow | 3 to 7 mph S |
+| Sunday Night | 22°F | Light Snow | 8 to 12 mph S |
+| Monday | 27°F | Light Snow | 10 to 14 mph W |
+| Monday Night | 17°F | Chance Light Snow | 3 to 12 mph NW |
+| Tuesday | 26°F | Partly Sunny | 5 mph SW |
+| Tuesday Night | 22°F | Mostly Cloudy | 7 to 12 mph SE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 
