@@ -29,7 +29,7 @@ Confidence. Outdoors. GOES prepares and educates you to explore with confidence,
 - [Ski School Drop-Off on a Cold Day: What to Pack and Tell the Instructor](https://skiready.goes.health/guides/kids-ski-school-cold-day-dropoff.md): A calm checklist for dropping kids at ski school on a cold day: the layers to put on, the dry spares to pack, what to tell the instructor about how your child shows cold, the wind chill numbers to check, and what to look for at pickup. Based on AAP, SickKids, Canadian Paediatric Society, CDC and NWS guidance.
 - [Winter Safety Gift Guide for Ski Families (2026)](https://skiready.goes.health/guides/winter-safety-gift-guide.md): A calm, no-hype gift guide for ski families: warm base layers, mittens, helmets and goggles, hand warmers, and a gift for the grown-up who hikes where signal drops. Based on REI, WinterKids and Sun & Ski guidance.
 
-## Resorts (NWS fetched Dec 20, 7:08 AM MST)
+## Resorts (NWS fetched Dec 20, 7:11 AM MST)
 | Resort | Base ft | Summit ft | Now | 48-hr low wind chill | NWS alerts |
 |---|---|---|---|---|---|
 | [Breckenridge Ski Resort](https://skiready.goes.health/resorts/breckenridge.md) | 9,600 | 12,998 | 21°F, wind 10 mph SW, sunny | -1°F | none |

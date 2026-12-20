@@ -1,13 +1,13 @@
 # Copper Mountain today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Tuesday (checked Dec 20, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/copper-mountain
 Updated: 2026-12-20
 
 - Base elevation: 9,712 ft; summit: 12,441 ft (top of in-bounds terrain; highest lift about 12,313 ft). Source: [Copper Mountain Resort: Winter mountain stats](https://www.coppercolorado.com/the-mountain/mountain-safety-stats/winter-mountain-stats/)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco, 24/7 Level III trauma); in season, CommonSpirit Emergency & Urgent Care Copper in Center Village
-- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 18°F, wind 13 mph SW, sunny (feels like about 5°F)
 - Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none

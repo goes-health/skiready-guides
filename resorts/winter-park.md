@@ -1,13 +1,13 @@
 # Winter Park today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 1°F, around 7:00 AM on Tuesday (checked Dec 20, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 1°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/winter-park
 Updated: 2026-12-20
 
 - Base elevation: 9,000 ft; summit: 12,060 ft (summit of the Mary Jane and Parsenn Bowl terrain; 3,060 ft vertical rise). Source: [Winter Park Resort: Mountain Stats](https://www.winterparkresort.com/the-mountain/mountain-information/statistics)
 - Nearest hospital: Middle Park Health Fraser Campus (31 Telemark Dr., Fraser; 24/7 emergency department, Level IV trauma); Middle Park Health Granby has a COPPER pediatric emergency designation
-- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 21°F, wind 12 mph W, sunny (feels like about 9°F)
 - Lowest NWS wind chill, next 48 h: 1°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none

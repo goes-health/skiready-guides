@@ -1,13 +1,13 @@
 # Breckenridge today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -1°F, around 7:00 AM on Tuesday (checked Dec 20, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -1°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
 Updated: 2026-12-20
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 21°F, wind 10 mph SW, sunny (feels like about 10°F)
 - Lowest NWS wind chill, next 48 h: -1°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none

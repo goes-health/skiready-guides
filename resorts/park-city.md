@@ -1,13 +1,13 @@
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 9°F, around 10:00 PM tomorrow (checked Dec 20, 7:08 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 9°F, around 10:00 PM tomorrow (checked Dec 20, 7:11 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
 Updated: 2026-12-20
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 33°F, wind 12 mph SSW, mostly cloudy (feels like about 24°F)
 - Lowest NWS wind chill, next 48 h: 9°F (Above 5°F: normal winter day)
 - Active NWS alerts: none

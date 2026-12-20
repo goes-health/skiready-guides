@@ -1,13 +1,13 @@
 # Keystone today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Tuesday (checked Dec 20, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/keystone
 Updated: 2026-12-20
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 21°F, wind 8 mph SW, sunny (feels like about 11°F)
 - Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none

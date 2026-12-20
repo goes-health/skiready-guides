@@ -33,7 +33,7 @@ Confidence. Outdoors. GOES prepares and educates you to explore with confidence,
 - [Ski School Drop-Off on a Cold Day: What to Pack and Tell the Instructor](https://skiready.goes.health/guides/kids-ski-school-cold-day-dropoff.md): A calm checklist for dropping kids at ski school on a cold day: the layers to put on, the dry spares to pack, what to tell the instructor about how your child shows cold, the wind chill numbers to check, and what to look for at pickup. Based on AAP, SickKids, Canadian Paediatric Society, CDC and NWS guidance.
 - [Winter Safety Gift Guide for Ski Families (2026)](https://skiready.goes.health/guides/winter-safety-gift-guide.md): A calm, no-hype gift guide for ski families: warm base layers, mittens, helmets and goggles, hand warmers, and a gift for the grown-up who hikes where signal drops. Based on REI, WinterKids and Sun & Ski guidance.
 
-## Resorts (NWS fetched Dec 20, 7:08 AM MST)
+## Resorts (NWS fetched Dec 20, 7:11 AM MST)
 | Resort | Base ft | Summit ft | Now | 48-hr low wind chill | NWS alerts |
 |---|---|---|---|---|---|
 | [Breckenridge Ski Resort](https://skiready.goes.health/resorts/breckenridge.md) | 9,600 | 12,998 | 21°F, wind 10 mph SW, sunny | -1°F | none |
@@ -847,14 +847,14 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Breckenridge today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -1°F, around 7:00 AM on Tuesday (checked Dec 20, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -1°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
 Updated: 2026-12-20
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 21°F, wind 10 mph SW, sunny (feels like about 10°F)
 - Lowest NWS wind chill, next 48 h: -1°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
@@ -899,14 +899,14 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Keystone today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Tuesday (checked Dec 20, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/keystone
 Updated: 2026-12-20
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 21°F, wind 8 mph SW, sunny (feels like about 11°F)
 - Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
@@ -951,14 +951,14 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Steamboat today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 11°F, around 6:00 AM on Tuesday (checked Dec 20, 7:08 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 11°F, around 6:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/steamboat
 Updated: 2026-12-20
 
 - Base elevation: 6,900 ft; summit: 10,568 ft (Mount Werner). Source: [Steamboat Chamber: Steamboat facts & figures](https://www.steamboatchamber.com/discover-steamboat/facts-figures/)
 - Nearest hospital: UCHealth Yampa Valley Medical Center (Steamboat Springs)
-- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 25°F, wind calm, sunny (feels like about 25°F)
 - Lowest NWS wind chill, next 48 h: 11°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
@@ -1000,14 +1000,14 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 9°F, around 10:00 PM tomorrow (checked Dec 20, 7:08 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 9°F, around 10:00 PM tomorrow (checked Dec 20, 7:11 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
 Updated: 2026-12-20
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 33°F, wind 12 mph SSW, mostly cloudy (feels like about 24°F)
 - Lowest NWS wind chill, next 48 h: 9°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
@@ -1049,14 +1049,14 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Palisades Tahoe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 6°F, around 8:00 AM tomorrow (checked Dec 20, 6:08 AM PST). NWS Winter Storm Warning in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 6°F, around 8:00 AM tomorrow (checked Dec 20, 6:11 AM PST). NWS Winter Storm Warning in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
 Updated: 2026-12-20
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 34°F, wind 15 mph SW, mostly sunny (feels like about 24°F)
 - Lowest NWS wind chill, next 48 h: 6°F (Above 5°F: normal winter day)
 - Active NWS alerts: Winter Storm Warning: Winter Storm Warning issued December 20 at 2:32AM PST until December 21 at 10:00AM PST by NWS Reno NV; High Wind Warning: High Wind Warning issued December 20 at 1:54AM PST until December 20 at 7:00PM PST by NWS Reno NV
@@ -1098,14 +1098,14 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Stowe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 6°F (checked Dec 20, 9:08 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 6°F (checked Dec 20, 9:11 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/stowe
 Updated: 2026-12-20
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 15°F, wind 3 mph S, partly sunny (feels like about 15°F)
 - Lowest NWS wind chill, next 48 h: 6°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
@@ -1147,14 +1147,14 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Vail today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 12°F, around 7:00 AM on Tuesday (checked Dec 20, 7:08 AM MST). NWS Winter Weather Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 12°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). NWS Winter Weather Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/vail
 Updated: 2026-12-20
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 26°F, wind 5 mph NE, sunny (feels like about 20°F)
 - Lowest NWS wind chill, next 48 h: 12°F (Above 5°F: normal winter day)
 - Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 19 at 10:29PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO; Flash Flood Watch: Flash Flood Watch issued December 18 at 4:44PM MST until December 21 at 6:00PM MST by NWS Grand Junction CO
@@ -1199,14 +1199,14 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Beaver Creek today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 13°F, around 7:00 AM on Tuesday (checked Dec 20, 7:08 AM MST). NWS Winter Weather Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 13°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). NWS Winter Weather Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/beaver-creek
 Updated: 2026-12-20
 
 - Base elevation: 8,100 ft; summit: 11,440 ft. Source: [Beaver Creek: Mountain information](https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail); in season, slopeside Beaver Creek Medical Center
-- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 25°F, wind 5 mph ESE, mostly sunny (feels like about 19°F)
 - Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
 - Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 19 at 10:29PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO; Flash Flood Watch: Flash Flood Watch issued December 18 at 4:44PM MST until December 21 at 6:00PM MST by NWS Grand Junction CO
@@ -1251,14 +1251,14 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Copper Mountain today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Tuesday (checked Dec 20, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/copper-mountain
 Updated: 2026-12-20
 
 - Base elevation: 9,712 ft; summit: 12,441 ft (top of in-bounds terrain; highest lift about 12,313 ft). Source: [Copper Mountain Resort: Winter mountain stats](https://www.coppercolorado.com/the-mountain/mountain-safety-stats/winter-mountain-stats/)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco, 24/7 Level III trauma); in season, CommonSpirit Emergency & Urgent Care Copper in Center Village
-- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 18°F, wind 13 mph SW, sunny (feels like about 5°F)
 - Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
@@ -1303,14 +1303,14 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Winter Park today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 1°F, around 7:00 AM on Tuesday (checked Dec 20, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 1°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/winter-park
 Updated: 2026-12-20
 
 - Base elevation: 9,000 ft; summit: 12,060 ft (summit of the Mary Jane and Parsenn Bowl terrain; 3,060 ft vertical rise). Source: [Winter Park Resort: Mountain Stats](https://www.winterparkresort.com/the-mountain/mountain-information/statistics)
 - Nearest hospital: Middle Park Health Fraser Campus (31 Telemark Dr., Fraser; 24/7 emergency department, Level IV trauma); Middle Park Health Granby has a COPPER pediatric emergency designation
-- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 20, 7:08 AM MST
+- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 20, 7:11 AM MST
 - At fetch: 21°F, wind 12 mph W, sunny (feels like about 9°F)
 - Lowest NWS wind chill, next 48 h: 1°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
