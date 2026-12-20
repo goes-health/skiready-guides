@@ -1,28 +1,28 @@
 # Palisades Tahoe today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 5°F, around 5:00 AM on Monday (checked Dec 19, 6:16 AM PST). NWS Winter Storm Warning in effect. At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 6°F, around 8:00 AM tomorrow (checked Dec 20, 6:08 AM PST). NWS Winter Storm Warning in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 19, 7:16 AM MST
-- At fetch: 34°F, wind calm, mostly cloudy (feels like about 34°F)
-- Lowest NWS wind chill, next 48 h: 5°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: Winter Storm Warning: Winter Storm Warning issued December 19 at 2:10AM PST until December 21 at 10:00AM PST by NWS Reno NV; High Wind Warning: High Wind Warning issued December 18 at 1:35AM PST until December 21 at 4:00AM PST by NWS Reno NV
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 20, 7:08 AM MST
+- At fetch: 34°F, wind 15 mph SW, mostly sunny (feels like about 24°F)
+- Lowest NWS wind chill, next 48 h: 6°F (Above 5°F: normal winter day)
+- Active NWS alerts: Winter Storm Warning: Winter Storm Warning issued December 20 at 2:32AM PST until December 21 at 10:00AM PST by NWS Reno NV; High Wind Warning: High Wind Warning issued December 20 at 1:54AM PST until December 20 at 7:00PM PST by NWS Reno NV
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 51°F | Partly Sunny | 0 to 5 mph SW |
-| Tonight | 33°F | Partly Cloudy | 0 to 15 mph SW |
-| Sunday | 44°F | Partly Sunny then Rain And Snow | 15 to 20 mph SW |
-| Sunday Night | 18°F | Heavy Snow | 15 to 25 mph SW |
-| Monday | 25°F | Light Snow | 5 to 15 mph W |
-| Monday Night | 7°F | Slight Chance Light Snow then Partly Cloudy | 0 to 5 mph W |
-| Tuesday | 26°F | Mostly Sunny | 0 to 5 mph NW |
-| Tuesday Night | 6°F | Mostly Clear | 0 to 5 mph NE |
+| Overnight | 32°F | Partly Cloudy | 15 mph SW |
+| Sunday | 44°F | Partly Sunny then Rain And Snow | 15 to 25 mph SW |
+| Sunday Night | 18°F | Rain And Snow | 15 to 25 mph SW |
+| Monday | 26°F | Light Snow | 5 to 15 mph SW |
+| Monday Night | 6°F | Chance Light Snow then Partly Cloudy | 0 to 5 mph W |
+| Tuesday | 28°F | Sunny | 0 to 5 mph NW |
+| Tuesday Night | 7°F | Mostly Clear | 0 mph  |
+| Wednesday | 36°F | Mostly Sunny | 0 mph  |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354
 
