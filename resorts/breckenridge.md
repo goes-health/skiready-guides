@@ -1,16 +1,16 @@
 # Breckenridge today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -1°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -25°F, around 7:00 AM on Wednesday (checked Dec 21, 7:21 AM MST). NWS Winter Weather Advisory in effect. Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 20, 7:11 AM MST
-- At fetch: 21°F, wind 10 mph SW, sunny (feels like about 10°F)
-- Lowest NWS wind chill, next 48 h: -1°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: none
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 21, 7:21 AM MST
+- At fetch: 25°F, wind 24 mph SW, sunny (feels like about 10°F)
+- Lowest NWS wind chill, next 48 h: -25°F (Below -15°F: indoor day for young kids)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 21 at 5:36AM MST until December 22 at 5:00PM MST by NWS Denver CO
 
 ## Altitude first
 The base is 9,600 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -18,14 +18,14 @@ The base is 9,600 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 47°F | Sunny | 10 to 15 mph SW |
-| Tonight | 21°F | Mostly Clear | 9 to 17 mph SW |
-| Monday | 40°F | Sunny then Light Snow Likely | 18 to 23 mph SW |
-| Monday Night | 9°F | Light Snow | 6 to 17 mph WSW |
-| Tuesday | 14°F | Light Snow | 6 to 12 mph NW |
-| Tuesday Night | -7°F | Chance Light Snow | 6 to 10 mph WNW |
-| Wednesday | 4°F | Chance Light Snow | 9 to 20 mph WNW |
-| Wednesday Night | -11°F | Chance Light Snow | 20 mph WNW |
+| Today | 37°F | Mostly Sunny then Light Snow Likely | 23 to 29 mph SW |
+| Tonight | 9°F | Light Snow | 5 to 20 mph W |
+| Tuesday | 16°F | Light Snow Likely | 6 to 12 mph N |
+| Tuesday Night | -6°F | Chance Light Snow | 6 to 12 mph NW |
+| Wednesday | 5°F | Chance Light Snow | 9 to 18 mph WNW |
+| Wednesday Night | -12°F | Chance Light Snow then Partly Cloudy | 18 mph WNW |
+| Thursday | 20°F | Sunny | 17 mph W |
+| Thursday Night | 3°F | Mostly Clear | 13 to 18 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07
 

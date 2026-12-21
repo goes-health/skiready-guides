@@ -1,7 +1,7 @@
 {
  "site": "SkiReady by GOES Health",
  "source": "National Weather Service, api.weather.gov",
- "fetched_at": "2026-12-20T14:11:27.323Z",
+ "fetched_at": "2026-12-21T14:21:03.951Z",
  "disclaimer": "GOES provides guidance and is not a substitute for professional medical care. If you think you have a medical emergency, call 911.",
  "not_affiliated": "SkiReady is independent and is not affiliated with or endorsed by any ski resort, the National Weather Service or any government agency.",
  "kids_cold_bands": [
@@ -34,85 +34,93 @@
     "office": "BOU",
     "grid_elevation_ft": 9797,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07",
-    "generated": "2026-12-20T14:08:46+00:00",
-    "now": "21°F, wind 10 mph SW, sunny",
+    "generated": "2026-12-21T14:07:41+00:00",
+    "now": "25°F, wind 24 mph SW, sunny",
     "feels_like_now_f": 10,
-    "wind_chill_min_48h_f": -1,
-    "wind_chill_min_at": "2026-12-22T14:00:00+00:00",
-    "kids_band": "5°F to -15°F: shorter day, faces covered",
-    "alerts": [],
+    "wind_chill_min_48h_f": -25,
+    "wind_chill_min_at": "2026-12-23T14:00:00+00:00",
+    "kids_band": "Below -15°F: indoor day for young kids",
+    "alerts": [
+     {
+      "event": "Winter Weather Advisory",
+      "headline": "Winter Weather Advisory issued December 21 at 5:36AM MST until December 22 at 5:00PM MST by NWS Denver CO",
+      "severity": "Moderate",
+      "ends": "2026-12-22T17:00:00-07:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1e028d979b8669e2b476c1b3c0a5c2ead27d66bc.001.1"
+     }
+    ],
     "periods": [
      {
       "name": "Today",
-      "temp": 47,
+      "temp": 37,
       "unit": "F",
-      "wind": "10 to 15 mph",
+      "wind": "23 to 29 mph",
       "dir": "SW",
-      "short": "Sunny",
-      "precip": 0
+      "short": "Mostly Sunny then Light Snow Likely",
+      "precip": 63
      },
      {
       "name": "Tonight",
-      "temp": 21,
-      "unit": "F",
-      "wind": "9 to 17 mph",
-      "dir": "SW",
-      "short": "Mostly Clear",
-      "precip": 0
-     },
-     {
-      "name": "Monday",
-      "temp": 40,
-      "unit": "F",
-      "wind": "18 to 23 mph",
-      "dir": "SW",
-      "short": "Sunny then Light Snow Likely",
-      "precip": 74
-     },
-     {
-      "name": "Monday Night",
       "temp": 9,
       "unit": "F",
-      "wind": "6 to 17 mph",
-      "dir": "WSW",
+      "wind": "5 to 20 mph",
+      "dir": "W",
       "short": "Light Snow",
-      "precip": 82
+      "precip": 88
      },
      {
       "name": "Tuesday",
-      "temp": 14,
+      "temp": 16,
       "unit": "F",
       "wind": "6 to 12 mph",
-      "dir": "NW",
-      "short": "Light Snow",
-      "precip": 76
+      "dir": "N",
+      "short": "Light Snow Likely",
+      "precip": 64
      },
      {
       "name": "Tuesday Night",
-      "temp": -7,
+      "temp": -6,
       "unit": "F",
-      "wind": "6 to 10 mph",
-      "dir": "WNW",
+      "wind": "6 to 12 mph",
+      "dir": "NW",
       "short": "Chance Light Snow",
-      "precip": 43
+      "precip": 50
      },
      {
       "name": "Wednesday",
-      "temp": 4,
+      "temp": 5,
       "unit": "F",
-      "wind": "9 to 20 mph",
+      "wind": "9 to 18 mph",
       "dir": "WNW",
       "short": "Chance Light Snow",
-      "precip": 30
+      "precip": 31
      },
      {
       "name": "Wednesday Night",
-      "temp": -11,
+      "temp": -12,
       "unit": "F",
-      "wind": "20 mph",
+      "wind": "18 mph",
       "dir": "WNW",
-      "short": "Chance Light Snow",
-      "precip": 30
+      "short": "Chance Light Snow then Partly Cloudy",
+      "precip": 27
+     },
+     {
+      "name": "Thursday",
+      "temp": 20,
+      "unit": "F",
+      "wind": "17 mph",
+      "dir": "W",
+      "short": "Sunny",
+      "precip": 6
+     },
+     {
+      "name": "Thursday Night",
+      "temp": 3,
+      "unit": "F",
+      "wind": "13 to 18 mph",
+      "dir": "W",
+      "short": "Mostly Clear",
+      "precip": 5
      }
     ]
    }
@@ -134,85 +142,93 @@
     "office": "BOU",
     "grid_elevation_ft": 9396,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.605&lon=-105.944",
-    "generated": "2026-12-20T14:08:47+00:00",
-    "now": "21°F, wind 8 mph SW, sunny",
-    "feels_like_now_f": 11,
-    "wind_chill_min_48h_f": -3,
-    "wind_chill_min_at": "2026-12-22T14:00:00+00:00",
-    "kids_band": "5°F to -15°F: shorter day, faces covered",
-    "alerts": [],
+    "generated": "2026-12-21T13:41:03+00:00",
+    "now": "25°F, wind 16 mph SW, sunny",
+    "feels_like_now_f": 12,
+    "wind_chill_min_48h_f": -21,
+    "wind_chill_min_at": "2026-12-23T14:00:00+00:00",
+    "kids_band": "Below -15°F: indoor day for young kids",
+    "alerts": [
+     {
+      "event": "Winter Weather Advisory",
+      "headline": "Winter Weather Advisory issued December 21 at 5:36AM MST until December 22 at 5:00PM MST by NWS Denver CO",
+      "severity": "Moderate",
+      "ends": "2026-12-22T17:00:00-07:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1e028d979b8669e2b476c1b3c0a5c2ead27d66bc.001.1"
+     }
+    ],
     "periods": [
      {
       "name": "Today",
-      "temp": 47,
+      "temp": 38,
       "unit": "F",
-      "wind": "8 to 13 mph",
+      "wind": "14 to 26 mph",
       "dir": "SW",
-      "short": "Sunny",
-      "precip": 0
+      "short": "Mostly Sunny then Light Snow Likely",
+      "precip": 59
      },
      {
       "name": "Tonight",
-      "temp": 23,
+      "temp": 10,
       "unit": "F",
-      "wind": "8 to 13 mph",
-      "dir": "SW",
-      "short": "Partly Cloudy",
-      "precip": 0
-     },
-     {
-      "name": "Monday",
-      "temp": 41,
-      "unit": "F",
-      "wind": "14 to 22 mph",
-      "dir": "SW",
-      "short": "Mostly Sunny then Light Snow",
-      "precip": 76
-     },
-     {
-      "name": "Monday Night",
-      "temp": 9,
-      "unit": "F",
-      "wind": "7 to 16 mph",
+      "wind": "5 to 17 mph",
       "dir": "W",
       "short": "Light Snow",
-      "precip": 82
+      "precip": 89
      },
      {
       "name": "Tuesday",
-      "temp": 15,
+      "temp": 17,
       "unit": "F",
-      "wind": "9 mph",
-      "dir": "NW",
-      "short": "Light Snow",
-      "precip": 77
+      "wind": "6 to 9 mph",
+      "dir": "NNW",
+      "short": "Light Snow Likely",
+      "precip": 69
      },
      {
       "name": "Tuesday Night",
-      "temp": -6,
+      "temp": -5,
       "unit": "F",
       "wind": "8 mph",
-      "dir": "WNW",
-      "short": "Chance Light Snow",
-      "precip": 49
+      "dir": "NW",
+      "short": "Light Snow Likely",
+      "precip": 57
      },
      {
       "name": "Wednesday",
       "temp": 6,
       "unit": "F",
-      "wind": "8 to 16 mph",
+      "wind": "8 to 15 mph",
       "dir": "WNW",
       "short": "Chance Light Snow",
       "precip": 31
      },
      {
       "name": "Wednesday Night",
-      "temp": -9,
+      "temp": -10,
       "unit": "F",
       "wind": "16 mph",
       "dir": "WNW",
-      "short": "Chance Light Snow",
-      "precip": 31
+      "short": "Chance Light Snow then Mostly Cloudy",
+      "precip": 28
+     },
+     {
+      "name": "Thursday",
+      "temp": 21,
+      "unit": "F",
+      "wind": "13 to 16 mph",
+      "dir": "W",
+      "short": "Mostly Sunny",
+      "precip": 6
+     },
+     {
+      "name": "Thursday Night",
+      "temp": 3,
+      "unit": "F",
+      "wind": "10 to 15 mph",
+      "dir": "W",
+      "short": "Mostly Clear",
+      "precip": 3
      }
     ]
    }
@@ -234,85 +250,85 @@
     "office": "GJT",
     "grid_elevation_ft": 7323,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=40.4575&lon=-106.804",
-    "generated": "2026-12-20T14:08:47+00:00",
-    "now": "25°F, wind calm, sunny",
-    "feels_like_now_f": 25,
-    "wind_chill_min_48h_f": 11,
-    "wind_chill_min_at": "2026-12-22T13:00:00+00:00",
-    "kids_band": "Above 5°F: normal winter day",
+    "generated": "2026-12-21T14:21:05+00:00",
+    "now": "26°F, wind 10 mph S, mostly cloudy",
+    "feels_like_now_f": 16,
+    "wind_chill_min_48h_f": 4,
+    "wind_chill_min_at": "2026-12-23T12:00:00+00:00",
+    "kids_band": "5°F to -15°F: shorter day, faces covered",
     "alerts": [],
     "periods": [
      {
       "name": "Today",
-      "temp": 45,
-      "unit": "F",
-      "wind": "0 to 5 mph",
-      "dir": "SW",
-      "short": "Sunny",
-      "precip": 1
-     },
-     {
-      "name": "Tonight",
-      "temp": 26,
-      "unit": "F",
-      "wind": "5 to 10 mph",
-      "dir": "SE",
-      "short": "Mostly Cloudy",
-      "precip": 1
-     },
-     {
-      "name": "Monday",
-      "temp": 44,
+      "temp": 40,
       "unit": "F",
       "wind": "10 to 15 mph",
       "dir": "SSW",
-      "short": "Mostly Cloudy then Snow Showers",
-      "precip": 99
+      "short": "Mostly Cloudy then Chance Snow Showers",
+      "precip": 48
      },
      {
-      "name": "Monday Night",
-      "temp": 11,
-      "unit": "F",
-      "wind": "0 to 15 mph",
-      "dir": "W",
-      "short": "Snow Showers",
-      "precip": 99
-     },
-     {
-      "name": "Tuesday",
-      "temp": 19,
+      "name": "Tonight",
+      "temp": 12,
       "unit": "F",
       "wind": "0 to 10 mph",
       "dir": "W",
-      "short": "Chance Snow Showers",
-      "precip": 39
+      "short": "Snow Showers",
+      "precip": 90
+     },
+     {
+      "name": "Tuesday",
+      "temp": 18,
+      "unit": "F",
+      "wind": "0 to 10 mph",
+      "dir": "WNW",
+      "short": "Slight Chance Snow Showers",
+      "precip": 23
      },
      {
       "name": "Tuesday Night",
-      "temp": 2,
+      "temp": 4,
       "unit": "F",
       "wind": "0 to 5 mph",
-      "dir": "W",
+      "dir": "WNW",
       "short": "Chance Snow Showers",
-      "precip": 48
+      "precip": 37
      },
      {
       "name": "Wednesday",
-      "temp": 12,
+      "temp": 10,
       "unit": "F",
       "wind": "0 to 15 mph",
       "dir": "W",
       "short": "Chance Snow Showers",
-      "precip": 48
+      "precip": 40
      },
      {
       "name": "Wednesday Night",
-      "temp": -1,
+      "temp": -4,
       "unit": "F",
-      "wind": "0 to 15 mph",
+      "wind": "0 to 10 mph",
+      "dir": "W",
+      "short": "Slight Chance Snow Showers then Mostly Cloudy",
+      "precip": 18
+     },
+     {
+      "name": "Thursday",
+      "temp": 20,
+      "unit": "F",
+      "wind": "0 to 5 mph",
       "dir": "WSW",
-      "short": "Chance Snow Showers then Mostly Cloudy",
-      "precip": 26
+      "short": "Mostly Sunny",
+      "precip": 5
+     },
+     {
+      "name": "Thursday Night",
+      "temp": 7,
+      "unit": "F",
+      "wind": "0 to 5 mph",
+      "dir": "S",
+      "short": "Partly Cloudy then Slight Chance Snow Showers",
+      "precip": 18
      }
     ]
    }
@@ -334,58 +350,48 @@
     "office": "SLC",
     "grid_elevation_ft": 6919,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508",
-    "generated": "2026-12-20T14:08:48+00:00",
-    "now": "33°F, wind 12 mph SSW, mostly cloudy",
-    "feels_like_now_f": 24,
-    "wind_chill_min_48h_f": 9,
-    "wind_chill_min_at": "2026-12-22T05:00:00+00:00",
-    "kids_band": "Above 5°F: normal winter day",
-    "alerts": [],
+    "generated": "2026-12-21T14:21:06+00:00",
+    "now": "28°F, wind 32 mph SSW, light snow likely",
+    "feels_like_now_f": 12,
+    "wind_chill_min_48h_f": -3,
+    "wind_chill_min_at": "2026-12-23T14:00:00+00:00",
+    "kids_band": "5°F to -15°F: shorter day, faces covered",
+    "alerts": [
+     {
+      "event": "Winter Weather Advisory",
+      "headline": "Winter Weather Advisory issued December 21 at 1:31AM MST until December 21 at 5:00PM MST by NWS Salt Lake City UT",
+      "severity": "Moderate",
+      "ends": "2026-12-21T17:00:00-07:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.37216118b7a792f01347769ff9f8147a84203a0b.004.1"
+     }
+    ],
     "periods": [
      {
       "name": "Today",
-      "temp": 46,
+      "temp": 34,
       "unit": "F",
-      "wind": "10 to 20 mph",
-      "dir": "SSW",
-      "short": "Mostly Cloudy",
-      "precip": 1
+      "wind": "5 to 32 mph",
+      "dir": "W",
+      "short": "Light Snow",
+      "precip": 98
      },
      {
       "name": "Tonight",
-      "temp": 26,
-      "unit": "F",
-      "wind": "22 mph",
-      "dir": "SSW",
-      "short": "Mostly Cloudy then Light Snow",
-      "precip": 94
-     },
-     {
-      "name": "Monday",
-      "temp": 35,
-      "unit": "F",
-      "wind": "5 to 21 mph",
-      "dir": "W",
-      "short": "Light Snow",
-      "precip": 100
-     },
-     {
-      "name": "Monday Night",
-      "temp": 8,
+      "temp": 10,
       "unit": "F",
       "wind": "5 mph",
       "dir": "WNW",
       "short": "Chance Light Snow",
-      "precip": 47
+      "precip": 52
      },
      {
       "name": "Tuesday",
-      "temp": 19,
+      "temp": 20,
       "unit": "F",
       "wind": "2 to 10 mph",
-      "dir": "W",
+      "dir": "WNW",
       "short": "Light Snow",
-      "precip": 78
+      "precip": 89
      },
      {
       "name": "Tuesday Night",
@@ -393,8 +399,8 @@
       "unit": "F",
       "wind": "3 to 7 mph",
       "dir": "WNW",
-      "short": "Light Snow",
-      "precip": 78
+      "short": "Chance Light Snow",
+      "precip": 53
      },
      {
       "name": "Wednesday",
@@ -402,17 +408,35 @@
       "unit": "F",
       "wind": "2 to 6 mph",
       "dir": "W",
-      "short": "Chance Light Snow",
-      "precip": 30
+      "short": "Slight Chance Light Snow then Mostly Sunny",
+      "precip": 18
      },
      {
       "name": "Wednesday Night",
       "temp": 2,
       "unit": "F",
-      "wind": "6 mph",
+      "wind": "5 mph",
       "dir": "SW",
-      "short": "Partly Cloudy",
-      "precip": 10
+      "short": "Mostly Clear",
+      "precip": 4
+     },
+     {
+      "name": "Thursday",
+      "temp": 30,
+      "unit": "F",
+      "wind": "5 mph",
+      "dir": "S",
+      "short": "Mostly Sunny",
+      "precip": 4
+     },
+     {
+      "name": "Thursday Night",
+      "temp": 17,
+      "unit": "F",
+      "wind": "5 to 9 mph",
+      "dir": "SSW",
+      "short": "Chance Light Snow",
+      "precip": 41
      }
     ]
    }
@@ -434,100 +458,93 @@
     "office": "REV",
     "grid_elevation_ft": 6283,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354",
-    "generated": "2026-12-20T13:18:18+00:00",
-    "now": "34°F, wind 15 mph SW, mostly sunny",
-    "feels_like_now_f": 24,
+    "generated": "2026-12-21T14:21:06+00:00",
+    "now": "20°F, wind 10 mph SW, light snow",
+    "feels_like_now_f": 9,
     "wind_chill_min_48h_f": 6,
-    "wind_chill_min_at": "2026-12-21T16:00:00+00:00",
+    "wind_chill_min_at": "2026-12-23T08:00:00+00:00",
     "kids_band": "Above 5°F: normal winter day",
     "alerts": [
      {
       "event": "Winter Storm Warning",
-      "headline": "Winter Storm Warning issued December 20 at 2:32AM PST until December 21 at 10:00AM PST by NWS Reno NV",
+      "headline": "Winter Storm Warning issued December 21 at 3:55AM PST until December 21 at 10:00AM PST by NWS Reno NV",
       "severity": "Severe",
       "ends": "2026-12-21T10:00:00-08:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7b0921c990251b8e51dbb2a79947966b21fb4f69.001.1"
-     },
-     {
-      "event": "High Wind Warning",
-      "headline": "High Wind Warning issued December 20 at 1:54AM PST until December 20 at 7:00PM PST by NWS Reno NV",
-      "severity": "Severe",
-      "ends": "2026-12-20T19:00:00-08:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7755a174dbe89e50da8b0af9aabf82761b522b10.002.1"
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9bb94d0efb8589dce83ee71ec4b6d7bc0dd71e8e.001.1"
      }
     ],
     "periods": [
      {
-      "name": "Overnight",
-      "temp": 32,
+      "name": "Today",
+      "temp": 25,
       "unit": "F",
-      "wind": "15 mph",
-      "dir": "SW",
-      "short": "Partly Cloudy",
-      "precip": 1
-     },
-     {
-      "name": "Sunday",
-      "temp": 44,
-      "unit": "F",
-      "wind": "15 to 25 mph",
-      "dir": "SW",
-      "short": "Partly Sunny then Rain And Snow",
-      "precip": 100
-     },
-     {
-      "name": "Sunday Night",
-      "temp": 18,
-      "unit": "F",
-      "wind": "15 to 25 mph",
-      "dir": "SW",
-      "short": "Rain And Snow",
-      "precip": 100
-     },
-     {
-      "name": "Monday",
-      "temp": 26,
-      "unit": "F",
-      "wind": "5 to 15 mph",
-      "dir": "SW",
+      "wind": "5 to 10 mph",
+      "dir": "W",
       "short": "Light Snow",
-      "precip": 95
+      "precip": 92
      },
      {
-      "name": "Monday Night",
-      "temp": 6,
+      "name": "Tonight",
+      "temp": 7,
       "unit": "F",
       "wind": "0 to 5 mph",
-      "dir": "W",
+      "dir": "NW",
       "short": "Chance Light Snow then Partly Cloudy",
-      "precip": 36
+      "precip": 38
      },
      {
       "name": "Tuesday",
-      "temp": 28,
+      "temp": 27,
       "unit": "F",
       "wind": "0 to 5 mph",
       "dir": "NW",
       "short": "Sunny",
-      "precip": 2
+      "precip": 1
      },
      {
       "name": "Tuesday Night",
-      "temp": 7,
+      "temp": 9,
       "unit": "F",
-      "wind": "0 mph",
-      "dir": "",
+      "wind": "0 to 5 mph",
+      "dir": "NE",
       "short": "Mostly Clear",
       "precip": 0
      },
      {
       "name": "Wednesday",
-      "temp": 36,
+      "temp": 37,
       "unit": "F",
       "wind": "0 mph",
       "dir": "",
       "short": "Mostly Sunny",
       "precip": 0
+     },
+     {
+      "name": "Wednesday Night",
+      "temp": 16,
+      "unit": "F",
+      "wind": "0 to 5 mph",
+      "dir": "SW",
+      "short": "Mostly Cloudy",
+      "precip": 3
+     },
+     {
+      "name": "Thursday",
+      "temp": 36,
+      "unit": "F",
+      "wind": "5 to 10 mph",
+      "dir": "SW",
+      "short": "Light Snow Likely",
+      "precip": 57
+     },
+     {
+      "name": "Thursday Night",
+      "temp": 22,
+      "unit": "F",
+      "wind": "10 to 20 mph",
+      "dir": "SW",
+      "short": "Snow",
+      "precip": 87
      }
     ]
    }
@@ -549,85 +566,85 @@
     "office": "BTV",
     "grid_elevation_ft": 2093,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781",
-    "generated": "2026-12-20T13:13:38+00:00",
-    "now": "15°F, wind 3 mph S, partly sunny",
-    "feels_like_now_f": 15,
-    "wind_chill_min_48h_f": 6,
-    "wind_chill_min_at": "2026-12-20T11:00:00+00:00",
-    "kids_band": "Above 5°F: normal winter day",
+    "generated": "2026-12-21T14:21:06+00:00",
+    "now": "27°F, wind 9 mph SW, light snow",
+    "feels_like_now_f": 18,
+    "wind_chill_min_48h_f": 5,
+    "wind_chill_min_at": "2026-12-23T02:00:00+00:00",
+    "kids_band": "5°F to -15°F: shorter day, faces covered",
     "alerts": [],
     "periods": [
      {
       "name": "Today",
-      "temp": 25,
+      "temp": 27,
       "unit": "F",
-      "wind": "6 mph",
-      "dir": "S",
-      "short": "Mostly Cloudy then Chance Light Snow",
-      "precip": 25
+      "wind": "9 to 16 mph",
+      "dir": "W",
+      "short": "Light Snow",
+      "precip": 90
      },
      {
       "name": "Tonight",
-      "temp": 21,
-      "unit": "F",
-      "wind": "8 mph",
-      "dir": "SW",
-      "short": "Light Snow Likely",
-      "precip": 64
-     },
-     {
-      "name": "Monday",
-      "temp": 27,
-      "unit": "F",
-      "wind": "5 to 13 mph",
-      "dir": "W",
-      "short": "Light Snow",
-      "precip": 81
-     },
-     {
-      "name": "Monday Night",
       "temp": 17,
       "unit": "F",
-      "wind": "7 to 13 mph",
-      "dir": "W",
-      "short": "Slight Chance Light Snow then Mostly Cloudy",
-      "precip": 16
+      "wind": "8 to 14 mph",
+      "dir": "NW",
+      "short": "Chance Light Snow then Mostly Cloudy",
+      "precip": 25
      },
      {
       "name": "Tuesday",
-      "temp": 24,
+      "temp": 21,
       "unit": "F",
-      "wind": "5 mph",
+      "wind": "0 to 6 mph",
       "dir": "SW",
       "short": "Partly Sunny",
-      "precip": 1
+      "precip": 0
      },
      {
       "name": "Tuesday Night",
-      "temp": 19,
+      "temp": 15,
       "unit": "F",
-      "wind": "6 to 13 mph",
+      "wind": "3 to 12 mph",
       "dir": "SE",
       "short": "Mostly Cloudy",
-      "precip": 3
+      "precip": 1
      },
      {
       "name": "Wednesday",
-      "temp": 43,
+      "temp": 39,
       "unit": "F",
-      "wind": "10 to 14 mph",
+      "wind": "9 to 13 mph",
       "dir": "SE",
-      "short": "Mostly Cloudy then Chance Rain And Snow",
-      "precip": 29
+      "short": "Mostly Cloudy",
+      "precip": 5
      },
      {
       "name": "Wednesday Night",
-      "temp": 40,
+      "temp": 34,
       "unit": "F",
-      "wind": "16 to 30 mph",
+      "wind": "14 to 29 mph",
       "dir": "SE",
-      "short": "Light Rain",
-      "precip": 96
+      "short": "Rain",
+      "precip": 92
+     },
+     {
+      "name": "Thursday",
+      "temp": 50,
+      "unit": "F",
+      "wind": "20 to 29 mph",
+      "dir": "SE",
+      "short": "Rain",
+      "precip": 99
+     },
+     {
+      "name": "Thursday Night",
+      "temp": 26,
+      "unit": "F",
+      "wind": "10 to 20 mph",
+      "dir": "SW",
+      "short": "Light Rain then Rain And Snow",
+      "precip": 91
      }
     ]
    }
@@ -649,19 +666,19 @@
     "office": "GJT",
     "grid_elevation_ft": 8950,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742",
-    "generated": "2026-12-20T14:08:49+00:00",
-    "now": "26°F, wind 5 mph NE, sunny",
-    "feels_like_now_f": 20,
-    "wind_chill_min_48h_f": 12,
-    "wind_chill_min_at": "2026-12-22T14:00:00+00:00",
-    "kids_band": "Above 5°F: normal winter day",
+    "generated": "2026-12-21T14:21:07+00:00",
+    "now": "22°F, wind 15 mph ESE, partly sunny",
+    "feels_like_now_f": 9,
+    "wind_chill_min_48h_f": -9,
+    "wind_chill_min_at": "2026-12-23T14:00:00+00:00",
+    "kids_band": "5°F to -15°F: shorter day, faces covered",
     "alerts": [
      {
       "event": "Winter Weather Advisory",
-      "headline": "Winter Weather Advisory issued December 19 at 10:29PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO",
+      "headline": "Winter Weather Advisory issued December 20 at 10:12PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO",
       "severity": "Moderate",
       "ends": "2026-12-22T17:00:00-07:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.49ca942b27c2a2ac64a293d79dbe8e8745531555.001.1"
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.461dc034b99cee126e18ae76f886f16b1b3fa5d3.002.1"
      },
      {
       "event": "Flash Flood Watch",
@@ -674,75 +691,75 @@
     "periods": [
      {
       "name": "Today",
-      "temp": 45,
+      "temp": 38,
       "unit": "F",
-      "wind": "5 mph",
-      "dir": "SW",
-      "short": "Sunny",
-      "precip": 0
+      "wind": "15 mph",
+      "dir": "WSW",
+      "short": "Mostly Cloudy then Chance Snow Showers",
+      "precip": 26
      },
      {
       "name": "Tonight",
-      "temp": 22,
+      "temp": 9,
       "unit": "F",
-      "wind": "5 to 10 mph",
-      "dir": "S",
-      "short": "Partly Cloudy",
-      "precip": 0
-     },
-     {
-      "name": "Monday",
-      "temp": 39,
-      "unit": "F",
-      "wind": "10 to 15 mph",
-      "dir": "SW",
-      "short": "Mostly Sunny then Snow Showers",
-      "precip": 97
-     },
-     {
-      "name": "Monday Night",
-      "temp": 10,
-      "unit": "F",
-      "wind": "0 to 15 mph",
+      "wind": "5 to 15 mph",
       "dir": "WNW",
       "short": "Snow Showers",
-      "precip": 97
+      "precip": 95
      },
      {
       "name": "Tuesday",
-      "temp": 15,
+      "temp": 17,
       "unit": "F",
-      "wind": "0 to 5 mph",
+      "wind": "5 to 10 mph",
       "dir": "NW",
       "short": "Snow Showers Likely",
-      "precip": 74
+      "precip": 67
      },
      {
       "name": "Tuesday Night",
-      "temp": -1,
+      "temp": -2,
       "unit": "F",
       "wind": "0 to 5 mph",
       "dir": "WNW",
       "short": "Snow Showers Likely",
-      "precip": 65
+      "precip": 55
      },
      {
       "name": "Wednesday",
-      "temp": 7,
+      "temp": 8,
       "unit": "F",
       "wind": "0 to 10 mph",
       "dir": "WNW",
       "short": "Chance Snow Showers",
-      "precip": 38
+      "precip": 46
      },
      {
       "name": "Wednesday Night",
-      "temp": -7,
+      "temp": -8,
       "unit": "F",
       "wind": "5 mph",
       "dir": "W",
-      "short": "Chance Snow Showers",
-      "precip": 28
+      "short": "Slight Chance Snow Showers then Mostly Cloudy",
+      "precip": 23
+     },
+     {
+      "name": "Thursday",
+      "temp": 20,
+      "unit": "F",
+      "wind": "5 mph",
+      "dir": "WSW",
+      "short": "Mostly Sunny",
+      "precip": 5
+     },
+     {
+      "name": "Thursday Night",
+      "temp": 5,
+      "unit": "F",
+      "wind": "0 to 5 mph",
+      "dir": "SW",
+      "short": "Partly Cloudy",
+      "precip": 7
      }
     ]
    }
@@ -764,19 +781,19 @@
     "office": "GJT",
     "grid_elevation_ft": 8314,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.6042&lon=-106.5165",
-    "generated": "2026-12-20T14:08:49+00:00",
-    "now": "25°F, wind 5 mph ESE, mostly sunny",
-    "feels_like_now_f": 19,
-    "wind_chill_min_48h_f": 13,
-    "wind_chill_min_at": "2026-12-22T14:00:00+00:00",
-    "kids_band": "Above 5°F: normal winter day",
+    "generated": "2026-12-21T14:21:07+00:00",
+    "now": "26°F, wind 15 mph ESE, partly sunny",
+    "feels_like_now_f": 14,
+    "wind_chill_min_48h_f": -4,
+    "wind_chill_min_at": "2026-12-23T00:00:00+00:00",
+    "kids_band": "5°F to -15°F: shorter day, faces covered",
     "alerts": [
      {
       "event": "Winter Weather Advisory",
-      "headline": "Winter Weather Advisory issued December 19 at 10:29PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO",
+      "headline": "Winter Weather Advisory issued December 20 at 10:12PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO",
       "severity": "Moderate",
       "ends": "2026-12-22T17:00:00-07:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.49ca942b27c2a2ac64a293d79dbe8e8745531555.001.1"
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.461dc034b99cee126e18ae76f886f16b1b3fa5d3.002.1"
      },
      {
       "event": "Flash Flood Watch",
@@ -789,75 +806,75 @@
     "periods": [
      {
       "name": "Today",
-      "temp": 44,
+      "temp": 40,
       "unit": "F",
-      "wind": "5 to 10 mph",
+      "wind": "15 to 20 mph",
       "dir": "WSW",
-      "short": "Mostly Sunny",
-      "precip": 0
+      "short": "Mostly Cloudy then Chance Snow Showers",
+      "precip": 31
      },
      {
       "name": "Tonight",
-      "temp": 23,
+      "temp": 10,
       "unit": "F",
-      "wind": "5 to 10 mph",
-      "dir": "SE",
-      "short": "Partly Cloudy",
-      "precip": 0
-     },
-     {
-      "name": "Monday",
-      "temp": 40,
-      "unit": "F",
-      "wind": "10 to 20 mph",
-      "dir": "SW",
-      "short": "Partly Sunny then Snow Showers",
-      "precip": 97
-     },
-     {
-      "name": "Monday Night",
-      "temp": 12,
-      "unit": "F",
-      "wind": "0 to 15 mph",
-      "dir": "WNW",
+      "wind": "5 to 15 mph",
+      "dir": "W",
       "short": "Snow Showers",
-      "precip": 97
+      "precip": 95
      },
      {
       "name": "Tuesday",
-      "temp": 15,
+      "temp": 17,
       "unit": "F",
-      "wind": "0 to 10 mph",
+      "wind": "5 to 10 mph",
       "dir": "NW",
       "short": "Snow Showers Likely",
-      "precip": 72
+      "precip": 74
      },
      {
       "name": "Tuesday Night",
-      "temp": 0,
+      "temp": -1,
       "unit": "F",
-      "wind": "0 to 5 mph",
-      "dir": "WNW",
-      "short": "Snow Showers Likely",
-      "precip": 57
+      "wind": "0 to 10 mph",
+      "dir": "NW",
+      "short": "Chance Snow Showers",
+      "precip": 50
      },
      {
       "name": "Wednesday",
       "temp": 8,
       "unit": "F",
       "wind": "0 to 15 mph",
-      "dir": "W",
+      "dir": "WNW",
       "short": "Chance Snow Showers",
-      "precip": 35
+      "precip": 39
      },
      {
       "name": "Wednesday Night",
-      "temp": -5,
+      "temp": -7,
       "unit": "F",
       "wind": "5 to 10 mph",
       "dir": "WSW",
       "short": "Slight Chance Snow Showers then Mostly Cloudy",
-      "precip": 20
+      "precip": 18
+     },
+     {
+      "name": "Thursday",
+      "temp": 21,
+      "unit": "F",
+      "wind": "5 to 10 mph",
+      "dir": "SW",
+      "short": "Mostly Sunny",
+      "precip": 4
+     },
+     {
+      "name": "Thursday Night",
+      "temp": 6,
+      "unit": "F",
+      "wind": "5 mph",
+      "dir": "S",
+      "short": "Partly Cloudy",
+      "precip": 9
      }
     ]
    }
@@ -879,85 +896,93 @@
     "office": "BOU",
     "grid_elevation_ft": 9800,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.5022&lon=-106.1511",
-    "generated": "2026-12-20T14:08:49+00:00",
-    "now": "18°F, wind 13 mph SW, sunny",
-    "feels_like_now_f": 5,
-    "wind_chill_min_48h_f": -3,
-    "wind_chill_min_at": "2026-12-22T14:00:00+00:00",
-    "kids_band": "5°F to -15°F: shorter day, faces covered",
-    "alerts": [],
+    "generated": "2026-12-21T14:21:08+00:00",
+    "now": "23°F, wind 25 mph SW, sunny",
+    "feels_like_now_f": 7,
+    "wind_chill_min_48h_f": -22,
+    "wind_chill_min_at": "2026-12-23T14:00:00+00:00",
+    "kids_band": "Below -15°F: indoor day for young kids",
+    "alerts": [
+     {
+      "event": "Winter Weather Advisory",
+      "headline": "Winter Weather Advisory issued December 21 at 5:36AM MST until December 22 at 5:00PM MST by NWS Denver CO",
+      "severity": "Moderate",
+      "ends": "2026-12-22T17:00:00-07:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1e028d979b8669e2b476c1b3c0a5c2ead27d66bc.001.1"
+     }
+    ],
     "periods": [
      {
       "name": "Today",
-      "temp": 42,
+      "temp": 34,
       "unit": "F",
-      "wind": "12 to 16 mph",
+      "wind": "25 to 29 mph",
       "dir": "SW",
-      "short": "Sunny",
-      "precip": 0
+      "short": "Mostly Sunny then Light Snow Likely",
+      "precip": 67
      },
      {
       "name": "Tonight",
-      "temp": 22,
-      "unit": "F",
-      "wind": "12 to 20 mph",
-      "dir": "SW",
-      "short": "Partly Cloudy",
-      "precip": 0
-     },
-     {
-      "name": "Monday",
-      "temp": 35,
-      "unit": "F",
-      "wind": "21 to 25 mph",
-      "dir": "SW",
-      "short": "Mostly Sunny then Light Snow",
-      "precip": 77
-     },
-     {
-      "name": "Monday Night",
       "temp": 8,
       "unit": "F",
-      "wind": "7 to 20 mph",
+      "wind": "5 to 21 mph",
       "dir": "W",
       "short": "Light Snow",
-      "precip": 84
+      "precip": 89
      },
      {
       "name": "Tuesday",
-      "temp": 10,
+      "temp": 12,
       "unit": "F",
-      "wind": "7 to 12 mph",
-      "dir": "NW",
-      "short": "Light Snow",
-      "precip": 76
+      "wind": "6 to 12 mph",
+      "dir": "N",
+      "short": "Light Snow Likely",
+      "precip": 66
      },
      {
       "name": "Tuesday Night",
-      "temp": -7,
+      "temp": -5,
       "unit": "F",
-      "wind": "5 to 8 mph",
-      "dir": "WNW",
+      "wind": "5 to 10 mph",
+      "dir": "NW",
       "short": "Chance Light Snow",
-      "precip": 44
+      "precip": 52
      },
      {
       "name": "Wednesday",
-      "temp": 0,
+      "temp": 2,
       "unit": "F",
-      "wind": "8 to 20 mph",
+      "wind": "8 to 17 mph",
       "dir": "WNW",
       "short": "Chance Light Snow",
-      "precip": 30
+      "precip": 39
      },
      {
       "name": "Wednesday Night",
-      "temp": -12,
+      "temp": -13,
       "unit": "F",
-      "wind": "22 mph",
+      "wind": "16 mph",
+      "dir": "WNW",
+      "short": "Chance Light Snow then Mostly Cloudy",
+      "precip": 26
+     },
+     {
+      "name": "Thursday",
+      "temp": 16,
+      "unit": "F",
+      "wind": "13 to 16 mph",
       "dir": "W",
-      "short": "Chance Light Snow",
-      "precip": 30
+      "short": "Mostly Sunny",
+      "precip": 6
+     },
+     {
+      "name": "Thursday Night",
+      "temp": 3,
+      "unit": "F",
+      "wind": "15 to 18 mph",
+      "dir": "WSW",
+      "short": "Partly Cloudy",
+      "precip": 6
      }
     ]
    }
@@ -979,85 +1004,93 @@
     "office": "BOU",
     "grid_elevation_ft": 9396,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.8868&lon=-105.7625",
-    "generated": "2026-12-20T13:14:28+00:00",
-    "now": "21°F, wind 12 mph W, sunny",
-    "feels_like_now_f": 9,
-    "wind_chill_min_48h_f": 1,
-    "wind_chill_min_at": "2026-12-22T14:00:00+00:00",
-    "kids_band": "5°F to -15°F: shorter day, faces covered",
-    "alerts": [],
+    "generated": "2026-12-21T14:21:08+00:00",
+    "now": "26°F, wind 22 mph WSW, mostly sunny",
+    "feels_like_now_f": 12,
+    "wind_chill_min_48h_f": -17,
+    "wind_chill_min_at": "2026-12-23T13:00:00+00:00",
+    "kids_band": "Below -15°F: indoor day for young kids",
+    "alerts": [
+     {
+      "event": "Winter Weather Advisory",
+      "headline": "Winter Weather Advisory issued December 21 at 5:36AM MST until December 22 at 5:00PM MST by NWS Denver CO",
+      "severity": "Moderate",
+      "ends": "2026-12-22T17:00:00-07:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1e028d979b8669e2b476c1b3c0a5c2ead27d66bc.001.1"
+     }
+    ],
     "periods": [
      {
       "name": "Today",
-      "temp": 40,
+      "temp": 38,
       "unit": "F",
-      "wind": "12 to 15 mph",
-      "dir": "W",
-      "short": "Sunny",
-      "precip": 0
+      "wind": "22 to 28 mph",
+      "dir": "WSW",
+      "short": "Mostly Sunny then Light Snow Likely",
+      "precip": 61
      },
      {
       "name": "Tonight",
-      "temp": 25,
+      "temp": 9,
       "unit": "F",
-      "wind": "12 to 16 mph",
+      "wind": "1 to 18 mph",
       "dir": "W",
-      "short": "Partly Cloudy",
-      "precip": 0
-     },
-     {
-      "name": "Monday",
-      "temp": 37,
-      "unit": "F",
-      "wind": "16 to 23 mph",
-      "dir": "WSW",
-      "short": "Mostly Sunny then Light Snow",
-      "precip": 77
-     },
-     {
-      "name": "Monday Night",
-      "temp": 7,
-      "unit": "F",
-      "wind": "2 to 16 mph",
-      "dir": "W",
-      "short": "Light Snow",
-      "precip": 84
+      "short": "Snow",
+      "precip": 89
      },
      {
       "name": "Tuesday",
-      "temp": 9,
+      "temp": 12,
       "unit": "F",
-      "wind": "3 to 8 mph",
-      "dir": "NW",
-      "short": "Light Snow Likely",
-      "precip": 65
+      "wind": "2 to 7 mph",
+      "dir": "NNE",
+      "short": "Light Snow",
+      "precip": 77
      },
      {
       "name": "Tuesday Night",
       "temp": -5,
       "unit": "F",
-      "wind": "3 to 7 mph",
-      "dir": "WSW",
-      "short": "Chance Light Snow",
-      "precip": 51
+      "wind": "2 to 6 mph",
+      "dir": "WNW",
+      "short": "Light Snow Likely",
+      "precip": 60
      },
      {
       "name": "Wednesday",
-      "temp": 0,
+      "temp": 3,
       "unit": "F",
-      "wind": "6 to 21 mph",
+      "wind": "6 to 18 mph",
       "dir": "W",
       "short": "Chance Light Snow",
-      "precip": 38
+      "precip": 31
      },
      {
       "name": "Wednesday Night",
-      "temp": -7,
+      "temp": -9,
+      "unit": "F",
+      "wind": "15 to 18 mph",
+      "dir": "W",
+      "short": "Chance Light Snow then Mostly Cloudy",
+      "precip": 31
+     },
+     {
+      "name": "Thursday",
+      "temp": 14,
       "unit": "F",
       "wind": "16 to 20 mph",
       "dir": "W",
-      "short": "Chance Light Snow",
-      "precip": 38
+      "short": "Mostly Sunny",
+      "precip": 7
+     },
+     {
+      "name": "Thursday Night",
+      "temp": 6,
+      "unit": "F",
+      "wind": "12 to 20 mph",
+      "dir": "W",
+      "short": "Partly Cloudy",
+      "precip": 4
      }
     ]
    }

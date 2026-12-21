@@ -7,7 +7,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 > Live National Weather Service wind chill checks for family ski resorts, plus parent guides to frostnip, frostbite, hypothermia and altitude for kids aged 2 to 10.
 
 Source page: https://skiready.goes.health/
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Confidence. Outdoors. GOES prepares and educates you to explore with confidence, wherever you are and when it matters most.
 
@@ -33,19 +33,19 @@ Confidence. Outdoors. GOES prepares and educates you to explore with confidence,
 - [Ski School Drop-Off on a Cold Day: What to Pack and Tell the Instructor](https://skiready.goes.health/guides/kids-ski-school-cold-day-dropoff.md): A calm checklist for dropping kids at ski school on a cold day: the layers to put on, the dry spares to pack, what to tell the instructor about how your child shows cold, the wind chill numbers to check, and what to look for at pickup. Based on AAP, SickKids, Canadian Paediatric Society, CDC and NWS guidance.
 - [Winter Safety Gift Guide for Ski Families (2026)](https://skiready.goes.health/guides/winter-safety-gift-guide.md): A calm, no-hype gift guide for ski families: warm base layers, mittens, helmets and goggles, hand warmers, and a gift for the grown-up who hikes where signal drops. Based on REI, WinterKids and Sun & Ski guidance.
 
-## Resorts (NWS fetched Dec 20, 7:11 AM MST)
+## Resorts (NWS fetched Dec 21, 7:21 AM MST)
 | Resort | Base ft | Summit ft | Now | 48-hr low wind chill | NWS alerts |
 |---|---|---|---|---|---|
-| [Breckenridge Ski Resort](https://skiready.goes.health/resorts/breckenridge.md) | 9,600 | 12,998 | 21°F, wind 10 mph SW, sunny | -1°F | none |
-| [Keystone Resort](https://skiready.goes.health/resorts/keystone.md) | 9,280 | 12,408 | 21°F, wind 8 mph SW, sunny | -3°F | none |
-| [Steamboat Ski Resort](https://skiready.goes.health/resorts/steamboat.md) | 6,900 | 10,568 | 25°F, wind calm, sunny | 11°F | none |
-| [Park City Mountain](https://skiready.goes.health/resorts/park-city.md) | 6,800 | 10,026 | 33°F, wind 12 mph SSW, mostly cloudy | 9°F | none |
-| [Palisades Tahoe (Olympic Valley)](https://skiready.goes.health/resorts/palisades-tahoe.md) | 6,200 | 9,050 | 34°F, wind 15 mph SW, mostly sunny | 6°F | Winter Storm Warning; High Wind Warning |
-| [Stowe Mountain Resort](https://skiready.goes.health/resorts/stowe.md) | 1,559 | 4,395 | 15°F, wind 3 mph S, partly sunny | 6°F | none |
-| [Vail Mountain](https://skiready.goes.health/resorts/vail.md) | 8,120 | 11,570 | 26°F, wind 5 mph NE, sunny | 12°F | Winter Weather Advisory; Flash Flood Watch |
-| [Beaver Creek Resort](https://skiready.goes.health/resorts/beaver-creek.md) | 8,100 | 11,440 | 25°F, wind 5 mph ESE, mostly sunny | 13°F | Winter Weather Advisory; Flash Flood Watch |
-| [Copper Mountain Resort](https://skiready.goes.health/resorts/copper-mountain.md) | 9,712 | 12,441 | 18°F, wind 13 mph SW, sunny | -3°F | none |
-| [Winter Park Resort](https://skiready.goes.health/resorts/winter-park.md) | 9,000 | 12,060 | 21°F, wind 12 mph W, sunny | 1°F | none |
+| [Breckenridge Ski Resort](https://skiready.goes.health/resorts/breckenridge.md) | 9,600 | 12,998 | 25°F, wind 24 mph SW, sunny | -25°F | Winter Weather Advisory |
+| [Keystone Resort](https://skiready.goes.health/resorts/keystone.md) | 9,280 | 12,408 | 25°F, wind 16 mph SW, sunny | -21°F | Winter Weather Advisory |
+| [Steamboat Ski Resort](https://skiready.goes.health/resorts/steamboat.md) | 6,900 | 10,568 | 26°F, wind 10 mph S, mostly cloudy | 4°F | none |
+| [Park City Mountain](https://skiready.goes.health/resorts/park-city.md) | 6,800 | 10,026 | 28°F, wind 32 mph SSW, light snow likely | -3°F | Winter Weather Advisory |
+| [Palisades Tahoe (Olympic Valley)](https://skiready.goes.health/resorts/palisades-tahoe.md) | 6,200 | 9,050 | 20°F, wind 10 mph SW, light snow | 6°F | Winter Storm Warning |
+| [Stowe Mountain Resort](https://skiready.goes.health/resorts/stowe.md) | 1,559 | 4,395 | 27°F, wind 9 mph SW, light snow | 5°F | none |
+| [Vail Mountain](https://skiready.goes.health/resorts/vail.md) | 8,120 | 11,570 | 22°F, wind 15 mph ESE, partly sunny | -9°F | Winter Weather Advisory; Flash Flood Watch |
+| [Beaver Creek Resort](https://skiready.goes.health/resorts/beaver-creek.md) | 8,100 | 11,440 | 26°F, wind 15 mph ESE, partly sunny | -4°F | Winter Weather Advisory; Flash Flood Watch |
+| [Copper Mountain Resort](https://skiready.goes.health/resorts/copper-mountain.md) | 9,712 | 12,441 | 23°F, wind 25 mph SW, sunny | -22°F | Winter Weather Advisory |
+| [Winter Park Resort](https://skiready.goes.health/resorts/winter-park.md) | 9,000 | 12,060 | 26°F, wind 22 mph WSW, mostly sunny | -17°F | Winter Weather Advisory |
 
 ## Use GOES in an AI assistant
 - ChatGPT: [GOES Health plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)
@@ -71,7 +71,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 > How to spot frostnip early on your child's cheeks, nose, fingers and toes while skiing, what to do in the lodge, what not to do, and when to get care. Based on CDC, AAP and Wilderness Medical Society guidance.
 
 Source page: https://skiready.goes.health/guides/frostbite-kids-skiing
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Frostnip is common, and it's easy to catch early. Two minutes of looking at cheeks, noses and fingers at every warm-up break keeps a cold morning from turning into frostbite.
 
@@ -164,7 +164,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 > The early signs of hypothermia in toddlers and young kids on a ski day (shivering, clumsiness, going quiet), how to rewarm safely, and when to call 911. Based on CDC, NIH MedlinePlus and AAP guidance.
 
 Source page: https://skiready.goes.health/guides/hypothermia-young-kids-skiing
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Most ski-day chills build slowly and are easy to fix. If they're shivering, head inside, get dry and add layers. Clumsy hands, stumbling or unusual quiet mean act now; shivering that stops while they're still cold means call 911 or ski patrol.
 
@@ -255,7 +255,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 > Wind chill numbers pediatric groups use (AAP: avoid below -15°F), what the NWS frostbite chart means on a chairlift, how ski schools handle cold days, and how to layer kids. With a quick wind-chill calculator.
 
 Source page: https://skiready.goes.health/guides/wind-chill-cutoffs-kids-skiing
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Go by the wind chill, not the thermometer. At 5°F or colder, shorten time outside and add warm-up breaks; below -15°F, pediatric groups advise against outdoor play for kids. Here's how to plan the day around it.
 
@@ -332,7 +332,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 > How altitude affects kids on Colorado and Utah ski trips (Breckenridge 9,600 ft base, Keystone 9,280 ft): signs in toddlers, a night in Denver, hydration, and when to get care. Based on CDC Yellow Book and Children's Hospital Colorado.
 
 Source page: https://skiready.goes.health/guides/altitude-cold-family-ski-trip
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Most kids do fine at altitude. Watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours; rest and don't go higher. A night around Denver (about 5,000 ft) and a short first day help most families.
 
@@ -407,7 +407,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 > A layer-by-layer ski gear checklist for toddlers and preschoolers on cold days: base, mid and outer layers, mittens, neck warmers, boots and socks, the car-seat coat rule, and what to pack for warm-up breaks. Based on AAP, Canadian Paediatric Society and SickKids guidance.
 
 Source page: https://skiready.goes.health/guides/toddler-ski-gear-checklist
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Dressing a toddler for the snow comes down to three things: thin layers you can add or take off, nothing wet against the skin, and every bit of skin covered when the wind picks up. Here's the whole list, from car seat to chairlift.
 
@@ -499,7 +499,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 > How to use disposable hand and toe warmers safely with kids on a ski day: where to put them, why they never go against bare skin or into a tight boot, why they're not for numb or frostbitten skin, and what to do if a child bites one open. Based on Wilderness Medical Society, CDC and poison center guidance.
 
 Source page: https://skiready.goes.health/guides/hand-foot-warmers-kids-safety
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Hand and toe warmers are a great extra on a cold ski day, and the Wilderness Medical Society lists them as one way to keep fingers and toes warm. They just need a few rules with kids: always a layer of fabric between warmer and skin, never in a boot that's already snug, and never as a fix for skin that's already numb.
 
@@ -591,7 +591,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 > Why kids' toes get cold in ski boots and how to fix it: a roomy fit that lets toes wiggle, wicking socks (never cotton), dry spares, warm-up breaks, and when cold or numb toes need a check. Based on Canadian Paediatric Society, SickKids, AAP and CDC guidance.
 
 Source page: https://skiready.goes.health/guides/ski-boot-fit-cold-toes-kids
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 Cold toes are the most common ski-day complaint, and they're usually a fit and moisture problem you can solve. Toes stay warm when blood can flow and socks stay dry, so the fix is room to wiggle, the right socks, and a quick toe check at every break.
 
@@ -682,7 +682,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 > A calm checklist for dropping kids at ski school on a cold day: the layers to put on, the dry spares to pack, what to tell the instructor about how your child shows cold, the wind chill numbers to check, and what to look for at pickup. Based on AAP, SickKids, Canadian Paediatric Society, CDC and NWS guidance.
 
 Source page: https://skiready.goes.health/guides/kids-ski-school-cold-day-dropoff
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 A cold morning is still a great ski-school day when kids arrive dry, layered and labeled, and the instructor knows how your child acts when they're cold. Check the wind chill before you go, pack a dry spare of everything small, and take two minutes at drop-off to share the signs only you know.
 
@@ -777,7 +777,7 @@ GOES provides guidance and is not a substitute for professional medical care. If
 > A calm, no-hype gift guide for ski families: warm base layers, mittens, helmets and goggles, hand warmers, and a gift for the grown-up who hikes where signal drops. Based on REI, WinterKids and Sun & Ski guidance.
 
 Source page: https://skiready.goes.health/guides/winter-safety-gift-guide
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 The best gifts for a ski family keep a kid warm, covered and comfortable enough to want another run. Here's a short, practical list, plus one gift for the grown-up who hikes where signal drops.
 
@@ -847,17 +847,17 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Breckenridge today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -1°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -25°F, around 7:00 AM on Wednesday (checked Dec 21, 7:21 AM MST). NWS Winter Weather Advisory in effect. Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 20, 7:11 AM MST
-- At fetch: 21°F, wind 10 mph SW, sunny (feels like about 10°F)
-- Lowest NWS wind chill, next 48 h: -1°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: none
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 21, 7:21 AM MST
+- At fetch: 25°F, wind 24 mph SW, sunny (feels like about 10°F)
+- Lowest NWS wind chill, next 48 h: -25°F (Below -15°F: indoor day for young kids)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 21 at 5:36AM MST until December 22 at 5:00PM MST by NWS Denver CO
 
 ## Altitude first
 The base is 9,600 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -865,14 +865,14 @@ The base is 9,600 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 47°F | Sunny | 10 to 15 mph SW |
-| Tonight | 21°F | Mostly Clear | 9 to 17 mph SW |
-| Monday | 40°F | Sunny then Light Snow Likely | 18 to 23 mph SW |
-| Monday Night | 9°F | Light Snow | 6 to 17 mph WSW |
-| Tuesday | 14°F | Light Snow | 6 to 12 mph NW |
-| Tuesday Night | -7°F | Chance Light Snow | 6 to 10 mph WNW |
-| Wednesday | 4°F | Chance Light Snow | 9 to 20 mph WNW |
-| Wednesday Night | -11°F | Chance Light Snow | 20 mph WNW |
+| Today | 37°F | Mostly Sunny then Light Snow Likely | 23 to 29 mph SW |
+| Tonight | 9°F | Light Snow | 5 to 20 mph W |
+| Tuesday | 16°F | Light Snow Likely | 6 to 12 mph N |
+| Tuesday Night | -6°F | Chance Light Snow | 6 to 12 mph NW |
+| Wednesday | 5°F | Chance Light Snow | 9 to 18 mph WNW |
+| Wednesday Night | -12°F | Chance Light Snow then Partly Cloudy | 18 mph WNW |
+| Thursday | 20°F | Sunny | 17 mph W |
+| Thursday Night | 3°F | Mostly Clear | 13 to 18 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07
 
@@ -899,17 +899,17 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Keystone today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -21°F, around 7:00 AM on Wednesday (checked Dec 21, 7:21 AM MST). NWS Winter Weather Advisory in effect. Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/keystone
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 20, 7:11 AM MST
-- At fetch: 21°F, wind 8 mph SW, sunny (feels like about 11°F)
-- Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: none
+- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 21, 7:21 AM MST
+- At fetch: 25°F, wind 16 mph SW, sunny (feels like about 12°F)
+- Lowest NWS wind chill, next 48 h: -21°F (Below -15°F: indoor day for young kids)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 21 at 5:36AM MST until December 22 at 5:00PM MST by NWS Denver CO
 
 ## Altitude first
 The base is 9,280 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -917,14 +917,14 @@ The base is 9,280 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 47°F | Sunny | 8 to 13 mph SW |
-| Tonight | 23°F | Partly Cloudy | 8 to 13 mph SW |
-| Monday | 41°F | Mostly Sunny then Light Snow | 14 to 22 mph SW |
-| Monday Night | 9°F | Light Snow | 7 to 16 mph W |
-| Tuesday | 15°F | Light Snow | 9 mph NW |
-| Tuesday Night | -6°F | Chance Light Snow | 8 mph WNW |
-| Wednesday | 6°F | Chance Light Snow | 8 to 16 mph WNW |
-| Wednesday Night | -9°F | Chance Light Snow | 16 mph WNW |
+| Today | 38°F | Mostly Sunny then Light Snow Likely | 14 to 26 mph SW |
+| Tonight | 10°F | Light Snow | 5 to 17 mph W |
+| Tuesday | 17°F | Light Snow Likely | 6 to 9 mph NNW |
+| Tuesday Night | -5°F | Light Snow Likely | 8 mph NW |
+| Wednesday | 6°F | Chance Light Snow | 8 to 15 mph WNW |
+| Wednesday Night | -10°F | Chance Light Snow then Mostly Cloudy | 16 mph WNW |
+| Thursday | 21°F | Mostly Sunny | 13 to 16 mph W |
+| Thursday Night | 3°F | Mostly Clear | 10 to 15 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.605&lon=-105.944
 
@@ -951,29 +951,29 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Steamboat today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 11°F, around 6:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 4°F, around 5:00 AM on Wednesday (checked Dec 21, 7:21 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/steamboat
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 - Base elevation: 6,900 ft; summit: 10,568 ft (Mount Werner). Source: [Steamboat Chamber: Steamboat facts & figures](https://www.steamboatchamber.com/discover-steamboat/facts-figures/)
 - Nearest hospital: UCHealth Yampa Valley Medical Center (Steamboat Springs)
-- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 20, 7:11 AM MST
-- At fetch: 25°F, wind calm, sunny (feels like about 25°F)
-- Lowest NWS wind chill, next 48 h: 11°F (Above 5°F: normal winter day)
+- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 21, 7:21 AM MST
+- At fetch: 26°F, wind 10 mph S, mostly cloudy (feels like about 16°F)
+- Lowest NWS wind chill, next 48 h: 4°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 45°F | Sunny | 0 to 5 mph SW |
-| Tonight | 26°F | Mostly Cloudy | 5 to 10 mph SE |
-| Monday | 44°F | Mostly Cloudy then Snow Showers | 10 to 15 mph SSW |
-| Monday Night | 11°F | Snow Showers | 0 to 15 mph W |
-| Tuesday | 19°F | Chance Snow Showers | 0 to 10 mph W |
-| Tuesday Night | 2°F | Chance Snow Showers | 0 to 5 mph W |
-| Wednesday | 12°F | Chance Snow Showers | 0 to 15 mph W |
-| Wednesday Night | -1°F | Chance Snow Showers then Mostly Cloudy | 0 to 15 mph WSW |
+| Today | 40°F | Mostly Cloudy then Chance Snow Showers | 10 to 15 mph SSW |
+| Tonight | 12°F | Snow Showers | 0 to 10 mph W |
+| Tuesday | 18°F | Slight Chance Snow Showers | 0 to 10 mph WNW |
+| Tuesday Night | 4°F | Chance Snow Showers | 0 to 5 mph WNW |
+| Wednesday | 10°F | Chance Snow Showers | 0 to 15 mph W |
+| Wednesday Night | -4°F | Slight Chance Snow Showers then Mostly Cloudy | 0 to 10 mph W |
+| Thursday | 20°F | Mostly Sunny | 0 to 5 mph WSW |
+| Thursday Night | 7°F | Partly Cloudy then Slight Chance Snow Showers | 0 to 5 mph S |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.4575&lon=-106.804
 
@@ -1000,29 +1000,29 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 9°F, around 10:00 PM tomorrow (checked Dec 20, 7:11 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Wednesday (checked Dec 21, 7:21 AM MST). NWS Winter Weather Advisory in effect. At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 20, 7:11 AM MST
-- At fetch: 33°F, wind 12 mph SSW, mostly cloudy (feels like about 24°F)
-- Lowest NWS wind chill, next 48 h: 9°F (Above 5°F: normal winter day)
-- Active NWS alerts: none
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 21, 7:21 AM MST
+- At fetch: 28°F, wind 32 mph SSW, light snow likely (feels like about 12°F)
+- Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 21 at 1:31AM MST until December 21 at 5:00PM MST by NWS Salt Lake City UT
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 46°F | Mostly Cloudy | 10 to 20 mph SSW |
-| Tonight | 26°F | Mostly Cloudy then Light Snow | 22 mph SSW |
-| Monday | 35°F | Light Snow | 5 to 21 mph W |
-| Monday Night | 8°F | Chance Light Snow | 5 mph WNW |
-| Tuesday | 19°F | Light Snow | 2 to 10 mph W |
-| Tuesday Night | 4°F | Light Snow | 3 to 7 mph WNW |
-| Wednesday | 17°F | Chance Light Snow | 2 to 6 mph W |
-| Wednesday Night | 2°F | Partly Cloudy | 6 mph SW |
+| Today | 34°F | Light Snow | 5 to 32 mph W |
+| Tonight | 10°F | Chance Light Snow | 5 mph WNW |
+| Tuesday | 20°F | Light Snow | 2 to 10 mph WNW |
+| Tuesday Night | 4°F | Chance Light Snow | 3 to 7 mph WNW |
+| Wednesday | 17°F | Slight Chance Light Snow then Mostly Sunny | 2 to 6 mph W |
+| Wednesday Night | 2°F | Mostly Clear | 5 mph SW |
+| Thursday | 30°F | Mostly Sunny | 5 mph S |
+| Thursday Night | 17°F | Chance Light Snow | 5 to 9 mph SSW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 
@@ -1049,29 +1049,29 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Palisades Tahoe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 6°F, around 8:00 AM tomorrow (checked Dec 20, 6:11 AM PST). NWS Winter Storm Warning in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 6°F, around 12:00 AM on Wednesday (checked Dec 21, 6:21 AM PST). NWS Winter Storm Warning in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 20, 7:11 AM MST
-- At fetch: 34°F, wind 15 mph SW, mostly sunny (feels like about 24°F)
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 21, 7:21 AM MST
+- At fetch: 20°F, wind 10 mph SW, light snow (feels like about 9°F)
 - Lowest NWS wind chill, next 48 h: 6°F (Above 5°F: normal winter day)
-- Active NWS alerts: Winter Storm Warning: Winter Storm Warning issued December 20 at 2:32AM PST until December 21 at 10:00AM PST by NWS Reno NV; High Wind Warning: High Wind Warning issued December 20 at 1:54AM PST until December 20 at 7:00PM PST by NWS Reno NV
+- Active NWS alerts: Winter Storm Warning: Winter Storm Warning issued December 21 at 3:55AM PST until December 21 at 10:00AM PST by NWS Reno NV
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Overnight | 32°F | Partly Cloudy | 15 mph SW |
-| Sunday | 44°F | Partly Sunny then Rain And Snow | 15 to 25 mph SW |
-| Sunday Night | 18°F | Rain And Snow | 15 to 25 mph SW |
-| Monday | 26°F | Light Snow | 5 to 15 mph SW |
-| Monday Night | 6°F | Chance Light Snow then Partly Cloudy | 0 to 5 mph W |
-| Tuesday | 28°F | Sunny | 0 to 5 mph NW |
-| Tuesday Night | 7°F | Mostly Clear | 0 mph  |
-| Wednesday | 36°F | Mostly Sunny | 0 mph  |
+| Today | 25°F | Light Snow | 5 to 10 mph W |
+| Tonight | 7°F | Chance Light Snow then Partly Cloudy | 0 to 5 mph NW |
+| Tuesday | 27°F | Sunny | 0 to 5 mph NW |
+| Tuesday Night | 9°F | Mostly Clear | 0 to 5 mph NE |
+| Wednesday | 37°F | Mostly Sunny | 0 mph  |
+| Wednesday Night | 16°F | Mostly Cloudy | 0 to 5 mph SW |
+| Thursday | 36°F | Light Snow Likely | 5 to 10 mph SW |
+| Thursday Night | 22°F | Snow | 10 to 20 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354
 
@@ -1098,29 +1098,29 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Stowe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 6°F (checked Dec 20, 9:11 AM EST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 5°F, around 9:00 PM tomorrow (checked Dec 21, 9:21 AM EST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/stowe
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 20, 7:11 AM MST
-- At fetch: 15°F, wind 3 mph S, partly sunny (feels like about 15°F)
-- Lowest NWS wind chill, next 48 h: 6°F (Above 5°F: normal winter day)
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 21, 7:21 AM MST
+- At fetch: 27°F, wind 9 mph SW, light snow (feels like about 18°F)
+- Lowest NWS wind chill, next 48 h: 5°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 25°F | Mostly Cloudy then Chance Light Snow | 6 mph S |
-| Tonight | 21°F | Light Snow Likely | 8 mph SW |
-| Monday | 27°F | Light Snow | 5 to 13 mph W |
-| Monday Night | 17°F | Slight Chance Light Snow then Mostly Cloudy | 7 to 13 mph W |
-| Tuesday | 24°F | Partly Sunny | 5 mph SW |
-| Tuesday Night | 19°F | Mostly Cloudy | 6 to 13 mph SE |
-| Wednesday | 43°F | Mostly Cloudy then Chance Rain And Snow | 10 to 14 mph SE |
-| Wednesday Night | 40°F | Light Rain | 16 to 30 mph SE |
+| Today | 27°F | Light Snow | 9 to 16 mph W |
+| Tonight | 17°F | Chance Light Snow then Mostly Cloudy | 8 to 14 mph NW |
+| Tuesday | 21°F | Partly Sunny | 0 to 6 mph SW |
+| Tuesday Night | 15°F | Mostly Cloudy | 3 to 12 mph SE |
+| Wednesday | 39°F | Mostly Cloudy | 9 to 13 mph SE |
+| Wednesday Night | 34°F | Rain | 14 to 29 mph SE |
+| Thursday | 50°F | Rain | 20 to 29 mph SE |
+| Thursday Night | 26°F | Light Rain then Rain And Snow | 10 to 20 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 
@@ -1147,17 +1147,17 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Vail today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 12°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). NWS Winter Weather Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -9°F, around 7:00 AM on Wednesday (checked Dec 21, 7:21 AM MST). NWS Winter Weather Advisory in effect. At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/vail
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 20, 7:11 AM MST
-- At fetch: 26°F, wind 5 mph NE, sunny (feels like about 20°F)
-- Lowest NWS wind chill, next 48 h: 12°F (Above 5°F: normal winter day)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 19 at 10:29PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO; Flash Flood Watch: Flash Flood Watch issued December 18 at 4:44PM MST until December 21 at 6:00PM MST by NWS Grand Junction CO
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 21, 7:21 AM MST
+- At fetch: 22°F, wind 15 mph ESE, partly sunny (feels like about 9°F)
+- Lowest NWS wind chill, next 48 h: -9°F (5°F to -15°F: shorter day, faces covered)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 20 at 10:12PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO; Flash Flood Watch: Flash Flood Watch issued December 18 at 4:44PM MST until December 21 at 6:00PM MST by NWS Grand Junction CO
 
 ## Altitude first
 The base is 8,120 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -1165,14 +1165,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 45°F | Sunny | 5 mph SW |
-| Tonight | 22°F | Partly Cloudy | 5 to 10 mph S |
-| Monday | 39°F | Mostly Sunny then Snow Showers | 10 to 15 mph SW |
-| Monday Night | 10°F | Snow Showers | 0 to 15 mph WNW |
-| Tuesday | 15°F | Snow Showers Likely | 0 to 5 mph NW |
-| Tuesday Night | -1°F | Snow Showers Likely | 0 to 5 mph WNW |
-| Wednesday | 7°F | Chance Snow Showers | 0 to 10 mph WNW |
-| Wednesday Night | -7°F | Chance Snow Showers | 5 mph W |
+| Today | 38°F | Mostly Cloudy then Chance Snow Showers | 15 mph WSW |
+| Tonight | 9°F | Snow Showers | 5 to 15 mph WNW |
+| Tuesday | 17°F | Snow Showers Likely | 5 to 10 mph NW |
+| Tuesday Night | -2°F | Snow Showers Likely | 0 to 5 mph WNW |
+| Wednesday | 8°F | Chance Snow Showers | 0 to 10 mph WNW |
+| Wednesday Night | -8°F | Slight Chance Snow Showers then Mostly Cloudy | 5 mph W |
+| Thursday | 20°F | Mostly Sunny | 5 mph WSW |
+| Thursday Night | 5°F | Partly Cloudy | 0 to 5 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 
@@ -1199,17 +1199,17 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Beaver Creek today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 13°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). NWS Winter Weather Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -4°F, around 5:00 PM tomorrow (checked Dec 21, 7:21 AM MST). NWS Winter Weather Advisory in effect. At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/beaver-creek
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 - Base elevation: 8,100 ft; summit: 11,440 ft. Source: [Beaver Creek: Mountain information](https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail); in season, slopeside Beaver Creek Medical Center
-- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 20, 7:11 AM MST
-- At fetch: 25°F, wind 5 mph ESE, mostly sunny (feels like about 19°F)
-- Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 19 at 10:29PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO; Flash Flood Watch: Flash Flood Watch issued December 18 at 4:44PM MST until December 21 at 6:00PM MST by NWS Grand Junction CO
+- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 21, 7:21 AM MST
+- At fetch: 26°F, wind 15 mph ESE, partly sunny (feels like about 14°F)
+- Lowest NWS wind chill, next 48 h: -4°F (5°F to -15°F: shorter day, faces covered)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 20 at 10:12PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO; Flash Flood Watch: Flash Flood Watch issued December 18 at 4:44PM MST until December 21 at 6:00PM MST by NWS Grand Junction CO
 
 ## Altitude first
 The base is 8,100 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -1217,14 +1217,14 @@ The base is 8,100 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 44°F | Mostly Sunny | 5 to 10 mph WSW |
-| Tonight | 23°F | Partly Cloudy | 5 to 10 mph SE |
-| Monday | 40°F | Partly Sunny then Snow Showers | 10 to 20 mph SW |
-| Monday Night | 12°F | Snow Showers | 0 to 15 mph WNW |
-| Tuesday | 15°F | Snow Showers Likely | 0 to 10 mph NW |
-| Tuesday Night | 0°F | Snow Showers Likely | 0 to 5 mph WNW |
-| Wednesday | 8°F | Chance Snow Showers | 0 to 15 mph W |
-| Wednesday Night | -5°F | Slight Chance Snow Showers then Mostly Cloudy | 5 to 10 mph WSW |
+| Today | 40°F | Mostly Cloudy then Chance Snow Showers | 15 to 20 mph WSW |
+| Tonight | 10°F | Snow Showers | 5 to 15 mph W |
+| Tuesday | 17°F | Snow Showers Likely | 5 to 10 mph NW |
+| Tuesday Night | -1°F | Chance Snow Showers | 0 to 10 mph NW |
+| Wednesday | 8°F | Chance Snow Showers | 0 to 15 mph WNW |
+| Wednesday Night | -7°F | Slight Chance Snow Showers then Mostly Cloudy | 5 to 10 mph WSW |
+| Thursday | 21°F | Mostly Sunny | 5 to 10 mph SW |
+| Thursday Night | 6°F | Partly Cloudy | 5 mph S |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6042&lon=-106.5165
 
@@ -1251,17 +1251,17 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Copper Mountain today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -22°F, around 7:00 AM on Wednesday (checked Dec 21, 7:21 AM MST). NWS Winter Weather Advisory in effect. Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/copper-mountain
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 - Base elevation: 9,712 ft; summit: 12,441 ft (top of in-bounds terrain; highest lift about 12,313 ft). Source: [Copper Mountain Resort: Winter mountain stats](https://www.coppercolorado.com/the-mountain/mountain-safety-stats/winter-mountain-stats/)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco, 24/7 Level III trauma); in season, CommonSpirit Emergency & Urgent Care Copper in Center Village
-- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 20, 7:11 AM MST
-- At fetch: 18°F, wind 13 mph SW, sunny (feels like about 5°F)
-- Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: none
+- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 21, 7:21 AM MST
+- At fetch: 23°F, wind 25 mph SW, sunny (feels like about 7°F)
+- Lowest NWS wind chill, next 48 h: -22°F (Below -15°F: indoor day for young kids)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 21 at 5:36AM MST until December 22 at 5:00PM MST by NWS Denver CO
 
 ## Altitude first
 The base is 9,712 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -1269,14 +1269,14 @@ The base is 9,712 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 42°F | Sunny | 12 to 16 mph SW |
-| Tonight | 22°F | Partly Cloudy | 12 to 20 mph SW |
-| Monday | 35°F | Mostly Sunny then Light Snow | 21 to 25 mph SW |
-| Monday Night | 8°F | Light Snow | 7 to 20 mph W |
-| Tuesday | 10°F | Light Snow | 7 to 12 mph NW |
-| Tuesday Night | -7°F | Chance Light Snow | 5 to 8 mph WNW |
-| Wednesday | 0°F | Chance Light Snow | 8 to 20 mph WNW |
-| Wednesday Night | -12°F | Chance Light Snow | 22 mph W |
+| Today | 34°F | Mostly Sunny then Light Snow Likely | 25 to 29 mph SW |
+| Tonight | 8°F | Light Snow | 5 to 21 mph W |
+| Tuesday | 12°F | Light Snow Likely | 6 to 12 mph N |
+| Tuesday Night | -5°F | Chance Light Snow | 5 to 10 mph NW |
+| Wednesday | 2°F | Chance Light Snow | 8 to 17 mph WNW |
+| Wednesday Night | -13°F | Chance Light Snow then Mostly Cloudy | 16 mph WNW |
+| Thursday | 16°F | Mostly Sunny | 13 to 16 mph W |
+| Thursday Night | 3°F | Partly Cloudy | 15 to 18 mph WSW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.5022&lon=-106.1511
 
@@ -1303,17 +1303,17 @@ GOES provides guidance and is not a substitute for professional medical care. If
 
 # Winter Park today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 1°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -17°F, around 6:00 AM on Wednesday (checked Dec 21, 7:21 AM MST). NWS Winter Weather Advisory in effect. Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/winter-park
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 - Base elevation: 9,000 ft; summit: 12,060 ft (summit of the Mary Jane and Parsenn Bowl terrain; 3,060 ft vertical rise). Source: [Winter Park Resort: Mountain Stats](https://www.winterparkresort.com/the-mountain/mountain-information/statistics)
 - Nearest hospital: Middle Park Health Fraser Campus (31 Telemark Dr., Fraser; 24/7 emergency department, Level IV trauma); Middle Park Health Granby has a COPPER pediatric emergency designation
-- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 20, 7:11 AM MST
-- At fetch: 21°F, wind 12 mph W, sunny (feels like about 9°F)
-- Lowest NWS wind chill, next 48 h: 1°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: none
+- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 21, 7:21 AM MST
+- At fetch: 26°F, wind 22 mph WSW, mostly sunny (feels like about 12°F)
+- Lowest NWS wind chill, next 48 h: -17°F (Below -15°F: indoor day for young kids)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 21 at 5:36AM MST until December 22 at 5:00PM MST by NWS Denver CO
 
 ## Altitude first
 The base is 9,000 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -1321,14 +1321,14 @@ The base is 9,000 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 40°F | Sunny | 12 to 15 mph W |
-| Tonight | 25°F | Partly Cloudy | 12 to 16 mph W |
-| Monday | 37°F | Mostly Sunny then Light Snow | 16 to 23 mph WSW |
-| Monday Night | 7°F | Light Snow | 2 to 16 mph W |
-| Tuesday | 9°F | Light Snow Likely | 3 to 8 mph NW |
-| Tuesday Night | -5°F | Chance Light Snow | 3 to 7 mph WSW |
-| Wednesday | 0°F | Chance Light Snow | 6 to 21 mph W |
-| Wednesday Night | -7°F | Chance Light Snow | 16 to 20 mph W |
+| Today | 38°F | Mostly Sunny then Light Snow Likely | 22 to 28 mph WSW |
+| Tonight | 9°F | Snow | 1 to 18 mph W |
+| Tuesday | 12°F | Light Snow | 2 to 7 mph NNE |
+| Tuesday Night | -5°F | Light Snow Likely | 2 to 6 mph WNW |
+| Wednesday | 3°F | Chance Light Snow | 6 to 18 mph W |
+| Wednesday Night | -9°F | Chance Light Snow then Mostly Cloudy | 15 to 18 mph W |
+| Thursday | 14°F | Mostly Sunny | 16 to 20 mph W |
+| Thursday Night | 6°F | Partly Cloudy | 12 to 20 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.8868&lon=-105.7625
 

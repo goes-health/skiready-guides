@@ -1,16 +1,16 @@
 # Copper Mountain today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 7:00 AM on Tuesday (checked Dec 20, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -22°F, around 7:00 AM on Wednesday (checked Dec 21, 7:21 AM MST). NWS Winter Weather Advisory in effect. Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/copper-mountain
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 - Base elevation: 9,712 ft; summit: 12,441 ft (top of in-bounds terrain; highest lift about 12,313 ft). Source: [Copper Mountain Resort: Winter mountain stats](https://www.coppercolorado.com/the-mountain/mountain-safety-stats/winter-mountain-stats/)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco, 24/7 Level III trauma); in season, CommonSpirit Emergency & Urgent Care Copper in Center Village
-- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 20, 7:11 AM MST
-- At fetch: 18°F, wind 13 mph SW, sunny (feels like about 5°F)
-- Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: none
+- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 21, 7:21 AM MST
+- At fetch: 23°F, wind 25 mph SW, sunny (feels like about 7°F)
+- Lowest NWS wind chill, next 48 h: -22°F (Below -15°F: indoor day for young kids)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 21 at 5:36AM MST until December 22 at 5:00PM MST by NWS Denver CO
 
 ## Altitude first
 The base is 9,712 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -18,14 +18,14 @@ The base is 9,712 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 42°F | Sunny | 12 to 16 mph SW |
-| Tonight | 22°F | Partly Cloudy | 12 to 20 mph SW |
-| Monday | 35°F | Mostly Sunny then Light Snow | 21 to 25 mph SW |
-| Monday Night | 8°F | Light Snow | 7 to 20 mph W |
-| Tuesday | 10°F | Light Snow | 7 to 12 mph NW |
-| Tuesday Night | -7°F | Chance Light Snow | 5 to 8 mph WNW |
-| Wednesday | 0°F | Chance Light Snow | 8 to 20 mph WNW |
-| Wednesday Night | -12°F | Chance Light Snow | 22 mph W |
+| Today | 34°F | Mostly Sunny then Light Snow Likely | 25 to 29 mph SW |
+| Tonight | 8°F | Light Snow | 5 to 21 mph W |
+| Tuesday | 12°F | Light Snow Likely | 6 to 12 mph N |
+| Tuesday Night | -5°F | Chance Light Snow | 5 to 10 mph NW |
+| Wednesday | 2°F | Chance Light Snow | 8 to 17 mph WNW |
+| Wednesday Night | -13°F | Chance Light Snow then Mostly Cloudy | 16 mph WNW |
+| Thursday | 16°F | Mostly Sunny | 13 to 16 mph W |
+| Thursday Night | 3°F | Partly Cloudy | 15 to 18 mph WSW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.5022&lon=-106.1511
 
