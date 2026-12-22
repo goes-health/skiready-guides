@@ -1,16 +1,16 @@
 # Keystone today: wind chill and kids' cold check
 
-> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -21°F, around 7:00 AM on Wednesday (checked Dec 21, 7:21 AM MST). NWS Winter Weather Advisory in effect. Below -15°F, pediatric guidance says to avoid outdoor play.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -28°F, around 1:00 AM on Thursday (checked Dec 22, 7:11 AM MST). NWS Winter Weather Advisory in effect. Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/keystone
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 21, 7:21 AM MST
-- At fetch: 25°F, wind 16 mph SW, sunny (feels like about 12°F)
-- Lowest NWS wind chill, next 48 h: -21°F (Below -15°F: indoor day for young kids)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 21 at 5:36AM MST until December 22 at 5:00PM MST by NWS Denver CO
+- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 22, 7:11 AM MST
+- At fetch: 12°F, wind 5 mph W, light snow (feels like about 4°F)
+- Lowest NWS wind chill, next 48 h: -28°F (Below -15°F: indoor day for young kids)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 21 at 10:55PM MST until December 22 at 5:00PM MST by NWS Denver CO
 
 ## Altitude first
 The base is 9,280 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -18,14 +18,14 @@ The base is 9,280 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 38°F | Mostly Sunny then Light Snow Likely | 14 to 26 mph SW |
-| Tonight | 10°F | Light Snow | 5 to 17 mph W |
-| Tuesday | 17°F | Light Snow Likely | 6 to 9 mph NNW |
-| Tuesday Night | -5°F | Light Snow Likely | 8 mph NW |
-| Wednesday | 6°F | Chance Light Snow | 8 to 15 mph WNW |
-| Wednesday Night | -10°F | Chance Light Snow then Mostly Cloudy | 16 mph WNW |
-| Thursday | 21°F | Mostly Sunny | 13 to 16 mph W |
-| Thursday Night | 3°F | Mostly Clear | 10 to 15 mph W |
+| Today | 17°F | Light Snow | 5 to 8 mph WNW |
+| Tonight | -6°F | Chance Light Snow | 7 mph WNW |
+| Wednesday | 4°F | Chance Light Snow | 7 to 16 mph WNW |
+| Wednesday Night | -10°F | Chance Light Snow | 14 to 18 mph WNW |
+| Thursday | 24°F | Mostly Sunny | 15 to 18 mph W |
+| Thursday Night | 3°F | Partly Cloudy | 13 mph W |
+| Christmas Day | 34°F | Mostly Sunny then Chance Light Snow | 7 to 12 mph W |
+| Friday Night | 8°F | Light Snow Likely | 8 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.605&lon=-105.944
 

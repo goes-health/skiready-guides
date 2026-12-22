@@ -1,28 +1,28 @@
 # Palisades Tahoe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 6°F, around 12:00 AM on Wednesday (checked Dec 21, 6:21 AM PST). NWS Winter Storm Warning in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 2°F, around 12:00 AM tomorrow (checked Dec 22, 6:11 AM PST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 21, 7:21 AM MST
-- At fetch: 20°F, wind 10 mph SW, light snow (feels like about 9°F)
-- Lowest NWS wind chill, next 48 h: 6°F (Above 5°F: normal winter day)
-- Active NWS alerts: Winter Storm Warning: Winter Storm Warning issued December 21 at 3:55AM PST until December 21 at 10:00AM PST by NWS Reno NV
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 22, 7:11 AM MST
+- At fetch: 7°F, wind calm, sunny (feels like about 7°F)
+- Lowest NWS wind chill, next 48 h: 2°F (5°F to -15°F: shorter day, faces covered)
+- Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 25°F | Light Snow | 5 to 10 mph W |
-| Tonight | 7°F | Chance Light Snow then Partly Cloudy | 0 to 5 mph NW |
-| Tuesday | 27°F | Sunny | 0 to 5 mph NW |
-| Tuesday Night | 9°F | Mostly Clear | 0 to 5 mph NE |
-| Wednesday | 37°F | Mostly Sunny | 0 mph  |
-| Wednesday Night | 16°F | Mostly Cloudy | 0 to 5 mph SW |
-| Thursday | 36°F | Light Snow Likely | 5 to 10 mph SW |
-| Thursday Night | 22°F | Snow | 10 to 20 mph SW |
+| Today | 27°F | Sunny | 0 to 5 mph N |
+| Tonight | 7°F | Mostly Clear | 0 to 5 mph N |
+| Wednesday | 38°F | Mostly Sunny | 0 mph  |
+| Wednesday Night | 17°F | Mostly Cloudy | 0 to 5 mph SW |
+| Thursday | 36°F | Partly Sunny then Chance Light Snow | 5 to 15 mph SW |
+| Thursday Night | 23°F | Snow | 15 to 20 mph SW |
+| Christmas Day | 35°F | Snow | 0 to 20 mph SW |
+| Friday Night | 21°F | Chance Light Snow | 0 to 5 mph S |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354
 

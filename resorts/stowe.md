@@ -1,28 +1,28 @@
 # Stowe today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 5°F, around 9:00 PM tomorrow (checked Dec 21, 9:21 AM EST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 5°F, around 10:00 PM today (checked Dec 22, 9:11 AM EST). NWS High Wind Watch in effect. At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/stowe
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 21, 7:21 AM MST
-- At fetch: 27°F, wind 9 mph SW, light snow (feels like about 18°F)
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 22, 7:11 AM MST
+- At fetch: 23°F, wind 3 mph NW, cloudy (feels like about 23°F)
 - Lowest NWS wind chill, next 48 h: 5°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: none
+- Active NWS alerts: High Wind Watch: High Wind Watch issued December 22 at 1:16AM EST until December 24 at 4:00PM EST by NWS Burlington VT
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 27°F | Light Snow | 9 to 16 mph W |
-| Tonight | 17°F | Chance Light Snow then Mostly Cloudy | 8 to 14 mph NW |
-| Tuesday | 21°F | Partly Sunny | 0 to 6 mph SW |
-| Tuesday Night | 15°F | Mostly Cloudy | 3 to 12 mph SE |
-| Wednesday | 39°F | Mostly Cloudy | 9 to 13 mph SE |
-| Wednesday Night | 34°F | Rain | 14 to 29 mph SE |
-| Thursday | 50°F | Rain | 20 to 29 mph SE |
-| Thursday Night | 26°F | Light Rain then Rain And Snow | 10 to 20 mph SW |
+| Today | 23°F | Mostly Cloudy | 1 to 5 mph W |
+| Tonight | 16°F | Mostly Cloudy | 5 to 13 mph S |
+| Wednesday | 40°F | Mostly Cloudy | 9 to 15 mph SE |
+| Wednesday Night | 36°F | Light Rain | 13 to 23 mph SE |
+| Thursday | 50°F | Rain | 16 to 24 mph SE |
+| Thursday Night | 23°F | Rain then Rain And Snow | 9 to 14 mph SW |
+| Christmas Day | 26°F | Light Snow | 9 to 20 mph W |
+| Friday Night | 22°F | Slight Chance Light Snow | 20 to 26 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 

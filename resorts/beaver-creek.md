@@ -1,16 +1,16 @@
 # Beaver Creek today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -4°F, around 5:00 PM tomorrow (checked Dec 21, 7:21 AM MST). NWS Winter Weather Advisory in effect. At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -18°F, around 6:00 PM tomorrow (checked Dec 22, 7:11 AM MST). NWS Winter Weather Advisory in effect. Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/beaver-creek
-Updated: 2026-12-21
+Updated: 2026-12-22
 
 - Base elevation: 8,100 ft; summit: 11,440 ft. Source: [Beaver Creek: Mountain information](https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail); in season, slopeside Beaver Creek Medical Center
-- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 21, 7:21 AM MST
-- At fetch: 26°F, wind 15 mph ESE, partly sunny (feels like about 14°F)
-- Lowest NWS wind chill, next 48 h: -4°F (5°F to -15°F: shorter day, faces covered)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 20 at 10:12PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO; Flash Flood Watch: Flash Flood Watch issued December 18 at 4:44PM MST until December 21 at 6:00PM MST by NWS Grand Junction CO
+- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 22, 7:11 AM MST
+- At fetch: 10°F, wind 5 mph WNW, snow showers likely (feels like about 1°F)
+- Lowest NWS wind chill, next 48 h: -18°F (Below -15°F: indoor day for young kids)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 21 at 10:17PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO
 
 ## Altitude first
 The base is 8,100 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -18,14 +18,14 @@ The base is 8,100 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 40°F | Mostly Cloudy then Chance Snow Showers | 15 to 20 mph WSW |
-| Tonight | 10°F | Snow Showers | 5 to 15 mph W |
-| Tuesday | 17°F | Snow Showers Likely | 5 to 10 mph NW |
-| Tuesday Night | -1°F | Chance Snow Showers | 0 to 10 mph NW |
+| Today | 16°F | Snow Showers Likely | 5 to 10 mph NW |
+| Tonight | -2°F | Chance Snow Showers | 0 to 10 mph NE |
 | Wednesday | 8°F | Chance Snow Showers | 0 to 15 mph WNW |
-| Wednesday Night | -7°F | Slight Chance Snow Showers then Mostly Cloudy | 5 to 10 mph WSW |
-| Thursday | 21°F | Mostly Sunny | 5 to 10 mph SW |
-| Thursday Night | 6°F | Partly Cloudy | 5 mph S |
+| Wednesday Night | -6°F | Mostly Cloudy | 5 to 10 mph WSW |
+| Thursday | 22°F | Mostly Sunny | 5 to 10 mph SW |
+| Thursday Night | 7°F | Partly Cloudy | 5 mph S |
+| Christmas Day | 30°F | Mostly Sunny then Chance Snow Showers | 5 to 10 mph WSW |
+| Friday Night | 12°F | Chance Snow Showers | 0 to 5 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6042&lon=-106.5165
 
