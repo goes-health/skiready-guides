@@ -1,28 +1,28 @@
 # Park City today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -6°F, around 8:00 AM tomorrow (checked Dec 22, 7:11 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -4°F, around 8:00 AM today (checked Dec 23, 7:13 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 22, 7:11 AM MST
-- At fetch: 10°F, wind 2 mph W, chance light snow (feels like about 10°F)
-- Lowest NWS wind chill, next 48 h: -6°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 23, 7:13 AM MST
+- At fetch: 5°F, wind 3 mph NW, mostly sunny (feels like about 5°F)
+- Lowest NWS wind chill, next 48 h: -4°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 20°F | Light Snow | 2 to 10 mph NW |
-| Tonight | 1°F | Chance Light Snow then Partly Cloudy | 3 to 7 mph NW |
-| Wednesday | 16°F | Mostly Sunny | 6 mph W |
-| Wednesday Night | 2°F | Mostly Clear | 3 mph SW |
-| Thursday | 32°F | Mostly Sunny | 5 mph S |
+| Today | 16°F | Sunny | 3 to 7 mph NW |
+| Tonight | 2°F | Mostly Clear | 3 mph WSW |
+| Thursday | 31°F | Mostly Sunny | 5 mph S |
 | Thursday Night | 19°F | Mostly Cloudy then Slight Chance Light Snow | 5 to 10 mph S |
-| Christmas Day | 34°F | Light Snow Likely | 5 to 9 mph SSW |
-| Friday Night | 16°F | Chance Light Snow | 5 to 8 mph SW |
+| Christmas Day | 33°F | Light Snow Likely | 5 to 10 mph SW |
+| Friday Night | 16°F | Light Snow Likely | 2 to 6 mph SW |
+| Saturday | 35°F | Mostly Sunny | 1 to 7 mph SSW |
+| Saturday Night | 20°F | Light Snow Likely | 7 to 15 mph S |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 

@@ -1,16 +1,16 @@
 # Vail today: wind chill and kids' cold check
 
-> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -17°F, around 7:00 PM tomorrow (checked Dec 22, 7:11 AM MST). NWS Winter Weather Advisory in effect. Below -15°F, pediatric guidance says to avoid outdoor play.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -22°F, around 1:00 AM tomorrow (checked Dec 23, 7:13 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/vail
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 22, 7:11 AM MST
-- At fetch: 10°F, wind 5 mph NNW, snow showers (feels like about 1°F)
-- Lowest NWS wind chill, next 48 h: -17°F (Below -15°F: indoor day for young kids)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 21 at 10:17PM MST until December 22 at 5:00PM MST by NWS Grand Junction CO
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 23, 7:13 AM MST
+- At fetch: 0°F, wind 5 mph WSW, chance snow showers (feels like about -11°F)
+- Lowest NWS wind chill, next 48 h: -22°F (Below -15°F: indoor day for young kids)
+- Active NWS alerts: none
 
 ## Altitude first
 The base is 8,120 ft. If you can, spend a night around Denver first; make day one short; watch for headache, nausea, poor appetite, fussiness or poor sleep in the first 24 hours ([Children's Colorado](https://www.childrenscolorado.org/just-ask-childrens/articles/altitude-sickness/), [CDC](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)).
@@ -18,14 +18,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 16°F | Snow Showers | 5 to 10 mph NW |
-| Tonight | -2°F | Chance Snow Showers | 0 to 5 mph WNW |
-| Wednesday | 8°F | Chance Snow Showers | 0 to 10 mph WNW |
-| Wednesday Night | -6°F | Slight Chance Snow Showers then Mostly Cloudy | 5 to 10 mph W |
-| Thursday | 21°F | Mostly Sunny | 5 mph WSW |
-| Thursday Night | 7°F | Partly Cloudy | 0 to 5 mph SSW |
-| Christmas Day | 30°F | Mostly Sunny then Chance Snow Showers | 5 mph SW |
-| Friday Night | 11°F | Snow Showers Likely | 0 to 5 mph WSW |
+| Today | 7°F | Chance Snow Showers | 5 to 15 mph WNW |
+| Tonight | -8°F | Mostly Cloudy | 5 to 10 mph W |
+| Thursday | 24°F | Partly Sunny | 5 to 10 mph WSW |
+| Thursday Night | 8°F | Partly Cloudy | 0 to 5 mph S |
+| Christmas Day | 34°F | Mostly Sunny then Chance Snow Showers | 0 to 5 mph SW |
+| Friday Night | 13°F | Snow Showers Likely | 0 to 5 mph WSW |
+| Saturday | 25°F | Chance Snow Showers then Partly Sunny | 0 to 5 mph W |
+| Saturday Night | 5°F | Partly Cloudy | 0 to 5 mph S |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 
