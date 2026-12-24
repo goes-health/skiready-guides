@@ -1,15 +1,15 @@
 # Winter Park today: wind chill and kids' cold check
 
-> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -30°F, around 1:00 AM tomorrow (checked Dec 23, 7:13 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -28°F (checked Dec 24, 7:17 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/winter-park
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 - Base elevation: 9,000 ft; summit: 12,060 ft (summit of the Mary Jane and Parsenn Bowl terrain; 3,060 ft vertical rise). Source: [Winter Park Resort: Mountain Stats](https://www.winterparkresort.com/the-mountain/mountain-information/statistics)
 - Nearest hospital: Middle Park Health Fraser Campus (31 Telemark Dr., Fraser; 24/7 emergency department, Level IV trauma); Middle Park Health Granby has a COPPER pediatric emergency designation
-- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 23, 7:13 AM MST
-- At fetch: -4°F, wind 5 mph WNW, chance snow showers (feels like about -15°F)
-- Lowest NWS wind chill, next 48 h: -30°F (Below -15°F: indoor day for young kids)
+- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 24, 7:17 AM MST
+- At fetch: 3°F, wind 33 mph W, mostly cloudy (feels like about -23°F)
+- Lowest NWS wind chill, next 48 h: -28°F (Below -15°F: indoor day for young kids)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,000 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 2°F | Chance Snow Showers | 5 to 16 mph WNW |
-| Tonight | -10°F | Slight Chance Snow Showers then Mostly Cloudy | 16 mph W |
-| Thursday | 16°F | Partly Sunny | 16 to 20 mph W |
-| Thursday Night | 8°F | Partly Cloudy | 10 to 20 mph W |
-| Christmas Day | 29°F | Mostly Sunny then Chance Light Snow | 7 to 10 mph W |
-| Friday Night | 8°F | Chance Light Snow | 8 mph W |
-| Saturday | 18°F | Chance Light Snow then Mostly Sunny | 8 to 13 mph W |
-| Saturday Night | 4°F | Partly Cloudy | 5 to 9 mph WSW |
+| Today | 17°F | Partly Sunny | 18 to 33 mph W |
+| Tonight | 8°F | Partly Cloudy | 14 to 23 mph W |
+| Christmas Day | 30°F | Sunny then Chance Light Snow | 7 to 13 mph W |
+| Friday Night | 10°F | Chance Light Snow | 8 mph W |
+| Saturday | 22°F | Chance Light Snow then Mostly Sunny | 7 to 12 mph W |
+| Saturday Night | 8°F | Mostly Clear | 7 mph WSW |
+| Sunday | 24°F | Chance Light Snow | 7 to 15 mph W |
+| Sunday Night | 4°F | Chance Light Snow then Partly Cloudy | 7 to 15 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.8868&lon=-105.7625
 

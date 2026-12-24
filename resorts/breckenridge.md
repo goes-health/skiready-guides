@@ -1,15 +1,15 @@
 # Breckenridge today: wind chill and kids' cold check
 
-> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -33°F, around 4:00 AM tomorrow (checked Dec 23, 7:13 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -30°F (checked Dec 24, 7:17 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 23, 7:13 AM MST
-- At fetch: -7°F, wind 6 mph WNW, slight chance snow showers (feels like about -20°F)
-- Lowest NWS wind chill, next 48 h: -33°F (Below -15°F: indoor day for young kids)
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 24, 7:17 AM MST
+- At fetch: 0°F, wind 17 mph W, partly sunny (feels like about -21°F)
+- Lowest NWS wind chill, next 48 h: -30°F (Below -15°F: indoor day for young kids)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,600 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 2°F | Chance Snow Showers | 6 to 17 mph WNW |
-| Tonight | -12°F | Slight Chance Snow Showers then Mostly Cloudy | 17 mph W |
-| Thursday | 21°F | Mostly Sunny | 18 mph WNW |
-| Thursday Night | 6°F | Mostly Clear | 12 to 16 mph W |
-| Christmas Day | 35°F | Mostly Sunny then Chance Light Snow | 8 to 12 mph W |
-| Friday Night | 7°F | Chance Light Snow | 8 to 12 mph W |
-| Saturday | 23°F | Chance Light Snow then Mostly Sunny | 8 to 13 mph WNW |
-| Saturday Night | 2°F | Mostly Clear | 5 to 8 mph WSW |
+| Today | 21°F | Patchy Blowing Snow | 12 to 17 mph W |
+| Tonight | 6°F | Partly Cloudy | 2 to 10 mph SW |
+| Christmas Day | 34°F | Sunny then Chance Light Snow | 8 to 12 mph WSW |
+| Friday Night | 8°F | Chance Light Snow | 7 to 13 mph W |
+| Saturday | 26°F | Slight Chance Light Snow then Mostly Sunny | 5 to 13 mph WNW |
+| Saturday Night | 5°F | Mostly Clear | 7 mph WSW |
+| Sunday | 29°F | Chance Light Snow | 7 to 15 mph W |
+| Sunday Night | 1°F | Chance Light Snow then Partly Cloudy | 8 to 16 mph WNW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07
 

@@ -3,7 +3,7 @@
 > How to keep kids' cheeks, noses and chins covered on windy chairlift rides: a balaclava or neck tube that tucks under the goggles, goggles that meet the helmet, a spare dry face layer, a 10-second face check at the top of each lift, and shorter laps on cold days. Based on SickKids, CDC, Canadian Paediatric Society, AAP and NWS guidance.
 
 Source page: https://skiready.goes.health/guides/chairlift-wind-kids-face-protection
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 Chairlift rides are the windiest minutes of a ski day, and kids' faces take most of it. Pull a balaclava or neck tube up over the nose and chin, set the goggles on top so no skin shows between them, and check cheeks at the top of every lift. On cold days, shorter laps and a lodge break keep the day fun.
 

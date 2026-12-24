@@ -1,15 +1,15 @@
 # Keystone today: wind chill and kids' cold check
 
-> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -29°F, around 4:00 AM tomorrow (checked Dec 23, 7:13 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
+> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -27°F (checked Dec 24, 7:17 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
 
 Source page: https://skiready.goes.health/resorts/keystone
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 23, 7:13 AM MST
-- At fetch: -6°F, wind 5 mph W, chance snow showers (feels like about -18°F)
-- Lowest NWS wind chill, next 48 h: -29°F (Below -15°F: indoor day for young kids)
+- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 24, 7:17 AM MST
+- At fetch: 4°F, wind 23 mph W, partly sunny (feels like about -18°F)
+- Lowest NWS wind chill, next 48 h: -27°F (Below -15°F: indoor day for young kids)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,280 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 3°F | Chance Snow Showers | 5 to 15 mph W |
-| Tonight | -10°F | Chance Snow Showers then Mostly Cloudy | 15 mph W |
-| Thursday | 21°F | Mostly Sunny | 15 mph WNW |
-| Thursday Night | 6°F | Partly Cloudy | 13 mph W |
-| Christmas Day | 35°F | Mostly Sunny then Chance Light Snow | 6 to 9 mph W |
-| Friday Night | 8°F | Chance Light Snow | 6 to 9 mph W |
-| Saturday | 24°F | Chance Light Snow then Mostly Sunny | 6 to 12 mph WNW |
-| Saturday Night | 2°F | Mostly Clear | 6 mph WSW |
+| Today | 22°F | Mostly Sunny | 12 to 23 mph W |
+| Tonight | 6°F | Partly Cloudy | 10 mph W |
+| Christmas Day | 34°F | Sunny then Slight Chance Light Snow | 6 to 9 mph WSW |
+| Friday Night | 9°F | Chance Light Snow | 6 to 10 mph W |
+| Saturday | 27°F | Slight Chance Light Snow then Mostly Sunny | 3 to 10 mph W |
+| Saturday Night | 6°F | Mostly Clear | 3 to 7 mph SW |
+| Sunday | 29°F | Chance Light Snow | 6 to 13 mph W |
+| Sunday Night | 1°F | Chance Light Snow then Partly Cloudy | 7 to 13 mph WNW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.605&lon=-105.944
 
