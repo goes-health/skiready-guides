@@ -1,15 +1,15 @@
 # Beaver Creek today: wind chill and kids' cold check
 
-> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -16°F (checked Dec 24, 7:17 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -1°F (checked Dec 25, 7:18 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/beaver-creek
-Updated: 2026-12-24
+Updated: 2026-12-25
 
 - Base elevation: 8,100 ft; summit: 11,440 ft. Source: [Beaver Creek: Mountain information](https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail); in season, slopeside Beaver Creek Medical Center
-- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 24, 7:17 AM MST
-- At fetch: 0°F, wind 5 mph W, mostly cloudy (feels like about -11°F)
-- Lowest NWS wind chill, next 48 h: -16°F (Below -15°F: indoor day for young kids)
+- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 25, 7:18 AM MST
+- At fetch: 9°F, wind 5 mph ESE, sunny (feels like about 0°F)
+- Lowest NWS wind chill, next 48 h: -1°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,100 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 24°F | Mostly Sunny | 5 to 10 mph W |
-| Tonight | 8°F | Mostly Clear | 5 mph S |
-| Christmas Day | 34°F | Mostly Sunny then Chance Snow Showers | 5 to 10 mph SW |
-| Friday Night | 15°F | Snow Showers Likely | 0 to 5 mph WSW |
-| Saturday | 27°F | Mostly Sunny | 5 mph WSW |
-| Saturday Night | 9°F | Partly Cloudy then Slight Chance Snow Showers | 5 to 10 mph SSE |
-| Sunday | 29°F | Chance Snow Showers | 5 to 10 mph SW |
-| Sunday Night | 5°F | Chance Snow Showers then Partly Cloudy | 5 mph SW |
+| Christmas Day | 33°F | Mostly Sunny | 5 to 10 mph NW |
+| Tonight | 15°F | Snow Showers Likely | 5 mph W |
+| Saturday | 30°F | Sunny | 0 to 5 mph WSW |
+| Saturday Night | 14°F | Partly Cloudy then Chance Snow Showers | 5 to 10 mph SSE |
+| Sunday | 30°F | Snow Showers Likely | 5 to 10 mph SW |
+| Sunday Night | 6°F | Chance Snow Showers then Partly Cloudy | 5 mph SSW |
+| Monday | 33°F | Sunny | 0 to 5 mph SW |
+| Monday Night | 13°F | Partly Cloudy | 5 to 10 mph SSE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6042&lon=-106.5165
 

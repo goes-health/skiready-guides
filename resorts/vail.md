@@ -1,15 +1,15 @@
 # Vail today: wind chill and kids' cold check
 
-> Too cold for young kids today: make it an indoor day. The lowest NWS wind chill at the base in the next 48 hours is -21°F (checked Dec 24, 7:17 AM MST). Below -15°F, pediatric guidance says to avoid outdoor play.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F (checked Dec 25, 7:18 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/vail
-Updated: 2026-12-24
+Updated: 2026-12-25
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 24, 7:17 AM MST
-- At fetch: -1°F, wind 5 mph W, mostly cloudy (feels like about -12°F)
-- Lowest NWS wind chill, next 48 h: -21°F (Below -15°F: indoor day for young kids)
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 25, 7:18 AM MST
+- At fetch: 9°F, wind calm, sunny (feels like about 9°F)
+- Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 24°F | Mostly Sunny | 5 to 10 mph W |
-| Tonight | 8°F | Mostly Clear | 5 mph W |
-| Christmas Day | 36°F | Mostly Sunny then Chance Snow Showers | 0 to 5 mph SW |
-| Friday Night | 14°F | Snow Showers | 0 to 5 mph W |
-| Saturday | 28°F | Slight Chance Snow Showers then Mostly Sunny | 0 to 5 mph WSW |
-| Saturday Night | 8°F | Partly Cloudy then Slight Chance Snow Showers | 0 to 5 mph S |
-| Sunday | 28°F | Chance Snow Showers | 5 mph WSW |
-| Sunday Night | 4°F | Chance Snow Showers then Partly Cloudy | 0 to 5 mph SW |
+| Christmas Day | 32°F | Mostly Sunny | 0 to 5 mph NNW |
+| Tonight | 15°F | Snow Showers | 0 to 5 mph W |
+| Saturday | 29°F | Mostly Sunny | 0 to 5 mph WSW |
+| Saturday Night | 12°F | Partly Cloudy then Snow Showers Likely | 0 to 5 mph SSE |
+| Sunday | 30°F | Snow Showers | 0 to 5 mph WSW |
+| Sunday Night | 6°F | Chance Snow Showers then Partly Cloudy | 0 to 5 mph WSW |
+| Monday | 34°F | Sunny | 0 mph  |
+| Monday Night | 12°F | Partly Cloudy | 0 to 5 mph SSE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 
