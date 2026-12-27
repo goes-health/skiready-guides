@@ -1,15 +1,15 @@
 # Copper Mountain today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -12°F, around 5:00 AM on Monday (checked Dec 26, 7:08 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -8°F, around 3:00 AM tomorrow (checked Dec 27, 7:12 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/copper-mountain
-Updated: 2026-12-26
+Updated: 2026-12-27
 
 - Base elevation: 9,712 ft; summit: 12,441 ft (top of in-bounds terrain; highest lift about 12,313 ft). Source: [Copper Mountain Resort: Winter mountain stats](https://www.coppercolorado.com/the-mountain/mountain-safety-stats/winter-mountain-stats/)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco, 24/7 Level III trauma); in season, CommonSpirit Emergency & Urgent Care Copper in Center Village
-- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 26, 7:08 AM MST
-- At fetch: 10°F, wind 18 mph WNW, slight chance light snow (feels like about -8°F)
-- Lowest NWS wind chill, next 48 h: -12°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 27, 7:12 AM MST
+- At fetch: 14°F, wind 7 mph SW, mostly sunny (feels like about 4°F)
+- Lowest NWS wind chill, next 48 h: -8°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,712 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 23°F | Slight Chance Light Snow then Mostly Sunny | 6 to 18 mph W |
-| Tonight | 9°F | Mostly Clear | 8 to 12 mph SSW |
-| Sunday | 26°F | Chance Light Snow | 7 to 14 mph W |
-| Sunday Night | 0°F | Partly Cloudy | 6 to 14 mph WNW |
-| Monday | 29°F | Sunny | 3 to 7 mph W |
-| Monday Night | 10°F | Partly Cloudy | 5 mph SSW |
-| Tuesday | 34°F | Partly Sunny | 3 to 8 mph SW |
-| Tuesday Night | 9°F | Partly Cloudy | 10 mph WSW |
+| Today | 27°F | Chance Light Snow | 7 to 13 mph WSW |
+| Tonight | 2°F | Mostly Clear | 3 to 10 mph W |
+| Monday | 31°F | Sunny | 2 to 7 mph W |
+| Monday Night | 9°F | Partly Cloudy | 5 mph SSW |
+| Tuesday | 32°F | Mostly Sunny | 5 to 8 mph SW |
+| Tuesday Night | 6°F | Partly Cloudy | 5 mph WSW |
+| Wednesday | 32°F | Mostly Sunny | 5 to 9 mph WSW |
+| Wednesday Night | 14°F | Mostly Cloudy | 9 mph WSW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.5022&lon=-106.1511
 
