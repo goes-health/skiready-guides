@@ -1,28 +1,28 @@
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 11°F, around 8:00 AM tomorrow (checked Dec 27, 7:12 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 13°F, around 6:00 AM tomorrow (checked Dec 28, 7:24 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 27, 7:12 AM MST
-- At fetch: 25°F, wind 3 mph SSE, slight chance light snow (feels like about 25°F)
-- Lowest NWS wind chill, next 48 h: 11°F (Above 5°F: normal winter day)
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 28, 7:24 AM MST
+- At fetch: 19°F, wind 3 mph SSE, sunny (feels like about 19°F)
+- Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 35°F | Slight Chance Light Snow then Mostly Sunny | 3 mph S |
-| Tonight | 16°F | Mostly Clear | 3 mph SSE |
-| Monday | 40°F | Partly Sunny | 3 to 13 mph SSE |
-| Monday Night | 22°F | Mostly Cloudy | 9 to 16 mph SE |
-| Tuesday | 36°F | Partly Sunny | 5 to 9 mph SSE |
-| Tuesday Night | 20°F | Partly Cloudy then Chance Light Snow | 5 to 9 mph S |
-| Wednesday | 39°F | Chance Light Snow | 9 to 13 mph SSE |
-| Wednesday Night | 31°F | Chance Light Snow | 13 to 20 mph SSE |
+| Today | 41°F | Mostly Sunny | 3 to 12 mph SSE |
+| Tonight | 22°F | Mostly Cloudy | 9 to 13 mph SSE |
+| Tuesday | 38°F | Partly Sunny | 9 mph SSE |
+| Tuesday Night | 22°F | Partly Cloudy then Light Snow Likely | 10 mph SSE |
+| Wednesday | 37°F | Light Snow Likely | 10 to 16 mph S |
+| Wednesday Night | 30°F | Light Snow | 12 to 17 mph S |
+| Thursday | 40°F | Light Snow | 9 to 13 mph SSE |
+| Thursday Night | 31°F | Light Snow Likely | 12 to 17 mph SSE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 

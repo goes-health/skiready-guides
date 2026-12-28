@@ -1,15 +1,15 @@
 # Copper Mountain today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -8°F, around 3:00 AM tomorrow (checked Dec 27, 7:12 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -7°F (checked Dec 28, 7:24 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/copper-mountain
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 - Base elevation: 9,712 ft; summit: 12,441 ft (top of in-bounds terrain; highest lift about 12,313 ft). Source: [Copper Mountain Resort: Winter mountain stats](https://www.coppercolorado.com/the-mountain/mountain-safety-stats/winter-mountain-stats/)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco, 24/7 Level III trauma); in season, CommonSpirit Emergency & Urgent Care Copper in Center Village
-- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 27, 7:12 AM MST
-- At fetch: 14°F, wind 7 mph SW, mostly sunny (feels like about 4°F)
-- Lowest NWS wind chill, next 48 h: -8°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.5022,-106.1511 (Copper Mountain, CO; grid elevation 9,800 ft), fetched Dec 28, 7:24 AM MST
+- At fetch: 4°F, wind 5 mph SW, sunny (feels like about -6°F)
+- Lowest NWS wind chill, next 48 h: -7°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,712 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 27°F | Chance Light Snow | 7 to 13 mph WSW |
-| Tonight | 2°F | Mostly Clear | 3 to 10 mph W |
-| Monday | 31°F | Sunny | 2 to 7 mph W |
-| Monday Night | 9°F | Partly Cloudy | 5 mph SSW |
-| Tuesday | 32°F | Mostly Sunny | 5 to 8 mph SW |
-| Tuesday Night | 6°F | Partly Cloudy | 5 mph WSW |
-| Wednesday | 32°F | Mostly Sunny | 5 to 9 mph WSW |
-| Wednesday Night | 14°F | Mostly Cloudy | 9 mph WSW |
+| Today | 29°F | Sunny | 2 to 6 mph W |
+| Tonight | 11°F | Mostly Cloudy | 2 to 6 mph S |
+| Tuesday | 31°F | Mostly Cloudy | 3 to 7 mph WSW |
+| Tuesday Night | 6°F | Partly Cloudy | 6 mph WSW |
+| Wednesday | 31°F | Mostly Sunny | 5 to 9 mph WSW |
+| Wednesday Night | 15°F | Mostly Cloudy | 7 mph WSW |
+| Thursday | 35°F | Partly Sunny | 5 to 8 mph WSW |
+| Thursday Night | 14°F | Partly Cloudy | 8 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.5022&lon=-106.1511
 

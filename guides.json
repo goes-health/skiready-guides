@@ -601,6 +601,12 @@
    "name": "Winter Park Resort",
    "url": "https://skiready.goes.health/resorts/winter-park",
    "markdown": "https://skiready.goes.health/resorts/winter-park.md"
+  },
+  {
+   "slug": "aspen-snowmass",
+   "name": "Aspen Snowmass",
+   "url": "https://skiready.goes.health/resorts/aspen-snowmass",
+   "markdown": "https://skiready.goes.health/resorts/aspen-snowmass.md"
   }
  ],
  "goes_app": {
@@ -613,5 +619,5 @@
   "pricing": "Free to download. GOES+ is $5.99/month or $35.99/year after a 7-day free trial; renews automatically unless canceled.",
   "line": "When signal drops, GOES steps in."
  },
- "upcoming": 24
+ "upcoming": 23
 }
