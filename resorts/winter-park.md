@@ -1,15 +1,15 @@
 # Winter Park today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F (checked Dec 28, 7:24 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 4°F, around 8:00 AM tomorrow (checked Dec 29, 7:19 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/winter-park
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 - Base elevation: 9,000 ft; summit: 12,060 ft (summit of the Mary Jane and Parsenn Bowl terrain; 3,060 ft vertical rise). Source: [Winter Park Resort: Mountain Stats](https://www.winterparkresort.com/the-mountain/mountain-information/statistics)
 - Nearest hospital: Middle Park Health Fraser Campus (31 Telemark Dr., Fraser; 24/7 emergency department, Level IV trauma); Middle Park Health Granby has a COPPER pediatric emergency designation
-- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 28, 7:24 AM MST
-- At fetch: 8°F, wind 6 mph W, sunny (feels like about -2°F)
-- Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 29, 7:19 AM MST
+- At fetch: 14°F, wind 3 mph S, mostly cloudy (feels like about 14°F)
+- Lowest NWS wind chill, next 48 h: 4°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,000 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 28°F | Sunny | 7 mph WNW |
-| Tonight | 13°F | Mostly Cloudy | 5 mph SW |
-| Tuesday | 32°F | Mostly Cloudy | 1 to 6 mph WSW |
-| Tuesday Night | 10°F | Partly Cloudy | 6 mph W |
-| Wednesday | 30°F | Mostly Sunny | 5 to 9 mph W |
-| Wednesday Night | 17°F | Partly Cloudy | 8 mph W |
-| Thursday | 35°F | Partly Sunny | 6 mph W |
-| Thursday Night | 18°F | Partly Cloudy | 3 mph WSW |
+| Today | 32°F | Mostly Cloudy | 1 to 6 mph W |
+| Tonight | 11°F | Partly Cloudy | 3 mph WSW |
+| Wednesday | 33°F | Mostly Sunny | 3 to 9 mph WNW |
+| Wednesday Night | 19°F | Partly Cloudy | 5 to 8 mph W |
+| Thursday | 36°F | Mostly Sunny | 7 mph W |
+| Thursday Night | 17°F | Partly Cloudy | 5 mph W |
+| New Year's Day | 40°F | Mostly Sunny | 3 mph SW |
+| Friday Night | 22°F | Partly Cloudy | 5 mph SSW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.8868&lon=-105.7625
 

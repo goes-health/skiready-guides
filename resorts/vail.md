@@ -1,15 +1,15 @@
 # Vail today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 2°F, around 8:00 AM today (checked Dec 28, 7:24 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 3°F, around 8:00 AM tomorrow (checked Dec 29, 7:19 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/vail
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 28, 7:24 AM MST
-- At fetch: 8°F, wind calm, sunny (feels like about 8°F)
-- Lowest NWS wind chill, next 48 h: 2°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 29, 7:19 AM MST
+- At fetch: 18°F, wind 5 mph E, mostly cloudy (feels like about 11°F)
+- Lowest NWS wind chill, next 48 h: 3°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 34°F | Sunny | 0 to 5 mph S |
-| Tonight | 12°F | Mostly Cloudy | 0 to 5 mph E |
-| Tuesday | 36°F | Mostly Cloudy | 0 to 5 mph SW |
-| Tuesday Night | 10°F | Partly Cloudy | 0 mph  |
-| Wednesday | 35°F | Partly Sunny | 0 to 5 mph SW |
-| Wednesday Night | 18°F | Mostly Cloudy | 0 mph  |
-| Thursday | 40°F | Partly Sunny | 0 to 5 mph SW |
-| Thursday Night | 18°F | Partly Cloudy | 0 to 5 mph S |
+| Today | 34°F | Mostly Cloudy | 0 to 5 mph SSW |
+| Tonight | 10°F | Partly Cloudy | 0 mph  |
+| Wednesday | 35°F | Mostly Sunny | 0 to 5 mph SW |
+| Wednesday Night | 18°F | Mostly Cloudy | 0 to 5 mph S |
+| Thursday | 39°F | Partly Sunny | 0 to 5 mph SW |
+| Thursday Night | 18°F | Partly Cloudy | 0 to 5 mph SSE |
+| New Year's Day | 46°F | Mostly Sunny | 0 to 5 mph S |
+| Friday Night | 23°F | Partly Cloudy | 5 to 10 mph SE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 

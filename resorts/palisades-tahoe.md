@@ -1,28 +1,28 @@
 # Palisades Tahoe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 11°F, around 7:00 AM tomorrow (checked Dec 28, 6:24 AM PST). NWS Winter Storm Watch in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 13°F (checked Dec 29, 6:19 AM PST). NWS Blizzard Warning in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/palisades-tahoe
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 - Base elevation: 6,200 ft; summit: 9,050 ft. Source: [Palisades Tahoe: Mountain statistics](https://www.palisadestahoe.com/footer/mountain-statistics)
 - Nearest hospital: Tahoe Forest Hospital (Truckee)
-- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 28, 7:24 AM MST
-- At fetch: 26°F, wind 10 mph S, partly sunny (feels like about 16°F)
-- Lowest NWS wind chill, next 48 h: 11°F (Above 5°F: normal winter day)
-- Active NWS alerts: Winter Storm Watch: Winter Storm Watch issued December 27 at 11:55AM PST until January 2 at 4:00AM PST by NWS Reno NV; Winter Weather Advisory: Winter Weather Advisory issued December 27 at 11:55AM PST until December 29 at 4:00AM PST by NWS Reno NV
+- NWS point 39.1968,-120.2354 (Sunnyside-Tahoe City, CA; grid elevation 6,283 ft), fetched Dec 29, 7:19 AM MST
+- At fetch: 27°F, wind 15 mph S, chance light snow (feels like about 15°F)
+- Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
+- Active NWS alerts: Blizzard Warning: Blizzard Warning issued December 29 at 1:22AM PST until January 2 at 4:00AM PST by NWS Reno NV; Avalanche Watch: Avalanche Watch issued December 28 at 3:20PM PST by NWS Reno NV
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Overnight | 21°F | Mostly Cloudy | 10 mph S |
-| Monday | 41°F | Mostly Sunny then Light Snow Likely | 10 to 15 mph S |
-| Monday Night | 23°F | Snow | 10 to 15 mph SW |
-| Tuesday | 33°F | Heavy Snow | 15 mph SW |
-| Tuesday Night | 26°F | Heavy Snow | 15 to 25 mph S |
-| Wednesday | 35°F | Heavy Snow | 15 to 25 mph SW |
-| Wednesday Night | 26°F | Heavy Snow | 15 to 20 mph SW |
-| Thursday | 35°F | Snow Showers then Heavy Snow | 10 to 20 mph S |
+| Today | 34°F | Snow | 15 to 20 mph SW |
+| Tonight | 27°F | Heavy Snow | 20 to 30 mph S |
+| Wednesday | 36°F | Snow Showers | 15 to 30 mph SW |
+| Wednesday Night | 24°F | Snow Showers then Heavy Snow | 15 to 20 mph SW |
+| Thursday | 33°F | Snow | 5 to 20 mph SW |
+| Thursday Night | 24°F | Snow | 5 mph S |
+| New Year's Day | 34°F | Snow | 5 mph SE |
+| Friday Night | 22°F | Light Snow | 5 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354
 

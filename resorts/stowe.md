@@ -1,28 +1,28 @@
 # Stowe today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 7°F, around 9:00 AM on Wednesday (checked Dec 28, 9:24 AM EST). NWS Winter Weather Advisory in effect. Keep faces covered on the lift and check cheeks and fingers at breaks.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -2°F, around 8:00 PM tomorrow (checked Dec 29, 9:19 AM EST). NWS Winter Weather Advisory in effect. At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/stowe
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 28, 7:24 AM MST
-- At fetch: 30°F, wind 7 mph E, slight chance light snow (feels like about 23°F)
-- Lowest NWS wind chill, next 48 h: 7°F (Above 5°F: normal winter day)
-- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 28 at 1:30AM EST until December 29 at 7:00PM EST by NWS Burlington VT
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 29, 7:19 AM MST
+- At fetch: 27°F, wind 21 mph N, light snow (feels like about 13°F)
+- Lowest NWS wind chill, next 48 h: -2°F (5°F to -15°F: shorter day, faces covered)
+- Active NWS alerts: Winter Weather Advisory: Winter Weather Advisory issued December 29 at 1:29AM EST until December 29 at 7:00PM EST by NWS Burlington VT
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 35°F | Heavy Snow | 6 to 20 mph NE |
-| Tonight | 26°F | Heavy Snow | 23 to 29 mph NE |
-| Tuesday | 28°F | Light Snow | 13 to 22 mph N |
-| Tuesday Night | 19°F | Chance Light Snow then Snow Showers | 7 to 13 mph NW |
-| Wednesday | 20°F | Snow Showers | 10 to 16 mph NW |
-| Wednesday Night | 12°F | Snow Showers Likely then Slight Chance Light Snow | 10 to 17 mph W |
-| Thursday | 19°F | Partly Sunny | 5 to 10 mph W |
-| Thursday Night | 12°F | Mostly Cloudy | 7 mph W |
+| Today | 29°F | Light Snow | 15 to 21 mph N |
+| Tonight | 17°F | Light Snow | 9 to 13 mph NW |
+| Wednesday | 19°F | Light Snow | 13 to 16 mph NW |
+| Wednesday Night | 11°F | Mostly Cloudy | 8 to 16 mph NW |
+| Thursday | 17°F | Mostly Sunny | 3 to 7 mph NW |
+| Thursday Night | 11°F | Partly Cloudy | 3 mph E |
+| New Year's Day | 21°F | Partly Sunny | 2 mph W |
+| Friday Night | 11°F | Mostly Cloudy | 6 mph N |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 

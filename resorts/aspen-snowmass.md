@@ -1,15 +1,15 @@
 # Aspen Snowmass today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -1°F (checked Dec 28, 7:24 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 3°F (checked Dec 29, 7:19 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/aspen-snowmass
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 - Base elevation: 8,110 ft; summit: 12,510 ft (Snowmass mountain, one of four Aspen Snowmass mountains; the same official stats list Aspen Mountain 7,945 / 11,262 ft, Aspen Highlands 8,040 / 12,392 ft, and Buttermilk 7,870 / 9,900 ft). Source: [Aspen Snowmass: Mountain Stats (2025-26)](https://www.aspensnowmass.com/-/media/aspen-snowmass/documents/pdfs/25-26/aspen-snowmass-mountain-stats.pdf)
 - Nearest hospital: Aspen Valley Health Emergency Department (401 Castle Creek Road, Aspen; open 24 hours, Level III trauma center). The Snowmass Clinic (77 Wood Rd, Suite N200, Snowmass Village) is a walk-in clinic open 7 days a week, 8:30 am to 4:30 pm, for non-life-threatening injuries and illness
-- NWS point 39.2097,-106.9479 (Snowmass Village, CO; grid elevation 8,652 ft), fetched Dec 28, 7:24 AM MST
-- At fetch: 10°F, wind 5 mph SSE, sunny (feels like about 1°F)
-- Lowest NWS wind chill, next 48 h: -1°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.2097,-106.9479 (Snowmass Village, CO; grid elevation 8,652 ft), fetched Dec 29, 7:19 AM MST
+- At fetch: 18°F, wind 5 mph S, mostly cloudy (feels like about 11°F)
+- Lowest NWS wind chill, next 48 h: 3°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,110 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 34°F | Sunny | 0 to 5 mph S |
-| Tonight | 19°F | Mostly Cloudy | 5 mph SSE |
-| Tuesday | 36°F | Mostly Cloudy | 0 to 10 mph SSW |
-| Tuesday Night | 15°F | Partly Cloudy | 5 mph S |
-| Wednesday | 34°F | Slight Chance Snow Showers | 5 mph SW |
-| Wednesday Night | 23°F | Chance Snow Showers | 5 mph SSW |
-| Thursday | 39°F | Chance Snow Showers | 0 to 5 mph SW |
-| Thursday Night | 24°F | Mostly Cloudy | 5 to 10 mph S |
+| Today | 36°F | Mostly Cloudy | 0 to 10 mph SSW |
+| Tonight | 15°F | Partly Cloudy | 5 mph S |
+| Wednesday | 36°F | Mostly Sunny | 0 to 5 mph SW |
+| Wednesday Night | 24°F | Mostly Cloudy | 5 mph S |
+| Thursday | 40°F | Partly Sunny then Slight Chance Snow Showers | 5 mph SW |
+| Thursday Night | 24°F | Slight Chance Snow Showers then Mostly Cloudy | 5 to 10 mph S |
+| New Year's Day | 43°F | Mostly Sunny | 5 to 15 mph S |
+| Friday Night | 28°F | Partly Cloudy then Chance Snow Showers | 15 to 20 mph SSE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.2097&lon=-106.9479
 

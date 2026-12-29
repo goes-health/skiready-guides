@@ -1,15 +1,15 @@
 # Beaver Creek today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F (checked Dec 28, 7:24 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 2°F, around 6:00 AM tomorrow (checked Dec 29, 7:19 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/beaver-creek
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 - Base elevation: 8,100 ft; summit: 11,440 ft. Source: [Beaver Creek: Mountain information](https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail); in season, slopeside Beaver Creek Medical Center
-- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 28, 7:24 AM MST
-- At fetch: 8°F, wind 5 mph E, sunny (feels like about -1°F)
-- Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.6042,-106.5165 (Avon, CO; grid elevation 8,314 ft), fetched Dec 29, 7:19 AM MST
+- At fetch: 17°F, wind 5 mph E, mostly cloudy (feels like about 9°F)
+- Lowest NWS wind chill, next 48 h: 2°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,100 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 33°F | Sunny | 0 to 5 mph ENE |
-| Tonight | 14°F | Mostly Cloudy | 5 to 10 mph ESE |
-| Tuesday | 36°F | Mostly Cloudy | 0 to 5 mph WSW |
-| Tuesday Night | 12°F | Partly Cloudy | 5 mph SSE |
-| Wednesday | 35°F | Partly Sunny | 5 mph SW |
+| Today | 34°F | Mostly Cloudy | 0 to 5 mph SSW |
+| Tonight | 11°F | Partly Cloudy | 0 to 5 mph SSW |
+| Wednesday | 35°F | Mostly Sunny | 5 to 10 mph SW |
 | Wednesday Night | 20°F | Mostly Cloudy | 5 mph S |
-| Thursday | 40°F | Partly Sunny | 5 mph SW |
+| Thursday | 40°F | Partly Sunny | 0 to 5 mph SW |
 | Thursday Night | 20°F | Partly Cloudy | 5 mph SSE |
+| New Year's Day | 45°F | Mostly Sunny | 5 to 10 mph S |
+| Friday Night | 25°F | Partly Cloudy | 10 to 15 mph SE |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6042&lon=-106.5165
 
