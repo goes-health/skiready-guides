@@ -1,28 +1,28 @@
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 13°F (checked Dec 29, 7:19 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 20°F (checked Dec 30, 7:19 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 29, 7:19 AM MST
-- At fetch: 25°F, wind 9 mph SSE, mostly cloudy (feels like about 16°F)
-- Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 30, 7:19 AM MST
+- At fetch: 33°F, wind 18 mph S, chance light snow (feels like about 22°F)
+- Lowest NWS wind chill, next 48 h: 20°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 38°F | Mostly Sunny | 7 to 10 mph SSE |
-| Tonight | 24°F | Partly Cloudy then Chance Light Snow | 10 to 16 mph SSE |
-| Wednesday | 39°F | Light Snow Likely | 15 to 18 mph SSE |
-| Wednesday Night | 33°F | Light Snow | 20 mph S |
-| Thursday | 39°F | Light Snow | 8 to 17 mph S |
-| Thursday Night | 31°F | Light Snow | 7 to 10 mph SSE |
-| New Year's Day | 41°F | Chance Light Snow | 7 to 14 mph SSE |
-| Friday Night | 31°F | Light Snow Likely | 14 to 20 mph SE |
+| Today | 40°F | Chance Light Snow | 16 to 20 mph S |
+| Tonight | 33°F | Snow Likely | 20 mph S |
+| Thursday | 39°F | Snow | 8 to 18 mph S |
+| Thursday Night | 32°F | Snow | 3 to 8 mph SSE |
+| New Year's Day | 41°F | Chance Light Snow | 3 to 12 mph SE |
+| Friday Night | 31°F | Light Snow Likely | 12 to 16 mph SE |
+| Saturday | 37°F | Light Snow | 8 to 13 mph S |
+| Saturday Night | 23°F | Light Snow | 5 to 12 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 

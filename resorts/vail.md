@@ -1,15 +1,15 @@
 # Vail today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 3°F, around 8:00 AM tomorrow (checked Dec 29, 7:19 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 9°F (checked Dec 30, 7:19 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/vail
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 - Base elevation: 8,120 ft; summit: 11,570 ft. Source: [Vail Mountain: Mountain info](https://www.vail.com/the-mountain/about-the-mountain/mountain-info.aspx)
 - Nearest hospital: Vail Health Hospital (Vail)
-- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 29, 7:19 AM MST
-- At fetch: 18°F, wind 5 mph E, mostly cloudy (feels like about 11°F)
-- Lowest NWS wind chill, next 48 h: 3°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.6403,-106.3742 (Vail, CO; grid elevation 8,950 ft), fetched Dec 30, 7:19 AM MST
+- At fetch: 16°F, wind 5 mph E, mostly sunny (feels like about 8°F)
+- Lowest NWS wind chill, next 48 h: 9°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 8,120 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 34°F | Mostly Cloudy | 0 to 5 mph SSW |
-| Tonight | 10°F | Partly Cloudy | 0 mph  |
-| Wednesday | 35°F | Mostly Sunny | 0 to 5 mph SW |
-| Wednesday Night | 18°F | Mostly Cloudy | 0 to 5 mph S |
-| Thursday | 39°F | Partly Sunny | 0 to 5 mph SW |
-| Thursday Night | 18°F | Partly Cloudy | 0 to 5 mph SSE |
-| New Year's Day | 46°F | Mostly Sunny | 0 to 5 mph S |
-| Friday Night | 23°F | Partly Cloudy | 5 to 10 mph SE |
+| Today | 38°F | Partly Sunny | 0 to 5 mph NNW |
+| Tonight | 19°F | Partly Cloudy | 0 to 5 mph E |
+| Thursday | 41°F | Mostly Sunny | 0 to 5 mph SW |
+| Thursday Night | 19°F | Mostly Cloudy | 0 to 5 mph S |
+| New Year's Day | 45°F | Mostly Sunny | 0 to 5 mph S |
+| Friday Night | 23°F | Mostly Clear | 5 to 10 mph SE |
+| Saturday | 41°F | Snow Showers | 5 to 10 mph SSW |
+| Saturday Night | 21°F | Snow Showers | 5 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742
 

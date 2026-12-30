@@ -1,15 +1,15 @@
 # Keystone today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 2°F, around 5:00 AM tomorrow (checked Dec 29, 7:19 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 4°F (checked Dec 30, 7:19 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/keystone
-Updated: 2026-12-29
+Updated: 2026-12-30
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 29, 7:19 AM MST
-- At fetch: 16°F, wind 5 mph E, partly sunny (feels like about 8°F)
-- Lowest NWS wind chill, next 48 h: 2°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 30, 7:19 AM MST
+- At fetch: 12°F, wind 3 mph SSE, partly sunny (feels like about 12°F)
+- Lowest NWS wind chill, next 48 h: 4°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,280 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 38°F | Partly Sunny | 1 to 7 mph W |
-| Tonight | 9°F | Partly Cloudy | 1 to 5 mph SSW |
-| Wednesday | 39°F | Mostly Sunny | 3 to 8 mph WSW |
-| Wednesday Night | 16°F | Partly Cloudy | 6 mph W |
-| Thursday | 43°F | Mostly Sunny | 3 to 7 mph W |
+| Today | 39°F | Mostly Sunny | 3 to 9 mph SW |
+| Tonight | 17°F | Partly Cloudy | 2 to 6 mph WSW |
+| Thursday | 42°F | Sunny | 5 to 8 mph WSW |
 | Thursday Night | 16°F | Partly Cloudy | 5 mph SW |
-| New Year's Day | 46°F | Sunny | 6 mph SSW |
-| Friday Night | 21°F | Mostly Clear | 8 to 12 mph SSE |
+| New Year's Day | 45°F | Mostly Sunny | 6 mph S |
+| Friday Night | 21°F | Mostly Clear | 7 to 13 mph SSE |
+| Saturday | 40°F | Light Snow | 6 to 13 mph SSW |
+| Saturday Night | 18°F | Light Snow | 8 to 16 mph WNW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.605&lon=-105.944
 
