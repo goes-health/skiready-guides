@@ -1,28 +1,28 @@
 # Steamboat today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 4°F (checked Dec 30, 7:19 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 18°F, around 7:00 AM tomorrow (checked Dec 31, 7:20 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/steamboat
-Updated: 2026-12-30
+Updated: 2026-12-31
 
 - Base elevation: 6,900 ft; summit: 10,568 ft (Mount Werner). Source: [Steamboat Chamber: Steamboat facts & figures](https://www.steamboatchamber.com/discover-steamboat/facts-figures/)
 - Nearest hospital: UCHealth Yampa Valley Medical Center (Steamboat Springs)
-- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 30, 7:19 AM MST
-- At fetch: 17°F, wind 5 mph SE, partly sunny (feels like about 9°F)
-- Lowest NWS wind chill, next 48 h: 4°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 40.4575,-106.804 (Steamboat Springs, CO; grid elevation 7,323 ft), fetched Dec 31, 7:20 AM MST
+- At fetch: 24°F, wind 5 mph SE, partly sunny (feels like about 18°F)
+- Lowest NWS wind chill, next 48 h: 18°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 38°F | Partly Sunny | 0 to 5 mph SE |
-| Tonight | 23°F | Mostly Cloudy | 5 mph SE |
-| Thursday | 43°F | Partly Sunny then Slight Chance Snow Showers | 0 to 5 mph S |
-| Thursday Night | 26°F | Slight Chance Snow Showers | 5 mph SE |
-| New Year's Day | 46°F | Partly Sunny | 0 to 5 mph SE |
-| Friday Night | 25°F | Partly Cloudy | 10 mph ESE |
-| Saturday | 45°F | Snow Showers | 0 to 10 mph S |
-| Saturday Night | 23°F | Snow Showers | 10 mph W |
+| Today | 40°F | Partly Sunny | 0 to 5 mph SE |
+| Tonight | 25°F | Mostly Cloudy | 5 mph SE |
+| New Year's Day | 42°F | Partly Sunny | 5 mph SE |
+| Friday Night | 27°F | Partly Cloudy | 10 mph ESE |
+| Saturday | 43°F | Snow Showers Likely | 5 to 10 mph S |
+| Saturday Night | 22°F | Snow Showers | 5 to 10 mph W |
+| Sunday | 29°F | Snow Showers | 5 to 10 mph W |
+| Sunday Night | 16°F | Snow Showers | 0 to 5 mph SW |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.4575&lon=-106.804
 

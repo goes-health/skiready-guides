@@ -1,28 +1,28 @@
 # Stowe today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -3°F, around 9:00 PM today (checked Dec 30, 9:19 AM EST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 3°F (checked Dec 31, 9:20 AM EST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/stowe
-Updated: 2026-12-30
+Updated: 2026-12-31
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 30, 7:19 AM MST
-- At fetch: 19°F, wind 10 mph NW, light snow (feels like about 8°F)
-- Lowest NWS wind chill, next 48 h: -3°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 31, 7:20 AM MST
+- At fetch: 15°F, wind 7 mph NW, mostly cloudy (feels like about 5°F)
+- Lowest NWS wind chill, next 48 h: 3°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 19°F | Light Snow then Mostly Cloudy | 8 to 17 mph NW |
-| Tonight | 10°F | Mostly Cloudy | 8 to 16 mph NW |
-| Thursday | 18°F | Partly Sunny | 3 to 7 mph NW |
-| Thursday Night | 10°F | Partly Cloudy | 3 mph E |
-| New Year's Day | 24°F | Partly Sunny | 2 mph E |
-| Friday Night | 12°F | Mostly Cloudy | 3 mph E |
-| Saturday | 19°F | Slight Chance Light Snow | 2 to 6 mph N |
-| Saturday Night | 8°F | Slight Chance Light Snow then Mostly Cloudy | 8 mph NW |
+| Today | 17°F | Partly Sunny | 2 to 7 mph NW |
+| Tonight | 8°F | Partly Cloudy | 2 mph NW |
+| New Year's Day | 24°F | Partly Sunny | 1 mph NE |
+| Friday Night | 12°F | Slight Chance Light Snow | 3 mph E |
+| Saturday | 18°F | Partly Sunny | 6 mph N |
+| Saturday Night | 8°F | Mostly Cloudy | 6 mph N |
+| Sunday | 15°F | Mostly Sunny | 6 mph NW |
+| Sunday Night | 3°F | Partly Cloudy | 6 mph N |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 

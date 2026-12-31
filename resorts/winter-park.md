@@ -1,15 +1,15 @@
 # Winter Park today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 12°F (checked Dec 30, 7:19 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 13°F (checked Dec 31, 7:20 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/winter-park
-Updated: 2026-12-30
+Updated: 2026-12-31
 
 - Base elevation: 9,000 ft; summit: 12,060 ft (summit of the Mary Jane and Parsenn Bowl terrain; 3,060 ft vertical rise). Source: [Winter Park Resort: Mountain Stats](https://www.winterparkresort.com/the-mountain/mountain-information/statistics)
 - Nearest hospital: Middle Park Health Fraser Campus (31 Telemark Dr., Fraser; 24/7 emergency department, Level IV trauma); Middle Park Health Granby has a COPPER pediatric emergency designation
-- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 30, 7:19 AM MST
-- At fetch: 13°F, wind 2 mph W, partly sunny (feels like about 13°F)
-- Lowest NWS wind chill, next 48 h: 12°F (Above 5°F: normal winter day)
+- NWS point 39.8868,-105.7625 (Winter Park, CO; grid elevation 9,396 ft), fetched Dec 31, 7:20 AM MST
+- At fetch: 18°F, wind 1 mph W, sunny (feels like about 18°F)
+- Lowest NWS wind chill, next 48 h: 13°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,000 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 32°F | Mostly Sunny | 2 to 8 mph WNW |
-| Tonight | 19°F | Partly Cloudy | 6 mph W |
-| Thursday | 35°F | Sunny | 5 to 9 mph W |
-| Thursday Night | 18°F | Partly Cloudy | 5 mph WSW |
-| New Year's Day | 39°F | Mostly Sunny | 3 mph SW |
-| Friday Night | 21°F | Mostly Clear | 5 mph SSW |
-| Saturday | 36°F | Light Snow | 6 mph WSW |
-| Saturday Night | 18°F | Light Snow | 6 to 15 mph WNW |
+| Today | 35°F | Mostly Sunny | 1 to 8 mph WNW |
+| Tonight | 19°F | Mostly Clear | 3 mph WNW |
+| New Year's Day | 42°F | Sunny | 5 mph WSW |
+| Friday Night | 23°F | Mostly Clear | 5 mph SSW |
+| Saturday | 37°F | Light Snow | 6 mph WSW |
+| Saturday Night | 17°F | Light Snow | 7 to 15 mph WNW |
+| Sunday | 22°F | Light Snow | 16 mph WNW |
+| Sunday Night | 12°F | Chance Light Snow | 7 to 14 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.8868&lon=-105.7625
 
