@@ -1,7 +1,7 @@
 {
  "site": "SkiReady by GOES Health",
  "source": "National Weather Service, api.weather.gov",
- "fetched_at": "2026-12-31T14:20:53.534Z",
+ "fetched_at": "2027-01-01T14:12:39.411Z",
  "disclaimer": "GOES provides guidance and is not a substitute for professional medical care. If you think you have a medical emergency, call 911.",
  "not_affiliated": "SkiReady is independent and is not affiliated with or endorsed by any ski resort, the National Weather Service or any government agency.",
  "kids_cold_bands": [
@@ -34,85 +34,85 @@
     "office": "BOU",
     "grid_elevation_ft": 9797,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07",
-    "generated": "2026-12-31T14:02:19+00:00",
-    "now": "20°F, wind 1 mph SE, sunny",
-    "feels_like_now_f": 20,
-    "wind_chill_min_48h_f": 11,
-    "wind_chill_min_at": "2027-01-01T14:00:00+00:00",
-    "kids_band": "Above 5°F: normal winter day",
+    "generated": "2027-01-01T14:12:39+00:00",
+    "now": "20°F, wind 5 mph S, sunny",
+    "feels_like_now_f": 13,
+    "wind_chill_min_48h_f": 5,
+    "wind_chill_min_at": "2027-01-03T14:00:00+00:00",
+    "kids_band": "5°F to -15°F: shorter day, faces covered",
     "alerts": [],
     "periods": [
      {
-      "name": "Today",
-      "temp": 41,
-      "unit": "F",
-      "wind": "1 to 8 mph",
-      "dir": "SSW",
-      "short": "Mostly Sunny",
-      "precip": 2
-     },
-     {
-      "name": "Tonight",
-      "temp": 17,
-      "unit": "F",
-      "wind": "3 to 7 mph",
-      "dir": "SW",
-      "short": "Mostly Clear",
-      "precip": 2
-     },
-     {
       "name": "New Year's Day",
-      "temp": 46,
+      "temp": 45,
       "unit": "F",
-      "wind": "5 to 8 mph",
+      "wind": "5 to 9 mph",
       "dir": "SSW",
       "short": "Sunny",
       "precip": 0
      },
      {
-      "name": "Friday Night",
-      "temp": 21,
+      "name": "Tonight",
+      "temp": 22,
       "unit": "F",
-      "wind": "8 to 13 mph",
+      "wind": "6 to 14 mph",
       "dir": "S",
       "short": "Mostly Clear",
       "precip": 1
      },
      {
       "name": "Saturday",
-      "temp": 38,
+      "temp": 39,
       "unit": "F",
-      "wind": "8 to 14 mph",
-      "dir": "SSW",
+      "wind": "7 to 15 mph",
+      "dir": "S",
       "short": "Light Snow",
-      "precip": 93
+      "precip": 80
      },
      {
       "name": "Saturday Night",
-      "temp": 17,
+      "temp": 18,
       "unit": "F",
-      "wind": "9 to 17 mph",
-      "dir": "WNW",
+      "wind": "8 to 17 mph",
+      "dir": "W",
       "short": "Light Snow",
-      "precip": 93
+      "precip": 94
      },
      {
       "name": "Sunday",
-      "temp": 26,
+      "temp": 27,
       "unit": "F",
-      "wind": "18 mph",
+      "wind": "13 to 18 mph",
       "dir": "WNW",
-      "short": "Light Snow Likely",
-      "precip": 74
+      "short": "Light Snow Likely then Patchy Blowing Snow",
+      "precip": 67
      },
      {
       "name": "Sunday Night",
-      "temp": 10,
+      "temp": 9,
       "unit": "F",
-      "wind": "9 to 18 mph",
-      "dir": "WNW",
+      "wind": "8 to 13 mph",
+      "dir": "W",
       "short": "Partly Cloudy then Chance Light Snow",
-      "precip": 39
+      "precip": 30
+     },
+     {
+      "name": "Monday",
+      "temp": 28,
+      "unit": "F",
+      "wind": "8 to 12 mph",
+      "dir": "W",
+      "short": "Chance Light Snow",
+      "precip": 33
+     },
+     {
+      "name": "Monday Night",
+      "temp": 6,
+      "unit": "F",
+      "wind": "8 mph",
+      "dir": "W",
+      "short": "Partly Cloudy",
+      "precip": 14
      }
     ]
    }
@@ -134,47 +134,29 @@
     "office": "BOU",
     "grid_elevation_ft": 9396,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.605&lon=-105.944",
-    "generated": "2026-12-31T14:09:00+00:00",
-    "now": "20°F, wind 5 mph SSE, sunny",
-    "feels_like_now_f": 13,
-    "wind_chill_min_48h_f": 12,
-    "wind_chill_min_at": "2026-12-31T15:00:00+00:00",
+    "generated": "2027-01-01T14:12:40+00:00",
+    "now": "21°F, wind 7 mph E, sunny",
+    "feels_like_now_f": 12,
+    "wind_chill_min_48h_f": 6,
+    "wind_chill_min_at": "2027-01-03T14:00:00+00:00",
     "kids_band": "Above 5°F: normal winter day",
     "alerts": [],
     "periods": [
      {
-      "name": "Today",
-      "temp": 42,
-      "unit": "F",
-      "wind": "1 to 9 mph",
-      "dir": "WSW",
-      "short": "Mostly Sunny",
-      "precip": 3
-     },
-     {
-      "name": "Tonight",
-      "temp": 18,
-      "unit": "F",
-      "wind": "0 to 5 mph",
-      "dir": "SSE",
-      "short": "Mostly Clear",
-      "precip": 3
-     },
-     {
       "name": "New Year's Day",
-      "temp": 48,
+      "temp": 47,
       "unit": "F",
-      "wind": "3 to 7 mph",
-      "dir": "SSW",
+      "wind": "0 to 9 mph",
+      "dir": "SSE",
       "short": "Sunny",
       "precip": 0
      },
      {
-      "name": "Friday Night",
+      "name": "Tonight",
       "temp": 23,
       "unit": "F",
-      "wind": "7 to 13 mph",
-      "dir": "SSE",
+      "wind": "5 to 12 mph",
+      "dir": "ENE",
       "short": "Mostly Clear",
       "precip": 0
      },
@@ -182,16 +164,16 @@
       "name": "Saturday",
       "temp": 40,
       "unit": "F",
-      "wind": "7 to 13 mph",
-      "dir": "SSW",
-      "short": "Light Snow",
-      "precip": 94
+      "wind": "6 to 13 mph",
+      "dir": "S",
+      "short": "Partly Sunny then Light Snow",
+      "precip": 83
      },
      {
       "name": "Saturday Night",
-      "temp": 18,
+      "temp": 19,
       "unit": "F",
-      "wind": "8 to 15 mph",
+      "wind": "6 to 15 mph",
       "dir": "W",
       "short": "Light Snow",
       "precip": 94
@@ -200,19 +182,37 @@
       "name": "Sunday",
       "temp": 27,
       "unit": "F",
-      "wind": "15 mph",
+      "wind": "10 to 15 mph",
       "dir": "WNW",
-      "short": "Light Snow",
-      "precip": 76
+      "short": "Light Snow Likely then Partly Sunny",
+      "precip": 69
      },
      {
       "name": "Sunday Night",
-      "temp": 10,
+      "temp": 7,
       "unit": "F",
-      "wind": "7 to 13 mph",
+      "wind": "9 mph",
       "dir": "WNW",
-      "short": "Mostly Cloudy then Chance Light Snow",
-      "precip": 41
+      "short": "Partly Cloudy then Chance Light Snow",
+      "precip": 28
+     },
+     {
+      "name": "Monday",
+      "temp": 29,
+      "unit": "F",
+      "wind": "6 to 9 mph",
+      "dir": "W",
+      "short": "Chance Light Snow",
+      "precip": 33
+     },
+     {
+      "name": "Monday Night",
+      "temp": 6,
+      "unit": "F",
+      "wind": "7 mph",
+      "dir": "W",
+      "short": "Partly Cloudy",
+      "precip": 14
      }
     ]
    }
@@ -234,85 +234,85 @@
     "office": "GJT",
     "grid_elevation_ft": 7323,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=40.4575&lon=-106.804",
-    "generated": "2026-12-31T14:03:35+00:00",
-    "now": "24°F, wind 5 mph SE, partly sunny",
+    "generated": "2027-01-01T14:12:40+00:00",
+    "now": "24°F, wind 5 mph ESE, partly sunny",
     "feels_like_now_f": 18,
-    "wind_chill_min_48h_f": 18,
-    "wind_chill_min_at": "2027-01-01T14:00:00+00:00",
+    "wind_chill_min_48h_f": 12,
+    "wind_chill_min_at": "2027-01-02T08:00:00+00:00",
     "kids_band": "Above 5°F: normal winter day",
     "alerts": [],
     "periods": [
      {
-      "name": "Today",
-      "temp": 40,
-      "unit": "F",
-      "wind": "0 to 5 mph",
-      "dir": "SE",
-      "short": "Partly Sunny",
-      "precip": 8
-     },
-     {
-      "name": "Tonight",
-      "temp": 25,
-      "unit": "F",
-      "wind": "5 mph",
-      "dir": "SE",
-      "short": "Mostly Cloudy",
-      "precip": 4
-     },
-     {
       "name": "New Year's Day",
       "temp": 42,
       "unit": "F",
-      "wind": "5 mph",
+      "wind": "5 to 10 mph",
       "dir": "SE",
       "short": "Partly Sunny",
-      "precip": 2
-     },
-     {
-      "name": "Friday Night",
-      "temp": 27,
-      "unit": "F",
-      "wind": "10 mph",
-      "dir": "ESE",
-      "short": "Partly Cloudy",
       "precip": 1
      },
      {
+      "name": "Tonight",
+      "temp": 22,
+      "unit": "F",
+      "wind": "10 mph",
+      "dir": "SE",
+      "short": "Partly Cloudy",
+      "precip": 0
+     },
+     {
       "name": "Saturday",
-      "temp": 43,
+      "temp": 40,
       "unit": "F",
       "wind": "5 to 10 mph",
       "dir": "S",
-      "short": "Snow Showers Likely",
-      "precip": 64
+      "short": "Mostly Cloudy then Snow Showers Likely",
+      "precip": 73
      },
      {
       "name": "Saturday Night",
       "temp": 22,
       "unit": "F",
-      "wind": "5 to 10 mph",
+      "wind": "5 to 15 mph",
       "dir": "W",
       "short": "Snow Showers",
-      "precip": 96
+      "precip": 98
      },
      {
       "name": "Sunday",
-      "temp": 29,
+      "temp": 30,
       "unit": "F",
       "wind": "5 to 10 mph",
       "dir": "W",
-      "short": "Snow Showers",
-      "precip": 91
+      "short": "Snow Showers And Patchy Blowing Snow",
+      "precip": 82
      },
      {
       "name": "Sunday Night",
-      "temp": 16,
+      "temp": 14,
       "unit": "F",
       "wind": "0 to 5 mph",
-      "dir": "SW",
+      "dir": "SSW",
       "short": "Snow Showers",
-      "precip": 82
+      "precip": 75
+     },
+     {
+      "name": "Monday",
+      "temp": 30,
+      "unit": "F",
+      "wind": "0 to 10 mph",
+      "dir": "WSW",
+      "short": "Snow Showers",
+      "precip": 75
+     },
+     {
+      "name": "Monday Night",
+      "temp": 12,
+      "unit": "F",
+      "wind": "0 to 5 mph",
+      "dir": "S",
+      "short": "Slight Chance Snow Showers then Mostly Cloudy",
+      "precip": 21
      }
     ]
    }
@@ -334,49 +334,31 @@
     "office": "SLC",
     "grid_elevation_ft": 6919,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508",
-    "generated": "2026-12-31T14:02:27+00:00",
-    "now": "33°F, wind 18 mph S, light snow likely",
-    "feels_like_now_f": 22,
-    "wind_chill_min_48h_f": 19,
-    "wind_chill_min_at": "2026-12-31T13:00:00+00:00",
+    "generated": "2027-01-01T13:41:04+00:00",
+    "now": "33°F, wind 10 mph SSE, chance light snow",
+    "feels_like_now_f": 25,
+    "wind_chill_min_48h_f": 14,
+    "wind_chill_min_at": "2027-01-03T11:00:00+00:00",
     "kids_band": "Above 5°F: normal winter day",
     "alerts": [],
     "periods": [
      {
-      "name": "Today",
-      "temp": 39,
+      "name": "New Year's Day",
+      "temp": 40,
       "unit": "F",
-      "wind": "9 to 18 mph",
-      "dir": "S",
-      "short": "Light Snow",
-      "precip": 97
+      "wind": "10 to 18 mph",
+      "dir": "SSE",
+      "short": "Chance Light Snow then Mostly Cloudy",
+      "precip": 47
      },
      {
       "name": "Tonight",
-      "temp": 34,
-      "unit": "F",
-      "wind": "14 mph",
-      "dir": "SSE",
-      "short": "Rain And Snow",
-      "precip": 97
-     },
-     {
-      "name": "New Year's Day",
-      "temp": 41,
-      "unit": "F",
-      "wind": "13 to 16 mph",
-      "dir": "SSE",
-      "short": "Light Snow Likely",
-      "precip": 62
-     },
-     {
-      "name": "Friday Night",
-      "temp": 34,
+      "temp": 33,
       "unit": "F",
       "wind": "18 mph",
-      "dir": "SE",
-      "short": "Light Snow Likely",
-      "precip": 57
+      "dir": "SSE",
+      "short": "Mostly Cloudy then Chance Light Snow",
+      "precip": 53
      },
      {
       "name": "Saturday",
@@ -384,35 +366,53 @@
       "unit": "F",
       "wind": "8 to 18 mph",
       "dir": "S",
-      "short": "Light Snow",
-      "precip": 96
+      "short": "Snow",
+      "precip": 94
      },
      {
       "name": "Saturday Night",
-      "temp": 20,
+      "temp": 18,
       "unit": "F",
-      "wind": "3 to 12 mph",
-      "dir": "WSW",
-      "short": "Light Snow",
-      "precip": 96
+      "wind": "2 to 14 mph",
+      "dir": "W",
+      "short": "Snow",
+      "precip": 94
      },
      {
       "name": "Sunday",
-      "temp": 33,
+      "temp": 34,
       "unit": "F",
-      "wind": "2 to 6 mph",
-      "dir": "SW",
-      "short": "Mostly Sunny then Chance Light Snow",
-      "precip": 50
+      "wind": "2 to 7 mph",
+      "dir": "SSW",
+      "short": "Partly Sunny then Light Snow",
+      "precip": 77
      },
      {
       "name": "Sunday Night",
       "temp": 23,
       "unit": "F",
-      "wind": "6 to 9 mph",
+      "wind": "5 to 10 mph",
       "dir": "SSW",
       "short": "Light Snow",
-      "precip": 76
+      "precip": 91
+     },
+     {
+      "name": "Monday",
+      "temp": 34,
+      "unit": "F",
+      "wind": "5 mph",
+      "dir": "SSW",
+      "short": "Chance Light Snow",
+      "precip": 47
+     },
+     {
+      "name": "Monday Night",
+      "temp": 20,
+      "unit": "F",
+      "wind": "7 mph",
+      "dir": "S",
+      "short": "Slight Chance Light Snow",
+      "precip": 18
      }
     ]
    }
@@ -434,82 +434,64 @@
     "office": "REV",
     "grid_elevation_ft": 6283,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.1968&lon=-120.2354",
-    "generated": "2026-12-31T14:04:01+00:00",
-    "now": "28°F, wind 20 mph SW, heavy snow",
-    "feels_like_now_f": 15,
-    "wind_chill_min_48h_f": 11,
-    "wind_chill_min_at": "2026-12-31T13:00:00+00:00",
+    "generated": "2027-01-01T14:12:42+00:00",
+    "now": "20°F, wind 5 mph NE, snow",
+    "feels_like_now_f": 13,
+    "wind_chill_min_48h_f": 8,
+    "wind_chill_min_at": "2027-01-03T09:00:00+00:00",
     "kids_band": "Above 5°F: normal winter day",
     "alerts": [
      {
-      "event": "Blizzard Warning",
-      "headline": "Blizzard Warning issued December 30 at 2:44PM PST until January 2 at 4:00AM PST by NWS Reno NV",
-      "severity": "Extreme",
+      "event": "Winter Storm Warning",
+      "headline": "Winter Storm Warning issued January 1 at 12:19AM PST until January 2 at 4:00AM PST by NWS Reno NV",
+      "severity": "Severe",
       "ends": "2027-01-02T04:00:00-08:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd6e73cd4833487e5e174808490e7863596e48d8.001.1"
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.685ab93f6ad55ae2c5aa8b70c30fba987643e555.001.2"
      },
      {
       "event": "Avalanche Warning",
-      "headline": "Avalanche Warning issued December 30 at 5:39AM PST by NWS Reno NV",
+      "headline": "Avalanche Warning issued December 31 at 7:47AM PST by NWS Reno NV",
       "severity": "Unknown",
-      "ends": "2026-12-31T07:00:00-08:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d1fc4c15f2174a7a1aa72fcb86ceb179fa516258.001.1"
+      "ends": "2027-01-01T07:00:00-08:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3708767c1ced301884fa039e9010b8327cd2c69d.001.1"
      }
     ],
     "periods": [
      {
-      "name": "Today",
-      "temp": 32,
-      "unit": "F",
-      "wind": "5 to 20 mph",
-      "dir": "SW",
-      "short": "Heavy Snow",
-      "precip": 100
-     },
-     {
-      "name": "Tonight",
-      "temp": 20,
-      "unit": "F",
-      "wind": "0 to 5 mph",
-      "dir": "SE",
-      "short": "Light Snow",
-      "precip": 82
-     },
-     {
       "name": "New Year's Day",
       "temp": 32,
       "unit": "F",
-      "wind": "5 mph",
-      "dir": "E",
-      "short": "Light Snow",
-      "precip": 83
+      "wind": "5 to 10 mph",
+      "dir": "NE",
+      "short": "Snow",
+      "precip": 96
      },
      {
-      "name": "Friday Night",
-      "temp": 20,
+      "name": "Tonight",
+      "temp": 19,
       "unit": "F",
       "wind": "0 to 5 mph",
-      "dir": "NE",
+      "dir": "N",
       "short": "Light Snow Likely",
-      "precip": 74
+      "precip": 73
      },
      {
       "name": "Saturday",
-      "temp": 31,
+      "temp": 32,
       "unit": "F",
-      "wind": "5 mph",
-      "dir": "SW",
-      "short": "Chance Light Snow",
-      "precip": 38
+      "wind": "0 to 10 mph",
+      "dir": "W",
+      "short": "Chance Light Snow then Mostly Sunny",
+      "precip": 25
      },
      {
       "name": "Saturday Night",
       "temp": 19,
       "unit": "F",
-      "wind": "5 to 15 mph",
+      "wind": "10 to 15 mph",
       "dir": "SW",
-      "short": "Snow",
-      "precip": 98
+      "short": "Heavy Snow",
+      "precip": 100
      },
      {
       "name": "Sunday",
@@ -517,17 +499,35 @@
       "unit": "F",
       "wind": "15 to 20 mph",
       "dir": "SW",
-      "short": "Snow",
+      "short": "Heavy Snow",
       "precip": 100
      },
      {
       "name": "Sunday Night",
-      "temp": 23,
+      "temp": 22,
       "unit": "F",
-      "wind": "10 to 25 mph",
+      "wind": "15 to 20 mph",
       "dir": "SW",
       "short": "Light Snow",
-      "precip": 87
+      "precip": 82
+     },
+     {
+      "name": "Monday",
+      "temp": 35,
+      "unit": "F",
+      "wind": "10 to 15 mph",
+      "dir": "SW",
+      "short": "Light Snow Likely",
+      "precip": 67
+     },
+     {
+      "name": "Monday Night",
+      "temp": 25,
+      "unit": "F",
+      "wind": "10 to 20 mph",
+      "dir": "SW",
+      "short": "Light Snow",
+      "precip": 86
      }
     ]
    }
@@ -549,84 +549,84 @@
     "office": "BTV",
     "grid_elevation_ft": 2093,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781",
-    "generated": "2026-12-31T14:20:56+00:00",
-    "now": "15°F, wind 7 mph NW, mostly cloudy",
-    "feels_like_now_f": 5,
-    "wind_chill_min_48h_f": 3,
-    "wind_chill_min_at": "2026-12-31T09:00:00+00:00",
+    "generated": "2027-01-01T14:12:42+00:00",
+    "now": "14°F, wind calm, sunny",
+    "feels_like_now_f": 14,
+    "wind_chill_min_48h_f": -2,
+    "wind_chill_min_at": "2027-01-03T11:00:00+00:00",
     "kids_band": "5°F to -15°F: shorter day, faces covered",
     "alerts": [],
     "periods": [
      {
-      "name": "Today",
-      "temp": 17,
+      "name": "New Year's Day",
+      "temp": 26,
       "unit": "F",
-      "wind": "2 to 7 mph",
+      "wind": "1 mph",
       "dir": "NW",
-      "short": "Partly Sunny",
-      "precip": 1
+      "short": "Sunny",
+      "precip": 2
      },
      {
       "name": "Tonight",
       "temp": 8,
       "unit": "F",
       "wind": "2 mph",
-      "dir": "NW",
-      "short": "Partly Cloudy",
-      "precip": 1
-     },
-     {
-      "name": "New Year's Day",
-      "temp": 24,
-      "unit": "F",
-      "wind": "1 mph",
-      "dir": "NE",
-      "short": "Partly Sunny",
-      "precip": 2
-     },
-     {
-      "name": "Friday Night",
-      "temp": 12,
-      "unit": "F",
-      "wind": "3 mph",
-      "dir": "E",
-      "short": "Slight Chance Light Snow",
-      "precip": 15
+      "dir": "N",
+      "short": "Mostly Cloudy",
+      "precip": 9
      },
      {
       "name": "Saturday",
-      "temp": 18,
+      "temp": 15,
       "unit": "F",
-      "wind": "6 mph",
-      "dir": "N",
-      "short": "Partly Sunny",
-      "precip": 11
+      "wind": "2 to 7 mph",
+      "dir": "NW",
+      "short": "Mostly Sunny",
+      "precip": 4
      },
      {
       "name": "Saturday Night",
-      "temp": 8,
+      "temp": 7,
       "unit": "F",
-      "wind": "6 mph",
+      "wind": "7 mph",
       "dir": "N",
-      "short": "Mostly Cloudy",
-      "precip": 8
+      "short": "Partly Cloudy",
+      "precip": 0
      },
      {
       "name": "Sunday",
-      "temp": 15,
+      "temp": 16,
       "unit": "F",
-      "wind": "6 mph",
-      "dir": "NW",
-      "short": "Mostly Sunny",
-      "precip": 1
+      "wind": "5 mph",
+      "dir": "N",
+      "short": "Sunny",
+      "precip": 0
      },
      {
       "name": "Sunday Night",
-      "temp": 3,
+      "temp": 5,
       "unit": "F",
-      "wind": "6 mph",
-      "dir": "N",
+      "wind": "3 mph",
+      "dir": "NE",
       "short": "Partly Cloudy",
+      "precip": 0
+     },
+     {
+      "name": "Monday",
+      "temp": 22,
+      "unit": "F",
+      "wind": "2 mph",
+      "dir": "NE",
+      "short": "Sunny",
+      "precip": 1
+     },
+     {
+      "name": "Monday Night",
+      "temp": 7,
+      "unit": "F",
+      "wind": "5 mph",
+      "dir": "E",
+      "short": "Mostly Clear",
       "precip": 0
      }
     ]
@@ -649,58 +649,40 @@
     "office": "GJT",
     "grid_elevation_ft": 8950,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.6403&lon=-106.3742",
-    "generated": "2026-12-31T14:02:35+00:00",
-    "now": "20°F, wind 5 mph ENE, sunny",
-    "feels_like_now_f": 13,
-    "wind_chill_min_48h_f": 13,
-    "wind_chill_min_at": "2027-01-01T15:00:00+00:00",
+    "generated": "2027-01-01T14:12:43+00:00",
+    "now": "22°F, wind 5 mph E, mostly sunny",
+    "feels_like_now_f": 15,
+    "wind_chill_min_48h_f": 11,
+    "wind_chill_min_at": "2027-01-02T11:00:00+00:00",
     "kids_band": "Above 5°F: normal winter day",
     "alerts": [],
     "periods": [
-     {
-      "name": "Today",
-      "temp": 39,
-      "unit": "F",
-      "wind": "0 to 5 mph",
-      "dir": "NNW",
-      "short": "Mostly Sunny",
-      "precip": 1
-     },
-     {
-      "name": "Tonight",
-      "temp": 20,
-      "unit": "F",
-      "wind": "0 to 5 mph",
-      "dir": "SE",
-      "short": "Partly Cloudy",
-      "precip": 1
-     },
      {
       "name": "New Year's Day",
       "temp": 43,
       "unit": "F",
       "wind": "0 to 5 mph",
-      "dir": "S",
+      "dir": "SSE",
       "short": "Mostly Sunny",
       "precip": 0
      },
      {
-      "name": "Friday Night",
-      "temp": 24,
+      "name": "Tonight",
+      "temp": 22,
       "unit": "F",
       "wind": "5 to 10 mph",
-      "dir": "SE",
+      "dir": "E",
       "short": "Mostly Clear",
-      "precip": 2
+      "precip": 0
      },
      {
       "name": "Saturday",
-      "temp": 41,
+      "temp": 39,
       "unit": "F",
       "wind": "5 to 10 mph",
-      "dir": "SSW",
+      "dir": "S",
       "short": "Snow Showers",
-      "precip": 90
+      "precip": 81
      },
      {
       "name": "Saturday Night",
@@ -709,7 +691,7 @@
       "wind": "5 to 10 mph",
       "dir": "W",
       "short": "Snow Showers",
-      "precip": 95
+      "precip": 97
      },
      {
       "name": "Sunday",
@@ -718,16 +700,34 @@
       "wind": "5 to 10 mph",
       "dir": "W",
       "short": "Snow Showers",
-      "precip": 84
+      "precip": 76
      },
      {
       "name": "Sunday Night",
-      "temp": 14,
+      "temp": 12,
+      "unit": "F",
+      "wind": "0 mph",
+      "dir": "",
+      "short": "Partly Cloudy then Chance Snow Showers",
+      "precip": 40
+     },
+     {
+      "name": "Monday",
+      "temp": 29,
       "unit": "F",
       "wind": "0 to 5 mph",
       "dir": "WSW",
       "short": "Chance Snow Showers",
-      "precip": 44
+      "precip": 40
+     },
+     {
+      "name": "Monday Night",
+      "temp": 10,
+      "unit": "F",
+      "wind": "0 mph",
+      "dir": "",
+      "short": "Mostly Cloudy",
+      "precip": 14
      }
     ]
    }
@@ -749,35 +749,17 @@
     "office": "GJT",
     "grid_elevation_ft": 8314,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.6042&lon=-106.5165",
-    "generated": "2026-12-31T14:02:36+00:00",
-    "now": "22°F, wind 5 mph ESE, sunny",
-    "feels_like_now_f": 15,
-    "wind_chill_min_48h_f": 11,
-    "wind_chill_min_at": "2027-01-01T12:00:00+00:00",
+    "generated": "2027-01-01T14:12:43+00:00",
+    "now": "21°F, wind 10 mph SE, mostly sunny",
+    "feels_like_now_f": 10,
+    "wind_chill_min_48h_f": 9,
+    "wind_chill_min_at": "2027-01-01T13:00:00+00:00",
     "kids_band": "Above 5°F: normal winter day",
     "alerts": [],
     "periods": [
      {
-      "name": "Today",
-      "temp": 40,
-      "unit": "F",
-      "wind": "5 mph",
-      "dir": "WSW",
-      "short": "Mostly Sunny",
-      "precip": 1
-     },
-     {
-      "name": "Tonight",
-      "temp": 21,
-      "unit": "F",
-      "wind": "5 to 10 mph",
-      "dir": "E",
-      "short": "Partly Cloudy",
-      "precip": 1
-     },
-     {
       "name": "New Year's Day",
-      "temp": 43,
+      "temp": 44,
       "unit": "F",
       "wind": "5 to 10 mph",
       "dir": "S",
@@ -785,49 +767,67 @@
       "precip": 0
      },
      {
-      "name": "Friday Night",
-      "temp": 26,
+      "name": "Tonight",
+      "temp": 22,
       "unit": "F",
-      "wind": "15 mph",
+      "wind": "10 to 15 mph",
       "dir": "SE",
       "short": "Mostly Clear",
-      "precip": 2
+      "precip": 0
      },
      {
       "name": "Saturday",
-      "temp": 42,
+      "temp": 40,
       "unit": "F",
-      "wind": "10 to 15 mph",
+      "wind": "10 mph",
       "dir": "SSW",
       "short": "Snow Showers",
-      "precip": 88
+      "precip": 75
      },
      {
       "name": "Saturday Night",
-      "temp": 22,
+      "temp": 23,
       "unit": "F",
       "wind": "5 to 10 mph",
-      "dir": "W",
+      "dir": "WSW",
       "short": "Snow Showers",
-      "precip": 92
+      "precip": 97
      },
      {
       "name": "Sunday",
       "temp": 28,
       "unit": "F",
-      "wind": "10 to 15 mph",
+      "wind": "5 to 15 mph",
       "dir": "W",
-      "short": "Snow Showers",
-      "precip": 75
+      "short": "Snow Showers Likely",
+      "precip": 60
      },
      {
       "name": "Sunday Night",
-      "temp": 15,
+      "temp": 13,
+      "unit": "F",
+      "wind": "0 to 5 mph",
+      "dir": "SSW",
+      "short": "Partly Cloudy then Chance Snow Showers",
+      "precip": 39
+     },
+     {
+      "name": "Monday",
+      "temp": 29,
       "unit": "F",
       "wind": "0 to 10 mph",
-      "dir": "SW",
+      "dir": "WSW",
       "short": "Chance Snow Showers",
-      "precip": 44
+      "precip": 39
+     },
+     {
+      "name": "Monday Night",
+      "temp": 11,
+      "unit": "F",
+      "wind": "5 mph",
+      "dir": "S",
+      "short": "Partly Cloudy",
+      "precip": 12
      }
     ]
    }
@@ -849,85 +849,85 @@
     "office": "BOU",
     "grid_elevation_ft": 9800,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.5022&lon=-106.1511",
-    "generated": "2026-12-31T14:02:36+00:00",
-    "now": "17°F, wind 5 mph SW, sunny",
-    "feels_like_now_f": 9,
-    "wind_chill_min_48h_f": 7,
-    "wind_chill_min_at": "2027-01-01T15:00:00+00:00",
-    "kids_band": "Above 5°F: normal winter day",
+    "generated": "2027-01-01T14:12:43+00:00",
+    "now": "18°F, wind 3 mph S, sunny",
+    "feels_like_now_f": 18,
+    "wind_chill_min_48h_f": 3,
+    "wind_chill_min_at": "2027-01-03T14:00:00+00:00",
+    "kids_band": "5°F to -15°F: shorter day, faces covered",
     "alerts": [],
     "periods": [
-     {
-      "name": "Today",
-      "temp": 36,
-      "unit": "F",
-      "wind": "5 to 12 mph",
-      "dir": "SW",
-      "short": "Mostly Sunny",
-      "precip": 2
-     },
-     {
-      "name": "Tonight",
-      "temp": 16,
-      "unit": "F",
-      "wind": "8 mph",
-      "dir": "SSW",
-      "short": "Mostly Clear",
-      "precip": 2
-     },
      {
       "name": "New Year's Day",
       "temp": 41,
       "unit": "F",
-      "wind": "9 mph",
-      "dir": "SSW",
+      "wind": "3 to 10 mph",
+      "dir": "S",
       "short": "Sunny",
       "precip": 0
      },
      {
-      "name": "Friday Night",
-      "temp": 21,
+      "name": "Tonight",
+      "temp": 22,
       "unit": "F",
-      "wind": "9 to 15 mph",
-      "dir": "SSE",
+      "wind": "6 to 15 mph",
+      "dir": "S",
       "short": "Mostly Clear",
       "precip": 1
      },
      {
       "name": "Saturday",
-      "temp": 34,
+      "temp": 35,
       "unit": "F",
       "wind": "8 to 16 mph",
-      "dir": "SSW",
+      "dir": "S",
       "short": "Light Snow",
-      "precip": 93
+      "precip": 79
      },
      {
       "name": "Saturday Night",
-      "temp": 16,
+      "temp": 17,
       "unit": "F",
-      "wind": "9 to 17 mph",
+      "wind": "8 to 17 mph",
       "dir": "W",
       "short": "Light Snow",
-      "precip": 94
+      "precip": 95
      },
      {
       "name": "Sunday",
       "temp": 22,
       "unit": "F",
-      "wind": "16 to 20 mph",
+      "wind": "10 to 17 mph",
       "dir": "WNW",
-      "short": "Light Snow",
-      "precip": 80
+      "short": "Light Snow Likely",
+      "precip": 74
      },
      {
       "name": "Sunday Night",
-      "temp": 9,
+      "temp": 8,
       "unit": "F",
-      "wind": "12 to 20 mph",
+      "wind": "9 mph",
       "dir": "W",
-      "short": "Mostly Cloudy then Chance Light Snow",
-      "precip": 43
+      "short": "Partly Cloudy then Chance Light Snow",
+      "precip": 35
+     },
+     {
+      "name": "Monday",
+      "temp": 24,
+      "unit": "F",
+      "wind": "7 to 13 mph",
+      "dir": "W",
+      "short": "Chance Light Snow",
+      "precip": 35
+     },
+     {
+      "name": "Monday Night",
+      "temp": 5,
+      "unit": "F",
+      "wind": "9 mph",
+      "dir": "SW",
+      "short": "Partly Cloudy",
+      "precip": 14
      }
     ]
    }
@@ -949,47 +949,29 @@
     "office": "BOU",
     "grid_elevation_ft": 9396,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.8868&lon=-105.7625",
-    "generated": "2026-12-31T14:02:22+00:00",
-    "now": "18°F, wind 1 mph W, sunny",
-    "feels_like_now_f": 18,
-    "wind_chill_min_48h_f": 13,
-    "wind_chill_min_at": "2026-12-31T12:00:00+00:00",
-    "kids_band": "Above 5°F: normal winter day",
+    "generated": "2027-01-01T14:12:43+00:00",
+    "now": "19°F, wind 1 mph NE, sunny",
+    "feels_like_now_f": 19,
+    "wind_chill_min_48h_f": 3,
+    "wind_chill_min_at": "2027-01-03T14:00:00+00:00",
+    "kids_band": "5°F to -15°F: shorter day, faces covered",
     "alerts": [],
     "periods": [
      {
-      "name": "Today",
-      "temp": 35,
-      "unit": "F",
-      "wind": "1 to 8 mph",
-      "dir": "WNW",
-      "short": "Mostly Sunny",
-      "precip": 2
-     },
-     {
-      "name": "Tonight",
-      "temp": 19,
-      "unit": "F",
-      "wind": "3 mph",
-      "dir": "WNW",
-      "short": "Mostly Clear",
-      "precip": 2
-     },
-     {
       "name": "New Year's Day",
-      "temp": 42,
+      "temp": 40,
       "unit": "F",
-      "wind": "5 mph",
-      "dir": "WSW",
+      "wind": "1 to 6 mph",
+      "dir": "NW",
       "short": "Sunny",
       "precip": 0
      },
      {
-      "name": "Friday Night",
-      "temp": 23,
+      "name": "Tonight",
+      "temp": 24,
       "unit": "F",
-      "wind": "5 mph",
-      "dir": "SSW",
+      "wind": "3 to 8 mph",
+      "dir": "S",
       "short": "Mostly Clear",
       "precip": 0
      },
@@ -997,37 +979,55 @@
       "name": "Saturday",
       "temp": 37,
       "unit": "F",
-      "wind": "6 mph",
-      "dir": "WSW",
-      "short": "Light Snow",
-      "precip": 90
+      "wind": "7 mph",
+      "dir": "SW",
+      "short": "Partly Sunny then Light Snow",
+      "precip": 81
      },
      {
       "name": "Saturday Night",
       "temp": 17,
       "unit": "F",
       "wind": "7 to 15 mph",
-      "dir": "WNW",
+      "dir": "W",
       "short": "Light Snow",
-      "precip": 90
+      "precip": 91
      },
      {
       "name": "Sunday",
       "temp": 22,
       "unit": "F",
-      "wind": "16 mph",
+      "wind": "13 to 16 mph",
       "dir": "WNW",
-      "short": "Light Snow",
-      "precip": 79
+      "short": "Light Snow Likely then Partly Sunny",
+      "precip": 70
      },
      {
       "name": "Sunday Night",
-      "temp": 12,
+      "temp": 11,
       "unit": "F",
-      "wind": "7 to 14 mph",
+      "wind": "7 to 13 mph",
+      "dir": "W",
+      "short": "Partly Cloudy then Slight Chance Light Snow",
+      "precip": 23
+     },
+     {
+      "name": "Monday",
+      "temp": 23,
+      "unit": "F",
+      "wind": "7 to 12 mph",
       "dir": "W",
       "short": "Chance Light Snow",
-      "precip": 48
+      "precip": 33
+     },
+     {
+      "name": "Monday Night",
+      "temp": 9,
+      "unit": "F",
+      "wind": "8 mph",
+      "dir": "W",
+      "short": "Partly Cloudy",
+      "precip": 13
      }
     ]
    }
@@ -1049,32 +1049,14 @@
     "office": "GJT",
     "grid_elevation_ft": 8652,
     "forecast_page": "https://forecast.weather.gov/MapClick.php?lat=39.2097&lon=-106.9479",
-    "generated": "2026-12-31T14:09:10+00:00",
-    "now": "24°F, wind 5 mph S, partly sunny",
-    "feels_like_now_f": 18,
-    "wind_chill_min_48h_f": 13,
-    "wind_chill_min_at": "2027-01-01T11:00:00+00:00",
+    "generated": "2027-01-01T14:12:44+00:00",
+    "now": "23°F, wind 10 mph SSE, mostly sunny",
+    "feels_like_now_f": 13,
+    "wind_chill_min_48h_f": 10,
+    "wind_chill_min_at": "2027-01-01T13:00:00+00:00",
     "kids_band": "Above 5°F: normal winter day",
     "alerts": [],
     "periods": [
-     {
-      "name": "Today",
-      "temp": 40,
-      "unit": "F",
-      "wind": "5 mph",
-      "dir": "S",
-      "short": "Partly Sunny",
-      "precip": 2
-     },
-     {
-      "name": "Tonight",
-      "temp": 23,
-      "unit": "F",
-      "wind": "10 mph",
-      "dir": "SSE",
-      "short": "Partly Cloudy",
-      "precip": 1
-     },
      {
       "name": "New Year's Day",
       "temp": 43,
@@ -1085,28 +1067,28 @@
       "precip": 0
      },
      {
-      "name": "Friday Night",
-      "temp": 29,
+      "name": "Tonight",
+      "temp": 24,
       "unit": "F",
       "wind": "15 mph",
       "dir": "SSE",
-      "short": "Partly Cloudy then Slight Chance Snow Showers",
-      "precip": 16
+      "short": "Mostly Clear",
+      "precip": 1
      },
      {
       "name": "Saturday",
       "temp": 38,
       "unit": "F",
-      "wind": "5 to 15 mph",
+      "wind": "10 to 15 mph",
       "dir": "SSW",
-      "short": "Snow Showers",
-      "precip": 83
+      "short": "Snow Showers And Patchy Blowing Snow",
+      "precip": 78
      },
      {
       "name": "Saturday Night",
-      "temp": 22,
+      "temp": 23,
       "unit": "F",
-      "wind": "5 mph",
+      "wind": "0 to 5 mph",
       "dir": "WSW",
       "short": "Snow Showers",
       "precip": 97
@@ -1117,17 +1099,35 @@
       "unit": "F",
       "wind": "5 to 10 mph",
       "dir": "W",
-      "short": "Snow Showers",
-      "precip": 85
+      "short": "Snow Showers then Partly Sunny",
+      "precip": 81
      },
      {
       "name": "Sunday Night",
-      "temp": 16,
+      "temp": 15,
       "unit": "F",
-      "wind": "5 mph",
+      "wind": "0 to 5 mph",
       "dir": "SSW",
-      "short": "Snow Showers Likely",
-      "precip": 62
+      "short": "Chance Snow Showers",
+      "precip": 42
+     },
+     {
+      "name": "Monday",
+      "temp": 28,
+      "unit": "F",
+      "wind": "0 to 5 mph",
+      "dir": "WSW",
+      "short": "Chance Snow Showers",
+      "precip": 42
+     },
+     {
+      "name": "Monday Night",
+      "temp": 14,
+      "unit": "F",
+      "wind": "0 to 5 mph",
+      "dir": "S",
+      "short": "Partly Cloudy",
+      "precip": 11
      }
     ]
    }

@@ -1,28 +1,28 @@
 # Stowe today: wind chill and kids' cold check
 
-> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 3°F (checked Dec 31, 9:20 AM EST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is -2°F, around 6:00 AM on Sunday (checked Jan 1, 9:12 AM EST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/stowe
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 - Base elevation: 1,559 ft; summit: 4,395 ft (Mt. Mansfield, Vermont's highest peak). Source: [Vail Resorts News: Stowe Mountain Resort tip sheet](https://news.vailresorts.com/stowe-mountain-resort-tip-sheet)
 - Nearest hospital: Copley Hospital (Morrisville)
-- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Dec 31, 7:20 AM MST
-- At fetch: 15°F, wind 7 mph NW, mostly cloudy (feels like about 5°F)
-- Lowest NWS wind chill, next 48 h: 3°F (5°F to -15°F: shorter day, faces covered)
+- NWS point 44.53,-72.781 (Underhill Center, VT; grid elevation 2,093 ft), fetched Jan 1, 7:12 AM MST
+- At fetch: 14°F, wind calm, sunny (feels like about 14°F)
+- Lowest NWS wind chill, next 48 h: -2°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 17°F | Partly Sunny | 2 to 7 mph NW |
-| Tonight | 8°F | Partly Cloudy | 2 mph NW |
-| New Year's Day | 24°F | Partly Sunny | 1 mph NE |
-| Friday Night | 12°F | Slight Chance Light Snow | 3 mph E |
-| Saturday | 18°F | Partly Sunny | 6 mph N |
-| Saturday Night | 8°F | Mostly Cloudy | 6 mph N |
-| Sunday | 15°F | Mostly Sunny | 6 mph NW |
-| Sunday Night | 3°F | Partly Cloudy | 6 mph N |
+| New Year's Day | 26°F | Sunny | 1 mph NW |
+| Tonight | 8°F | Mostly Cloudy | 2 mph N |
+| Saturday | 15°F | Mostly Sunny | 2 to 7 mph NW |
+| Saturday Night | 7°F | Partly Cloudy | 7 mph N |
+| Sunday | 16°F | Sunny | 5 mph N |
+| Sunday Night | 5°F | Partly Cloudy | 3 mph NE |
+| Monday | 22°F | Sunny | 2 mph NE |
+| Monday Night | 7°F | Mostly Clear | 5 mph E |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=44.53&lon=-72.781
 

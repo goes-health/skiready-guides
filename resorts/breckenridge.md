@@ -1,15 +1,15 @@
 # Breckenridge today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 11°F, around 7:00 AM tomorrow (checked Dec 31, 7:20 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> Not too cold to ski, but plan a shorter day with faces covered. The lowest NWS wind chill at the base in the next 48 hours is 5°F, around 7:00 AM on Sunday (checked Jan 1, 7:12 AM MST). At 5°F or colder, cut back time outside and check cheeks, noses and fingers at every break.
 
 Source page: https://skiready.goes.health/resorts/breckenridge
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 - Base elevation: 9,600 ft; summit: 12,998 ft (Peak 8 summit). Source: [Breckenridge Resort: Breckenridge altitude, what to know](https://www.breckenridge.com/travel-guide/breckenridge-elevation.aspx)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Dec 31, 7:20 AM MST
-- At fetch: 20°F, wind 1 mph SE, sunny (feels like about 20°F)
-- Lowest NWS wind chill, next 48 h: 11°F (Above 5°F: normal winter day)
+- NWS point 39.48,-106.07 (Breckenridge, CO; grid elevation 9,797 ft), fetched Jan 1, 7:12 AM MST
+- At fetch: 20°F, wind 5 mph S, sunny (feels like about 13°F)
+- Lowest NWS wind chill, next 48 h: 5°F (5°F to -15°F: shorter day, faces covered)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,600 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 41°F | Mostly Sunny | 1 to 8 mph SSW |
-| Tonight | 17°F | Mostly Clear | 3 to 7 mph SW |
-| New Year's Day | 46°F | Sunny | 5 to 8 mph SSW |
-| Friday Night | 21°F | Mostly Clear | 8 to 13 mph S |
-| Saturday | 38°F | Light Snow | 8 to 14 mph SSW |
-| Saturday Night | 17°F | Light Snow | 9 to 17 mph WNW |
-| Sunday | 26°F | Light Snow Likely | 18 mph WNW |
-| Sunday Night | 10°F | Partly Cloudy then Chance Light Snow | 9 to 18 mph WNW |
+| New Year's Day | 45°F | Sunny | 5 to 9 mph SSW |
+| Tonight | 22°F | Mostly Clear | 6 to 14 mph S |
+| Saturday | 39°F | Light Snow | 7 to 15 mph S |
+| Saturday Night | 18°F | Light Snow | 8 to 17 mph W |
+| Sunday | 27°F | Light Snow Likely then Patchy Blowing Snow | 13 to 18 mph WNW |
+| Sunday Night | 9°F | Partly Cloudy then Chance Light Snow | 8 to 13 mph W |
+| Monday | 28°F | Chance Light Snow | 8 to 12 mph W |
+| Monday Night | 6°F | Partly Cloudy | 8 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.48&lon=-106.07
 

@@ -1,28 +1,28 @@
 # Park City today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 19°F (checked Dec 31, 7:20 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 14°F, around 4:00 AM on Sunday (checked Jan 1, 7:12 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/park-city
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 - Base elevation: 6,800 ft; summit: 10,026 ft. Source: [Ski Utah: Park City Mountain](https://www.skiutah.com/members/park-city-mountain/snowreport)
 - Nearest hospital: Intermountain Park City Hospital
-- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Dec 31, 7:20 AM MST
-- At fetch: 33°F, wind 18 mph S, light snow likely (feels like about 22°F)
-- Lowest NWS wind chill, next 48 h: 19°F (Above 5°F: normal winter day)
+- NWS point 40.6512,-111.508 (Park City, UT; grid elevation 6,919 ft), fetched Jan 1, 7:12 AM MST
+- At fetch: 33°F, wind 10 mph SSE, chance light snow (feels like about 25°F)
+- Lowest NWS wind chill, next 48 h: 14°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 39°F | Light Snow | 9 to 18 mph S |
-| Tonight | 34°F | Rain And Snow | 14 mph SSE |
-| New Year's Day | 41°F | Light Snow Likely | 13 to 16 mph SSE |
-| Friday Night | 34°F | Light Snow Likely | 18 mph SE |
-| Saturday | 38°F | Light Snow | 8 to 18 mph S |
-| Saturday Night | 20°F | Light Snow | 3 to 12 mph WSW |
-| Sunday | 33°F | Mostly Sunny then Chance Light Snow | 2 to 6 mph SW |
-| Sunday Night | 23°F | Light Snow | 6 to 9 mph SSW |
+| New Year's Day | 40°F | Chance Light Snow then Mostly Cloudy | 10 to 18 mph SSE |
+| Tonight | 33°F | Mostly Cloudy then Chance Light Snow | 18 mph SSE |
+| Saturday | 38°F | Snow | 8 to 18 mph S |
+| Saturday Night | 18°F | Snow | 2 to 14 mph W |
+| Sunday | 34°F | Partly Sunny then Light Snow | 2 to 7 mph SSW |
+| Sunday Night | 23°F | Light Snow | 5 to 10 mph SSW |
+| Monday | 34°F | Chance Light Snow | 5 mph SSW |
+| Monday Night | 20°F | Slight Chance Light Snow | 7 mph S |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=40.6512&lon=-111.508
 

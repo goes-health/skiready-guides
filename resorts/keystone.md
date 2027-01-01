@@ -1,15 +1,15 @@
 # Keystone today: wind chill and kids' cold check
 
-> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 12°F, around 8:00 AM today (checked Dec 31, 7:20 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
+> A normal winter day for kids. The lowest NWS wind chill at the base in the next 48 hours is 6°F, around 7:00 AM on Sunday (checked Jan 1, 7:12 AM MST). Keep faces covered on the lift and check cheeks and fingers at breaks.
 
 Source page: https://skiready.goes.health/resorts/keystone
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 - Base elevation: 9,280 ft; summit: 12,408 ft. Source: [Vail Resorts News: Keystone winter fast facts](https://news.vailresorts.com/2011-09-08-Keystone-Winter-Fast-Facts-2012-13)
 - Nearest hospital: St. Anthony Summit Hospital (Frisco)
-- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Dec 31, 7:20 AM MST
-- At fetch: 20°F, wind 5 mph SSE, sunny (feels like about 13°F)
-- Lowest NWS wind chill, next 48 h: 12°F (Above 5°F: normal winter day)
+- NWS point 39.605,-105.944 (Keystone, CO; grid elevation 9,396 ft), fetched Jan 1, 7:12 AM MST
+- At fetch: 21°F, wind 7 mph E, sunny (feels like about 12°F)
+- Lowest NWS wind chill, next 48 h: 6°F (Above 5°F: normal winter day)
 - Active NWS alerts: none
 
 ## Altitude first
@@ -18,14 +18,14 @@ The base is 9,280 ft. If you can, spend a night around Denver first; make day on
 ## NWS forecast
 | Period | Temp | Forecast | Wind |
 |---|---|---|---|
-| Today | 42°F | Mostly Sunny | 1 to 9 mph WSW |
-| Tonight | 18°F | Mostly Clear | 0 to 5 mph SSE |
-| New Year's Day | 48°F | Sunny | 3 to 7 mph SSW |
-| Friday Night | 23°F | Mostly Clear | 7 to 13 mph SSE |
-| Saturday | 40°F | Light Snow | 7 to 13 mph SSW |
-| Saturday Night | 18°F | Light Snow | 8 to 15 mph W |
-| Sunday | 27°F | Light Snow | 15 mph WNW |
-| Sunday Night | 10°F | Mostly Cloudy then Chance Light Snow | 7 to 13 mph WNW |
+| New Year's Day | 47°F | Sunny | 0 to 9 mph SSE |
+| Tonight | 23°F | Mostly Clear | 5 to 12 mph ENE |
+| Saturday | 40°F | Partly Sunny then Light Snow | 6 to 13 mph S |
+| Saturday Night | 19°F | Light Snow | 6 to 15 mph W |
+| Sunday | 27°F | Light Snow Likely then Partly Sunny | 10 to 15 mph WNW |
+| Sunday Night | 7°F | Partly Cloudy then Chance Light Snow | 9 mph WNW |
+| Monday | 29°F | Chance Light Snow | 6 to 9 mph W |
+| Monday Night | 6°F | Partly Cloudy | 7 mph W |
 
 Full forecast: https://forecast.weather.gov/MapClick.php?lat=39.605&lon=-105.944
 
